@@ -2227,9 +2227,6 @@
   <programme start="20261215024000 +0000" stop="20261215033000 +0000" channel="ae">
     <title lang="pt">Quem dá Mais?</title>
   </programme>
-  <programme start="20261212003000 +0000" stop="20261212013000 +0000" channel="agromais">
-    <title lang="pt">Fish TV</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="agromais">
     <title lang="pt">Diário Rural</title>
   </programme>
@@ -3212,9 +3209,6 @@
   <programme start="20261215024500 +0000" stop="20261215033100 +0000" channel="animalplanet">
     <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
   </programme>
-  <programme start="20261212003000 +0000" stop="20261212013000 +0000" channel="arte1">
-    <title lang="pt">Arte na Tecnologia</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="arte1">
     <title lang="pt">Especial Arte 1</title>
   </programme>
@@ -3737,9 +3731,6 @@
   <programme start="20261215025500 +0000" stop="20261215035000 +0000" channel="axn">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261212012000 +0000" stop="20261212013000 +0000" channel="band">
-    <title lang="pt">Band Notícias</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212030000 +0000" channel="band">
     <title lang="pt">De Férias Com o Ex Brasil</title>
   </programme>
@@ -4207,9 +4198,6 @@
   </programme>
   <programme start="20261215023000 +0000" stop="20261215033000 +0000" channel="bandnews">
     <title lang="pt">Canal Livre</title>
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="band-sports">
-    <title lang="pt">The Outdoor Sports Show</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="band-sports">
     <title lang="pt">The Golf Brasil</title>
@@ -8791,9 +8779,6 @@
     <title lang="pt">Today's Top Stories</title>
     <desc lang="pt">What's happening across Canada and around the world.</desc>
   </programme>
-  <programme start="20261211234700 +0000" stop="20261212013000 +0000" channel="cinemax">
-    <title lang="pt">Jumanji</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212030900 +0000" channel="cinemax">
     <title lang="pt">Annabelle</title>
   </programme>
@@ -11623,9 +11608,6 @@
   </programme>
   <programme start="20261215012400 +0000" stop="20261215030000 +0000" channel="discoverytheater">
     <title lang="pt">Pesca Mortal</title>
-  </programme>
-  <programme start="20261212004500 +0000" stop="20261212013000 +0000" channel="discoveryturbo">
-    <title lang="pt">Invasão de Garagens</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212021500 +0000" channel="discoveryturbo">
     <title lang="pt">Carros Irados</title>
@@ -15397,9 +15379,6 @@
   <programme start="20261215020000 +0000" stop="20261215030000 +0000" channel="espn">
     <title lang="pt">Resenha da Rodada - Ao Vivo</title>
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="espn-2">
-    <title lang="pt">NBA Action</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="espn-2">
     <title lang="pt">Premier League Stories</title>
   </programme>
@@ -15705,9 +15684,6 @@
   </programme>
   <programme start="20261215023000 +0000" stop="20261215030000 +0000" channel="espn-4">
     <title lang="pt">NBA Action</title>
-  </programme>
-  <programme start="20261211233000 +0000" stop="20261212013000 +0000" channel="espn-5">
-    <title lang="pt">VT - Jamaica x Canadá</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="espn-5">
     <title lang="pt">Ecos da Libertadores</title>
@@ -18577,9 +18553,6 @@
     <title lang="pt">Esto Es Francia</title>
     <desc lang="pt">Locais de prestígio, tradições, artes, gastronomia e especialidades locais, Destaca o know-how francês ao focar nos empreendedores de suas regiões.</desc>
   </programme>
-  <programme start="20261212012500 +0000" stop="20261212013000 +0000" channel="fuji-tv">
-    <title lang="pt">guia</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="fuji-tv">
     <title lang="pt">F1 Lado a lado</title>
     <desc lang="pt">世界8億人以上が熱狂するF1。その最新ニュースからパドック裏のゴシップまで、海外F1シーンに精通するナビゲーター・サッシャとハリー杉山がお届けします！</desc>
@@ -19181,9 +19154,6 @@
   <programme start="20261217195500 +0000" stop="20261218160000 +0000" channel="fuji-tv">
     <title lang="pt">Mostrar todos os ecrãs</title>
     <desc lang="pt">きょうのめざましテレビで注目しているとっておきのニュース＆スポーツ＆エンタメが全部わかります！▽更新されたばかりの最新お天気情報をチェック▽占い</desc>
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="futura">
-    <title lang="pt">Natureza Forte</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="futura">
     <title lang="pt">Autores 4ª Temporada</title>
@@ -22946,9 +22916,6 @@
     <title lang="pt">S.O.S. Fada Manu</title>
     <desc lang="pt">Manu quer ajudar o Patinho Feio com a queda de penas, mas o feitiço não dá certo. Para provar que é uma fada profissional, inventa uma mentira e acaba se enrolando com os moradores do Reino.</desc>
   </programme>
-  <programme start="20261212003000 +0000" stop="20261212013000 +0000" channel="gnt">
-    <title lang="pt">Chef De Alto Nível.</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020100 +0000" channel="gnt">
     <title lang="pt">Cozinha De Alto Nível</title>
   </programme>
@@ -23911,9 +23878,6 @@
   </programme>
   <programme start="20261215103000 +0000" stop="20261216000000 +0000" channel="hbo-pop">
     <title lang="pt">Juntos e Misturados</title>
-  </programme>
-  <programme start="20261212005800 +0000" stop="20261212013100 +0000" channel="hbo-signature">
-    <title lang="pt">Twisted Metal</title>
   </programme>
   <programme start="20261212013100 +0000" stop="20261212020100 +0000" channel="hbo-signature">
     <title lang="pt">Twisted Metal</title>
@@ -26109,9 +26073,6 @@
   <programme start="20261215105400 +0000" stop="20261216000000 +0000" channel="modoviagem">
     <title lang="pt">Vinícolas Ao Redor Do Mundo</title>
   </programme>
-  <programme start="20261212003500 +0000" stop="20261212013000 +0000" channel="multishow">
-    <title lang="pt">Vai Que Cola</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020200 +0000" channel="multishow">
     <title lang="pt">Prêmio Multishow De Humor</title>
   </programme>
@@ -27887,10 +27848,6 @@
     <title lang="pt">Imprensa Internacional 2026 [Português]</title>
     <desc lang="pt">【キャスター】辻浩平，藤重博貴，山澤里奈</desc>
   </programme>
-  <programme start="20261212002500 +0000" stop="20261212013000 +0000" channel="ntv-japao">
-    <title lang="pt">Uma viagem ao meio do burari [desconstrução] pull-pull fofinho! Panqueca feita com farinha</title>
-    <desc lang="pt">▽初登場！高木菜那と姉妹のウラ話を聞きながら銀座線でぶらり旅▽美味！ポテトバンズのオリジナルハンバーガー▽サンタクロースが200体以上!上野のクリスマスイベント</desc>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212022500 +0000" channel="ntv-japao">
     <title lang="pt">O! Meu Deus! [Shape] Primeira classe do Japão! Chichibu "Super Tororo" super termal primav</title>
     <desc lang="pt">4200か所以上巡った温泉の神と行く美肌温泉の宝庫・秩父「美肌角質大掃除の旅」▼予約必須の日本一級“超とろとろ”極上温泉＆この冬行くべき観光地＆神温泉宿もご紹介</desc>
@@ -28568,8 +28525,117 @@
     <title lang="pt">Oha!4 NEWS LIVE</title>
     <desc lang="pt">あなたにつながるニュースをお届け！▽最新ニュースや気象情報を”どこよりも早く”詳しく！スポーツ・カルチャーもたっぷり！「自分のニュースに、変わるあさ。」</desc>
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="premiere">
-    <title lang="pt">VT - Cruzeiro x Internacional</title>
+  <programme start="20261212103800 +0000" stop="20261212110300 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash está pronto pra sua primeira Batalha de Ginásio na Região de Hoenn—e o Líder de Ginásio que ele deve enfrentar é ninguém menos do que o pai da May!</desc>
+  </programme>
+  <programme start="20261212110300 +0000" stop="20261212112800 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Quando a Equipe Rocket vira um bando de Taillow contra nossos heróis, um velho amigo aparece para salvá-los!</desc>
+  </programme>
+  <programme start="20261212112800 +0000" stop="20261212115300 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash e seus amigos conhecem um Treinador excêntrico que desafia May em sua primeira Batalha Pokémon!</desc>
+  </programme>
+  <programme start="20261212115300 +0000" stop="20261212121800 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Nossos heróis estão no rastro de um ladrão de Pokémon, e a Equipe Rocket segue logo atrás!</desc>
+  </programme>
+  <programme start="20261212121800 +0000" stop="20261212124300 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Quando Ash se perde no mato, ele conhece um Treecko determinado a salvar seu lar florestal.</desc>
+  </programme>
+  <programme start="20261212124300 +0000" stop="20261212130800 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">O Treecko de Ash enfrenta um Seviper selvagem, mas as coisas não vão muito bem...</desc>
+  </programme>
+  <programme start="20261212130800 +0000" stop="20261212151100 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Ranger e o Lendário Templo do Mar</title>
+    <desc lang="pt">Em algum lugar do mundo há um Templo no Mar criado pelo Povo da Água. O Templo do Mar contém um tesouro escondido chamado Coroa do Mar, mas ninguém jamais viu tal Coroa.</desc>
+  </programme>
+  <programme start="20261212151100 +0000" stop="20261212153600 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Parando na Cidade de Rinshin, nossos heróis investigam o mistério de uma mansão assombrada!</desc>
+  </programme>
+  <programme start="20261212153600 +0000" stop="20261212160100 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash não consegue evitar desafiar um Treinador que alega ter os Pokémon mais poderosos do mundo, mas tem algo estranho nessa batalha...</desc>
+  </programme>
+  <programme start="20261212160100 +0000" stop="20261212162600 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Depois de encontrar um grupo de Mightyena, Max faz amizade com um Poochyena que ainda não evoluiu e decide treiná-lo!</desc>
+  </programme>
+  <programme start="20261212162600 +0000" stop="20261212165100 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Nossos heróis conhecem três irmãs que cultivam frutas com a ajuda de um grupo local de Lotad!</desc>
+  </programme>
+  <programme start="20261212165100 +0000" stop="20261212171600 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash e seus amigos descobrem um novo tipo de competição Pokémon e parece que May encontrou sua vocação!</desc>
+  </programme>
+  <programme start="20261212171600 +0000" stop="20261212174100 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Quando May parte para capturar um Wurmple para seu primeiro Concurso Pokémon, Ash recebe um desafio de Batalha em Dupla!</desc>
+  </programme>
+  <programme start="20261212174100 +0000" stop="20261212180600 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Nossos heróis visitam a Escola dos Treinadores Pokémon na Cidade de Rustboro, onde Max reencontra um colega de classe!</desc>
+  </programme>
+  <programme start="20261212180600 +0000" stop="20261212200900 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Ranger e o Lendário Templo do Mar</title>
+    <desc lang="pt">Em algum lugar do mundo há um Templo no Mar criado pelo Povo da Água. O Templo do Mar contém um tesouro escondido chamado Coroa do Mar, mas ninguém jamais viu tal Coroa.</desc>
+  </programme>
+  <programme start="20261212200900 +0000" stop="20261212203400 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Armado com o novo Movimento Cauda de Ferro de Pikachu, Ash desafia a Líder de Ginásio Roxanne!</desc>
+  </programme>
+  <programme start="20261212203400 +0000" stop="20261212205900 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Enquanto nossos heróis conhecem a gigantesca Corporação Devon, um intruso misterioso tenta roubar um equipamento muito importante!</desc>
+  </programme>
+  <programme start="20261212205900 +0000" stop="20261212212400 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Sr. Briney, o marinheiro se oferece para levar nossos heróis à Ilha de Dewford para a próxima Batalha de Ginásio de Ash, mas então muda de ideia. O que está acontecendo?</desc>
+  </programme>
+  <programme start="20261212212400 +0000" stop="20261212214900 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Quando um cardume de Sharpedo ataca, Ash e seus amigos ficam presos numa ilha não mapeada!</desc>
+  </programme>
+  <programme start="20261212214900 +0000" stop="20261212221400 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash desafia o Ginásio de Dewford, mas o Líder de Ginásio Brawly parece mais interessado em surfar!</desc>
+  </programme>
+  <programme start="20261212221400 +0000" stop="20261212223900 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Tanto May quanto Jessie da Equipe Rocket têm um Wurmple, e os dois Pokémon são trocados acidentalmente durante uma batalha!</desc>
+  </programme>
+  <programme start="20261212223900 +0000" stop="20261212230400 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash e seus amigos conhecem Steven Stone na Caverna de Granito, onde eles rapidamente caem em mais uma das armadilhas da Equipe Rocket!</desc>
+  </programme>
+  <programme start="20261212230400 +0000" stop="20261213010700 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Ranger e o Lendário Templo do Mar</title>
+    <desc lang="pt">Em algum lugar do mundo há um Templo no Mar criado pelo Povo da Água. O Templo do Mar contém um tesouro escondido chamado Coroa do Mar, mas ninguém jamais viu tal Coroa.</desc>
+  </programme>
+  <programme start="20261213010700 +0000" stop="20261213013200 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Um misterioso Pokémon continua se abrigando na praia perto do acampamento de nossos heróis e derrubando tudo dessa maneira!</desc>
+  </programme>
+  <programme start="20261213013200 +0000" stop="20261213015700 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Quando o novo Corphish desordeiro de Ash come algo que não devia, Ash entra numa perigosa jornada para levá-lo ao Centro Pokémon!</desc>
+  </programme>
+  <programme start="20261213015700 +0000" stop="20261213022200 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash e seus amigos encontram um lago cheio de Mudkip e logo se encontram protegendo os Pokémon de um plano da Equipe Rocket!</desc>
+  </programme>
+  <programme start="20261213022200 +0000" stop="20261213024700 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Quando nossos heróis são separados de seus Pokémon em uma caverna escura e funda, ambos os grupos se encontram encrencados!</desc>
+  </programme>
+  <programme start="20261213024700 +0000" stop="20261213031200 +0000" channel="pokemon-tv">
+    <title lang="pt">Pokémon Avançado</title>
+    <desc lang="pt">Ash e os outros se reúnem com o Professor Birch para um dia de exploração e acabam no meio de um confronto vilanesco!</desc>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="premiere">
     <title lang="pt">VT - Grêmio x Mirassol</title>
@@ -29777,9 +29843,6 @@
   <programme start="20261214090000 +0000" stop="20261215000000 +0000" channel="premiere-7">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="record">
-    <title lang="pt">Reis - A Esperança</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212021500 +0000" channel="record">
     <title lang="pt">A Fazenda</title>
   </programme>
@@ -29947,9 +30010,6 @@
   </programme>
   <programme start="20261215013000 +0000" stop="20261215031500 +0000" channel="record">
     <title lang="pt">A Fazenda</title>
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="record-news">
-    <title lang="pt">News das 10</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="record-news">
     <title lang="pt">Geek Record News</title>
@@ -30898,10 +30958,6 @@
     <title lang="pt">Bonanza</title>
     <desc lang="pt">Ben Cartwright é o patriarca de uma família que vive na Ponderosa com seus três filhos. Adam, o filho mais velho, espera seguir os passos de seu pai; Hoss é fisicamente forte, mas com o coração mais doce, e Joe é o mais impetuoso dos filhos.</desc>
   </programme>
-  <programme start="20261212003000 +0000" stop="20261212013000 +0000" channel="rede-gospel">
-    <title lang="pt">Testemunhos Renascer</title>
-    <desc lang="pt">Bispa Fernanda Lima traz testemunhos de milagres emocionantes. O programa é instrumento de comunicação para salvações e disseminação da palavra de Deus.</desc>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="rede-gospel">
     <title lang="pt">Tudo De Bom Pra Você</title>
   </programme>
@@ -31739,10 +31795,6 @@
   </programme>
   <programme start="20261215014500 +0000" stop="20261215030000 +0000" channel="redetv">
     <title lang="pt">Sensacional</title>
-  </programme>
-  <programme start="20261212012000 +0000" stop="20261212013000 +0000" channel="rit">
-    <title lang="pt">No Espelho da Fé</title>
-    <desc lang="pt">Devocionais com apresentação de Thais Benevente.</desc>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212021000 +0000" channel="rit">
     <title lang="pt">Redação RIT</title>
@@ -33955,9 +34007,6 @@
   <programme start="20261215025300 +0000" stop="20261215051400 +0000" channel="space">
     <title lang="pt">Invocação do Mal 2</title>
   </programme>
-  <programme start="20261211230000 +0000" stop="20261212013000 +0000" channel="sportv">
-    <title lang="pt">Supercopa de Futebol Sub-17</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="sportv">
     <title lang="pt">Troca de Passes - Ao Vivo</title>
   </programme>
@@ -36100,9 +36149,6 @@
   <programme start="20261215025800 +0000" stop="20261215032700 +0000" channel="tnt">
     <title lang="pt">Todo Mundo Odeia O Chris</title>
   </programme>
-  <programme start="20261212004200 +0000" stop="20261212013000 +0000" channel="tntseries">
-    <title lang="pt">The Mentalist</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212022100 +0000" channel="tntseries">
     <title lang="pt">The Mentalist</title>
   </programme>
@@ -37735,11 +37781,6 @@
   <programme start="20261215023000 +0000" stop="20261215060000 +0000" channel="tv-aparecida">
     <title lang="pt">Medalhão.com</title>
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="tv-asahi">
-    <title lang="pt">“Escola Profissional de Músicas Musicais – Aprenda a cantar como dois papéis”</title>
-    <desc lang="pt">石丸幹二が塾長となり、プロのミュージカルスターを目指す若者たちに「ミュージカル歌唱の極意」を伝授！
-今回は5名の受講生に「役としての歌い方」をレッスンします！</desc>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="tv-asahi">
     <title lang="pt">Não perca a chance de obter um produto de tempo limitado!</title>
     <desc lang="pt">買いドキ！生放送ショッピング 生放送だからできる旬な商品をご紹介します！期間限定商品を手にする大チャンス！届いたその日からあなたの生活が変わる！お見逃しなく！</desc>
@@ -39203,9 +39244,6 @@ by.Tomi Swick</desc>
   <programme start="20261215020000 +0000" stop="20261215030000 +0000" channel="tv-camara">
     <title lang="pt">Ponto de Vista</title>
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="tv-cultura">
-    <title lang="pt">Metrópolis</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="tv-cultura">
     <title lang="pt">Entrelinhas</title>
   </programme>
@@ -39797,9 +39835,6 @@ by.Tomi Swick</desc>
   <programme start="20261214230000 +0000" stop="20261215030000 +0000" channel="tvgazeta">
     <title lang="pt">Igreja Universal</title>
   </programme>
-  <programme start="20261212010500 +0000" stop="20261212013000 +0000" channel="tv-justica">
-    <title lang="pt">Justiça Em Questão TJMG</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="tv-justica">
     <title lang="pt">Último Recurso</title>
   </programme>
@@ -40079,9 +40114,6 @@ by.Tomi Swick</desc>
   <programme start="20261215023000 +0000" stop="20261215030000 +0000" channel="tv-justica">
     <title lang="pt">STF - Curso Constitucional Direito Para Magistrados</title>
   </programme>
-  <programme start="20261212001500 +0000" stop="20261212013000 +0000" channel="tv-pai-eterno">
-    <title lang="pt">Aqui em Casa</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="tv-pai-eterno">
     <title lang="pt">Novena do Perpétuo Socorro</title>
   </programme>
@@ -40262,9 +40294,6 @@ by.Tomi Swick</desc>
   <programme start="20261213100000 +0000" stop="20261214000000 +0000" channel="tv-pai-eterno">
     <title lang="pt">Joias VIP</title>
     <desc lang="pt">Especializado em vendas de relógios de excelente qualidade e lindas joias em ouro e prata.</desc>
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="tvratimbum">
-    <title lang="pt">Vai Ter Show do Badulaque</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212014000 +0000" channel="tvratimbum">
     <title lang="pt">Tchibum TV</title>
@@ -42875,9 +42904,6 @@ by.Tomi Swick</desc>
   <programme start="20261215021000 +0000" stop="20261215030000 +0000" channel="universaltv">
     <title lang="pt">Chicago P.D.</title>
   </programme>
-  <programme start="20261212010600 +0000" stop="20261212013000 +0000" channel="warnertv">
-    <title lang="pt">The Big Bang Theory</title>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212035700 +0000" channel="warnertv">
     <title lang="pt">Harry Potter e o Prisioneiro de Azkaban</title>
   </programme>
@@ -43159,9 +43185,6 @@ by.Tomi Swick</desc>
   </programme>
   <programme start="20261215013000 +0000" stop="20261215033400 +0000" channel="warnertv">
     <title lang="pt">Barbie</title>
-  </programme>
-  <programme start="20261212011500 +0000" stop="20261212013000 +0000" channel="woohoo">
-    <title lang="pt">Luara e o Mar</title>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="woohoo">
     <title lang="pt">Eu Mega Recomendo</title>

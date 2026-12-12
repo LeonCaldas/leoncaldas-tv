@@ -123,7 +123,7 @@ https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 http://79.127.238.228:14093
 #EXTINF:-1 tvg-id="globoplaynovelas" tvg-name="Globoplay Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Globoplay_Novelas_2025_%28Solid%29.svg/500px-Globoplay_Novelas_2025_%28Solid%29.svg.png" group-title="Filmes e Séries",Globoplay Novelas
 http://79.127.238.228:14455
-#EXTINF:-1 tvg-id="gloob" tvg-name="Gloob" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gloob_Logo_%282017-2022%29.png/500px-Gloob_Logo_%282017-2022%29.png" group-title="Infantil",Gloob
+#EXTINF:-1 tvg-id="gloob" tvg-name="Gloob" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Gloob_Logo_%282017-2022%29.png" group-title="Infantil",Gloob
 https://live.lixe.net/hls/g6/GLOOB%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="gloobinho" tvg-name="Gloobinho" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gloobinho_logo.svg/500px-Gloobinho_logo.svg.png" group-title="Infantil",Gloobinho
 https://live.lixe.net/hls/g1/GLOOBINHO%20TV/index.m3u8

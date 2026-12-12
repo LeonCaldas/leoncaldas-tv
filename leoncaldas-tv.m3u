@@ -261,10 +261,14 @@ https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
 https://tbs5.mov3.co/hls/tbs.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="telecine-action" tvg-name="Telecine Action" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Telecine_Action_Logo_2021_%2840689%29.png" group-title="Telecine",Telecine Action
 http://46.151.196.223:14326
+#EXTINF:-1 tvg-id="telecine-cult" tvg-name="Telecine Cult" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/Telecine_Cult_Logo_2021_%2816620%29.png" group-title="Telecine",Telecine Cult
+https://live.lixe.net/hls/g4/Telecine%20Cult%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="telecine-fun" tvg-name="Telecine Fun" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a1/Telecine_Fun_Logo_2021_%2880801%29.png" group-title="Telecine",Telecine Fun
 https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="telecine-pipoca" tvg-name="Telecine Pipoca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Telecine_Pipoca_Logo_2021_%2821716%29.png" group-title="Telecine",Telecine Pipoca
 https://live.lixe.net/hls/g2/Telecine%20Pipoca%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="telecine-premium" tvg-name="Telecine Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Telecine_Premium_Logo_2021_%2843676%29.png" group-title="Telecine",Telecine Premium
+https://live.lixe.net/hls/g4/Telecine%20Premium%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="telecine-touch" tvg-name="Telecine Touch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/TELECINE_Touch_Logo_2021.png" group-title="Telecine",Telecine Touch
 https://live.lixe.net/hls/g8/Telecine%20Touch%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="terraviva" tvg-name="Terraviva" tvg-logo="https://yt3.googleusercontent.com/9UoWE7YXPJULhR8hpreQvxGe2AoAtuq2FhnqAxWo1M4C1oeZjihVSXcrN848_PXxJvV19tTK0h0=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Terraviva

@@ -1,34 +1,82 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News (EUA)" tvg-logo="https://yt3.googleusercontent.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",ABC News (EUA)
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="adult-swim" tvg-name="Adult Swim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Adult_Swim_logo_%28v2%29.svg/500px-Adult_Swim_logo_%28v2%29.svg.png" group-title="Filmes e Séries",Adult Swim
+https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8
 #EXTINF:-1 tvg-id="ae" tvg-name="AE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/500px-A%26E_Network_logo.svg.png" group-title="Entretenimento",AE
 http://79.127.238.228:14551
+#EXTINF:-1 tvg-id="agromais" tvg-name="Agro+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/AgroMaisLogo.svg/500px-AgroMaisLogo.svg.png" group-title="Documentários",Agro+
+https://live.lixe.net/hls/g3/AgroMais%20TV/index.m3u8
 #EXTINF:-1 tvg-id="al-jazeera" tvg-name="Al Jazeera" tvg-logo="https://yt3.googleusercontent.com/XsTga3Nsfc1E6ZgC6HfHfzTG_3zhuZleOnsKxSK2aILMjwkkIm-0vdALFaU-yt0Lw07iLtbSifk=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",Al Jazeera
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="amazon-sat" tvg-name="Amazon Sat" tvg-logo="https://cdn.aws.eitvcloud.com/account1305-i1343/portal-logo-1742402396.png" group-title="Canais Abertos",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="amc" tvg-name="AMC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/500px-AMC_logo_2019.svg.png" group-title="Filmes e Séries",AMC
+https://live.lixe.net/hls/g3/AMC%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="animalplanet" tvg-name="Animal Planet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Animal_Planet_logo.svg/500px-Animal_Planet_logo.svg.png" group-title="Documentários",Animal Planet
+https://live.lixe.net/hls/g3/Animal%20Planet%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="animax-free" tvg-name="Animax FREE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Animax.svg/250px-Animax.svg.png" group-title="TV Japonesa",Animax FREE
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master_3.m3u8
+#EXTINF:-1 tvg-id="arte1" tvg-name="Arte1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Arte_1_logo.svg/500px-Arte_1_logo.svg.png" group-title="Entretenimento",Arte1
+https://live.lixe.net/hls/g3/Arte%201%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="axn" tvg-name="AXN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/500px-AXN_logo_%282015%29.svg.png" group-title="Filmes e Séries",AXN
 http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="Canais Abertos",Band
+https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
+#EXTINF:-1 tvg-id="bandnews" tvg-name="Band News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/Band_News_TV_2021_Logo.png" group-title="Notícias",Band News
+https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="band-sports" tvg-name="BandSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logotipo_do_BandSports_%282024%29.svg/500px-Logotipo_do_BandSports_%282024%29.svg.png" group-title="Esporte",BandSports
+https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="bis" tvg-name="BIS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_of_Bis.svg/500px-Logo_of_Bis.svg.png" group-title="Entretenimento",BIS
+https://live.lixe.net/hls/g3/BIS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="canal-brasil" tvg-name="Canal Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Logotipo_do_Canal_Brasil_%282020%29.svg/250px-Logotipo_do_Canal_Brasil_%282020%29.svg.png" group-title="Filmes e Séries",Canal Brasil
+https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="canal-do-boi" tvg-name="Canal do Boi" tvg-logo="https://yt3.googleusercontent.com/PDigmOVs-x8UErYGkGLf1pxVlRQR6Wj3x54zOFlNnQKkgpFlsc-qNDU1Zjz77xkgqhJRNBJX=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-id="canal-goat" tvg-name="Canal GOAT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/LOGO_COMPLETO_PRETO.png/500px-LOGO_COMPLETO_PRETO.png" group-title="Esporte",Canal GOAT
 https://live.lixe.net/hls/g3/Canal%20GOAT%20TV/index.m3u8
+#EXTINF:-1 tvg-id="canalgov" tvg-name="Canal Gov" tvg-logo="https://yt3.googleusercontent.com/x4z0ZuhvPPSrUqYhWIpwhAEbtVL1oTXwG52AYl-ju9Qhs7fLY2qbU-EzH7YA6Xkxl0Nk7td5=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="canaloff" tvg-name="Canal OFF" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Canal_Off_logo.svg/500px-Canal_Off_logo.svg.png" group-title="Esporte",Canal OFF
+https://live.lixe.net/hls/g3/OFF%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/500px-Cartoon_Network_2010_logo.svg.png" group-title="Infantil",Cartoon Network
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v2a2/mono.ts.m3u8
 #EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/500px-Cartoonito_-_Logo_2021.svg.png" group-title="Infantil",Cartoonito
 https://live.lixe.net/hls/g3/Cartoonito%20TV/index.m3u8
 #EXTINF:-1 tvg-id="caze-tv" tvg-name="CazéTV" tvg-logo="https://yt3.googleusercontent.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",CazéTV
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/240p-cc/index.m3u8
+#EXTINF:-1 tvg-id="cazetv2" tvg-name="CazéTV 2" tvg-logo="https://yt3.googleusercontent.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",CazéTV 2
+https://live.lixe.net/hls/g3/CazeTV%202%20TV/index.m3u8
+#EXTINF:-1 tvg-id="cazetv3" tvg-name="CazéTV 3" tvg-logo="https://yt3.googleusercontent.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",CazéTV 3
+https://live.lixe.net/hls/g3/CazeTV%203%20TV/index.m3u8
 #EXTINF:-1 tvg-id="cbc-news" tvg-name="CBC News (Canadá)" tvg-logo="https://yt3.googleusercontent.com/9bJu0WRWPRgja30h3i5gh3Mg4T94dVfcm6L8SEhjkM3j-AwqFKQZp1JxLhXpSVYzQjJTOXiw2vM=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",CBC News (Canadá)
 https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="cinemax" tvg-name="Cinemax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Cinemax_logo_logo.png" group-title="Filmes e Séries",Cinemax
+https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="cnn-brasil" tvg-name="CNN Brasil" tvg-logo="https://yt3.googleusercontent.com/5YL-zwHIAMhDZkRYCxzcPJBI4UwN5cuthbsYdtaqvWelN1xer6VtAurbBtf6XVG7wrevPs_0=s176-c-k-c0x00ffffff-no-rj" group-title="Notícias",CNN Brasil
 https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="cnn-originals" tvg-name="CNN Originals (EUA)" tvg-logo="https://yt3.googleusercontent.com/wSqAf5WdxsGsl7ZMtlyfz3qKULo_URoFjmKky0gLThm_Jtu2wsVHMu-XzGZPAb-z8zeMBYUUMYA=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",CNN Originals (EUA)
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="combate" tvg-name="Combate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Combate_logo.svg/500px-Combate_logo.svg.png" group-title="Esporte",Combate
+https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="curta" tvg-name="Curta!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/CurtaRelevante.png" group-title="Entretenimento",Curta!
+https://live.lixe.net/hls/g3/Curta%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoverychannel" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-_Logo_2019.svg/500px-Discovery_Channel_-_Logo_2019.svg.png" group-title="Documentários",Discovery Channel
+https://live.lixe.net/hls/g3/DISCOVERY%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoveryheh" tvg-name="Discovery Home e Health" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/250px-Discovery_H%26H_Logo_2022.webp" group-title="Entretenimento",Discovery Home e Health
+https://live.lixe.net/hls/g3/DISCOVERY%20H%26H%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoveryid" tvg-name="Discovery ID" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/ID_HD_logo_2017.jpg" group-title="Entretenimento",Discovery ID
+https://live.lixe.net/hls/g3/ID%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="discoverykids" tvg-name="Discovery Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Discovery_Kids_2021_2D_Gradient.svg/500px-Discovery_Kids_2021_2D_Gradient.svg.png" group-title="Infantil",Discovery Kids
 https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoveryscience" tvg-name="Discovery Science" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Discovery_Science_-_Logo_2017.svg/500px-Discovery_Science_-_Logo_2017.svg.png" group-title="Documentários",Discovery Science
+https://live.lixe.net/hls/g3/DISCOVERY%20SCIENCE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoverytheater" tvg-name="Discovery Theater" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015_Discovery_theater_HD_logo.svg/500px-2015_Discovery_theater_HD_logo.svg.png" group-title="Documentários",Discovery Theater
+https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoveryturbo" tvg-name="Discovery Turbo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/500px-Discovery_Turbo_2025.svg.png" group-title="Documentários",Discovery Turbo
+https://live.lixe.net/hls/g3/DISCOVERY%20TURBO%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="discoveryworld" tvg-name="Discovery World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Discovery_World_logo.png" group-title="Documentários",Discovery World
+https://live.lixe.net/hls/g3/DISCOVERY%20WORLD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="dumdum" tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/DumDum_logo.svg/500px-DumDum_logo.svg.png" group-title="Infantil",DumDum
 http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="https://yt3.googleusercontent.com/NSOdTQTWlqMy8O_j32dx-ftfTCHMOt04Hm7KZ4pfAK6-eQzQSZMWvvss90kG8KQfJ7iNP3phyA=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",DW News
@@ -37,12 +85,26 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 https://live.lixe.net/hls/g3/E!%20TV/index.m3u8
 #EXTINF:-1 tvg-id="espn" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN
 http://170.83.16.50/ESPN/index.m3u8
+#EXTINF:-1 tvg-id="espn-2" tvg-name="ESPN 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN 2
+https://eitvplay.appmembers.com.br/event25/index.m3u8
 #EXTINF:-1 tvg-id="espn-4" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN 4
 http://181.78.197.59:8000/play/a07n/index.m3u8
+#EXTINF:-1 tvg-id="espn-5" tvg-name="ESPN 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN 5
+https://eitvplay.appmembers.com.br/event28/index.m3u8
+#EXTINF:-1 tvg-id="espn-6" tvg-name="ESPN 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN 6
+https://eitvplay.appmembers.com.br/event23/index.m3u8
 #EXTINF:-1 tvg-id="euronews" tvg-name="Euronews PT" tvg-logo="https://yt3.googleusercontent.com/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",Euronews PT
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+#EXTINF:-1 tvg-id="fashiontv" tvg-name="Fashion TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Fashion_TV_logo_2017.svg/500px-Fashion_TV_logo_2017.svg.png" group-title="Entretenimento",Fashion TV
+https://live.lixe.net/hls/g3/Fashion%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-id="fishtv" tvg-name="Fish TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Fish_TV_logo_2022.svg/500px-Fish_TV_logo_2022.svg.png" group-title="Esporte",Fish TV
+https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-id="foodnetwork" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Food-Network-Logo.svg/500px-Food-Network-Logo.svg.png" group-title="Entretenimento",Food Network
+https://live.lixe.net/hls/g3/Food%20Network%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="fox-kids-webtv" tvg-name="Fox Kids WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/FOX_Kids_logo.svg/500px-FOX_Kids_logo.svg.png" group-title="WebTV",Fox Kids WebTV
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
+#EXTINF:-1 tvg-id="france-24-es" tvg-name="France 24 (Espanhol)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/500px-France_24_logo_%282013%29.svg.png" group-title="Notícias",France 24 (Espanhol)
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="fuji-tv" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Fuji_TV_logotype.svg/500px-Fuji_TV_logotype.svg.png" group-title="TV Japonesa",Fuji TV
 https://fujitv4.mov3.co/hls/fujitv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="futura" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/500px-Canal_Futura_2022.svg.png" group-title="Canais Abertos",Futura
@@ -53,20 +115,34 @@ https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 http://79.127.238.228:14093
 #EXTINF:-1 tvg-id="globoplaynovelas" tvg-name="Globoplay Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Globoplay_Novelas_2025_%28Solid%29.svg/500px-Globoplay_Novelas_2025_%28Solid%29.svg.png" group-title="Filmes e Séries",Globoplay Novelas
 http://79.127.238.228:14455
-#EXTINF:-1 tvg-id="gloob" tvg-name="Gloob" tvg-logo="https://vignette.wikia.nocookie.net/logopedia/images/4/49/GLOOB_VERDE.png/revision/latest/scale-to-width-down/500?cb=20171005170429" group-title="Infantil",Gloob
+#EXTINF:-1 tvg-id="gloob" tvg-name="Gloob" tvg-logo="https://vignette.wikia.nocookie.net/logopedia/images/4/49/GLOOB_VERDE.png/revision/latest/scale-to-width-down/500?cb=20171005170429&format=original" group-title="Infantil",Gloob
 https://live.lixe.net/hls/g6/GLOOB%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="gloobinho" tvg-name="Gloobinho" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Gloobinho_logo.svg" group-title="Infantil",Gloobinho
+#EXTINF:-1 tvg-id="gloobinho" tvg-name="Gloobinho" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Gloobinho_logo.svg/500px-Gloobinho_logo.svg.png" group-title="Infantil",Gloobinho
 https://live.lixe.net/hls/g1/GLOOBINHO%20TV/index.m3u8
+#EXTINF:-1 tvg-id="gnt" tvg-name="GNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/GNT_logo-roxo.svg/500px-GNT_logo-roxo.svg.png" group-title="Entretenimento",GNT
+https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="gospel-cartoon" tvg-name="Gospel Cartoon" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgU-_tGEOW7dAurVSb5p4Ix9MmhyKAmlmmNMpg1JVDVhkoPvcgKdbsLstFeCyqRIqG5nwxudieiC4wbf_vb6Q_Cawl-me6kWjjAAqko01PteuB7iKPWV5c7NuM7QSZjUdUM6XzPaqWH9290rsiQ6vevpKBFeZA3Fr9GnlfqXlkErIEQWJk1i_3z3RgfbvQ/s400/logo-gospel.png" group-title="WebTV",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="hbo" tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO
+https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="hbo2" tvg-name="HBO 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO 2
+https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="hbo-family" tvg-name="HBO Family" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO Family
+https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hbo-plus" tvg-name="HBO Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO Plus
 https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="hbo-pop" tvg-name="HBO Pop" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO Pop
+https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hbo-signature" tvg-name="HBO Signature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO Signature
 https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hbo-xtreme" tvg-name="HBO Xtreme" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO Xtreme
 https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hgtv" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/500px-HGTV_US_Logo_2015.svg.png" group-title="Entretenimento",HGTV
 https://live.lixe.net/hls/g3/HGTV%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="history" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/History_Channel_logo_%28old%29.svg/500px-History_Channel_logo_%28old%29.svg.png" group-title="Documentários",History
+https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="history2" tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Documentários",History 2
+https://live.lixe.net/hls/g3/H2%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="jetsons-webtv" tvg-name="Jetsons WebTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIf-F3uuFCSgVVk0UaRoEn6jalNS7dEJJT_3WePoCJ8SkCV_7e-fDtU2NgWE8vWBk05j_PH40nzg2GOse9FyQE5LQBqbZP2tacBQV9S2VN0Zl6SxmC4X9BjAFu4E7yGgrwwsAIzxuqkdsGeOJD8JnNxgIhV85ruhPyULIFVC-Dp7ml0YJef7FqF3UHrhE/s400/logo-jetsons.png" group-title="WebTV",Jetsons WebTV
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 #EXTINF:-1 tvg-id="jp-news" tvg-name="Jovem Pan News" tvg-logo="https://yt3.googleusercontent.com/ceWsIRiUn75sLwoPwHZgsIzwmjBJd_SzaHkyS3h1pXZ3hDQ6orkYvm8UL66yaF7SQdRpGHZGWQ=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Jovem Pan News
@@ -79,6 +155,10 @@ http://170.83.16.50/LIFETIME/index.m3u8
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="mbs-news" tvg-name="MBS Notícias" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" group-title="TV Japonesa",MBS Notícias
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="megapix" tvg-name="Megapix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/Megapix.png" group-title="Filmes e Séries",Megapix
+https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="modoviagem" tvg-name="Modo Viagem" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Logotipo_do_Modo_Viagem.svg/500px-Logotipo_do_Modo_Viagem.svg.png" group-title="Documentários",Modo Viagem
+https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="movies-webtv" tvg-name="Movies WebTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkm6DVYvhfS3wx3gnxbWaZuI2e4H1HMy9DixbMBJD_g5ASoKgpEcCZkm-k5VL_Nyp8E6OSs3R7pzCu4Wc5G5U-YE7NeVZvXFC9aTpA-d2SSgJVxkPqp0P49FOfTYCAfzAtNWCZQCmh6GK-0wXaOa_as6wySuE8hdXH6SskPz4Fv93z5EEANujJ7UOxEpY/s400/logo-movies.png" group-title="WebTV",Movies WebTV
 https://stmv2.srvif.com/movies1/movies1/playlist.m3u8
 #EXTINF:-1 tvg-id="multishow" tvg-name="Multishow" tvg-logo="https://yt3.googleusercontent.com/q1EBWqmatRNeytGIVQ1R-GA8PxepieRIFwXcI3iBi8gyO9r7jwYtP1tFNNjloW9DHCJ2mFHaDA=s176-c-k-c0x00ffffff-no-rj" group-title="Entretenimento",Multishow
@@ -91,6 +171,8 @@ https://nhk4.mov3.co/hls/nhk.m3u8|Referer=https://mov3.co/
 https://ntv5.mov3.co/hls/ntv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="ntoons-webtv" tvg-name="NToons WebTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7oAFehE7NHbJHCKKGVVJq-o3Uh7YcurI9Ow&s" group-title="WebTV",NToons WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-id="paramountplus" tvg-name="Paramount+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+
+https://live.lixe.net/hls/g3/Paramount%2B%201%20TV/index.m3u8
 #EXTINF:-1 tvg-id="paramountplus2" tvg-name="Paramount+ 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+ 2
 https://live.lixe.net/hls/g0/Paramount%2B%202%20TV/index.m3u8
 #EXTINF:-1 tvg-id="paramountplus3" tvg-name="Paramount+ 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+ 3
@@ -99,6 +181,8 @@ https://live.lixe.net/hls/g0/Paramount%2B%203%20TV/index.m3u8
 https://live.lixe.net/hls/g0/Paramount%2B%204%20TV/index.m3u8
 #EXTINF:-1 tvg-id="playtv" tvg-name="PlayTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png" group-title="Canais Abertos",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="pokemon-tv" tvg-name="Pokémon TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Pokemon_logo.png" group-title="Infantil",Pokémon TV
+https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
 #EXTINF:-1 tvg-id="premiere" tvg-name="Premiere" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere
 https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="premiere-2" tvg-name="Premiere 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere 2
@@ -107,8 +191,14 @@ https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="premiere-4" tvg-name="Premiere 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere 4
 https://live.lixe.net/hls/g3/PREMIERE%204%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="premiere-5" tvg-name="Premiere 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere 5
+https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="premiere-6" tvg-name="Premiere 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere 6
+https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="premiere-7" tvg-name="Premiere 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere 7
 https://live.lixe.net/hls/g3/PREMIERE%207%20TV/index.m3u8
+#EXTINF:-1 tvg-id="premiere-8" tvg-name="Premiere 8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Premiere_FC_logo.png" group-title="Premiere",Premiere 8
+https://live.lixe.net/hls/g3/PREMIERE%208%20TV/index.m3u8
 #EXTINF:-1 tvg-id="primevideo" tvg-name="Prime Video 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Prime_Video_logo_%282024%29.svg/500px-Prime_Video_logo_%282024%29.svg.png" group-title="Prime Video",Prime Video 1
 https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%20TV/index.m3u8
 #EXTINF:-1 tvg-id="primevideo2" tvg-name="Prime Video 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Prime_Video_logo_%282024%29.svg/500px-Prime_Video_logo_%282024%29.svg.png" group-title="Prime Video",Prime Video 2
@@ -139,22 +229,40 @@ https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="rtve-24h" tvg-name="RTVE 24h (Espanha)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kbUogYAMt4zNR7yq8JAh5DfwnDLaFhXqPOVzjXwWjJBm4=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",RTVE 24h (Espanha)
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-id="saborearte" tvg-name="Sabor e Arte" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Logotipo_do_Sabor_%26_Arte.svg/500px-Logotipo_do_Sabor_%26_Arte.svg.png" group-title="Entretenimento",Sabor e Arte
+https://live.lixe.net/hls/g3/Sabor%20%26%20Arte%20TV/index.m3u8
 #EXTINF:-1 tvg-id="sbt" tvg-name="SBT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/SBT-Logotipo-2021.png" group-title="Canais Abertos",SBT
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 #EXTINF:-1 tvg-id="sbt-news" tvg-name="SBT News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/SBT_News_2025.svg/500px-SBT_News_2025.svg.png" group-title="Notícias",SBT News
 https://sbtnews.maissbt.com/index.m3u8
 #EXTINF:-1 tvg-id="sonychannel" tvg-name="Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Sony_Channel_Logo_2019.svg/500px-Sony_Channel_Logo_2019.svg.png" group-title="Filmes e Séries",Sony Channel
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="sonymovies" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Filmes e Séries",Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="space" tvg-name="Space" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/500px-SpaceLogo.svg.png" group-title="Filmes e Séries",Space
+https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="sportv" tvg-name="SporTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/SporTV_2017_logo.svg/500px-SporTV_2017_logo.svg.png" group-title="SporTV",SporTV
 https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="sportv-2" tvg-name="SporTV 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/SporTV_2_2017_logo.svg/500px-SporTV_2_2017_logo.svg.png" group-title="SporTV",SporTV 2
+https://live.lixe.net/hls/g3/SporTV2%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="sportv-3" tvg-name="SporTV 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/SporTV_3_2017_logo.svg/500px-SporTV_3_2017_logo.svg.png" group-title="SporTV",SporTV 3
+https://live.lixe.net/hls/g3/SporTV3%20TV/index.m3u8
+#EXTINF:-1 tvg-id="sportynet" tvg-name="SportyNet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Logotipo_da_SportyNet.svg/500px-Logotipo_da_SportyNet.svg.png" group-title="Esporte",SportyNet
+https://live.lixe.net/hls/g3/Sportynet%20TV/index.m3u8
 #EXTINF:-1 tvg-id="sportynetplus" tvg-name="SportyNet+ 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/SportyNet.png" group-title="Esporte",SportyNet+ 1
 https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="sportynetplus2" tvg-name="SportyNet+ 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/SportyNet.png" group-title="Esporte",SportyNet+ 2
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/5eed17ca8eabc4e038d6a6a456eb3630/error.txt
+#EXTINF:-1 tvg-id="sportynetplus3" tvg-name="SportyNet+ 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/SportyNet.png" group-title="Esporte",SportyNet+ 3
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/4c0200427a87bd327084ba80038ae627/error.txt
 #EXTINF:-1 tvg-id="studiouniversal" tvg-name="Studio Universal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/500px-Logo_Studio_Universal.svg.png" group-title="Filmes e Séries",Studio Universal
 https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tbs-japao" tvg-name="TBS Japão" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/500px-TBS_2020.svg.png" group-title="TV Japonesa",TBS Japão
 https://tbs5.mov3.co/hls/tbs.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="telecine-action" tvg-name="Telecine Action" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Telecine_Action_Logo_2021_%2840689%29.png" group-title="Telecine",Telecine Action
 http://46.151.196.223:14326
+#EXTINF:-1 tvg-id="telecine-fun" tvg-name="Telecine Fun" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a1/Telecine_Fun_Logo_2021_%2880801%29.png" group-title="Telecine",Telecine Fun
+https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="telecine-pipoca" tvg-name="Telecine Pipoca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Telecine_Pipoca_Logo_2021_%2821716%29.png" group-title="Telecine",Telecine Pipoca
 https://live.lixe.net/hls/g2/Telecine%20Pipoca%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="telecine-touch" tvg-name="Telecine Touch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/TELECINE_Touch_Logo_2021.png" group-title="Telecine",Telecine Touch
@@ -165,10 +273,14 @@ https://live.lixe.net/hls/g8/Terra%20Viva%20TV/index.m3u8
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-id="tlc" tvg-name="TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/500px-TLC_Logo.svg.png" group-title="Entretenimento",TLC
 http://79.127.238.228:14433
-#EXTINF:-1 tvg-id="tnt-sports" tvg-name="TNT Sports" tvg-logo="https://yt3.googleusercontent.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",TNT Sports
-https://live.lixe.net/hls/g3/TNT%20SPORTS%202%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tnt" tvg-name="TNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/500px-TNT_Logo_2016.svg.png" group-title="Filmes e Séries",TNT
+https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tntnovelas" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/500px-TNT_Novelas_2025.svg.png" group-title="Filmes e Séries",TNT Novelas
+https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tntseries" tvg-name="TNT Séries" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/Logo_TNT_Series.png" group-title="Filmes e Séries",TNT Séries
 https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tnt-sports" tvg-name="TNT Sports" tvg-logo="https://yt3.googleusercontent.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",TNT Sports
+https://live.lixe.net/hls/g3/TNT%20SPORTS%202%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tooncast" tvg-name="Tooncast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tooncast_logo.svg/500px-Tooncast_logo.svg.png" group-title="Infantil",Tooncast
 https://live.lixe.net/hls/g3/Tooncast%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tv-aparecida" tvg-name="TV Aparecida" tvg-logo="https://yt3.googleusercontent.com/NGqUy8VulNmyLJaFv1O3KkeT_d9iswymNDdwZGlN7vxD_8Ov6wr3pgwrUoAW5Z8C8dfgArvg=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Aparecida
@@ -181,12 +293,12 @@ https://tvasahi.mov3.co/hls/tvasahi.m3u8|Referer=https://mov3.co/
 https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-brasil" tvg-name="TV Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/TV_Brasil_logo_2023.svg/500px-TV_Brasil_logo_2023.svg.png" group-title="Canais Abertos",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="tv-camara" tvg-name="TV Câmara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Marca_TV_C%C3%A2mara_-_2018.png" group-title="Canais Abertos",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="cancao-nova" tvg-name="TV Canção Nova" tvg-logo="https://yt3.googleusercontent.com/57iHbMmPb0hkCV6EZgkQcrVteNhzLlzgfjwYzs4DQaSkqBKlTsROL5bwEWXUNaKCFMHHlG5P=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Canção Nova
 https://live.lixe.net/hls/g3/Cancao%20Nova%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tv-cultura" tvg-name="TV Cultura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/TV_Cultura_logo.png" group-title="Canais Abertos",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-id="tv-camara" tvg-name="TV Câmara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Marca_TV_C%C3%A2mara_-_2018.png" group-title="Canais Abertos",TV Câmara
-https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="tv-evangelizar" tvg-name="TV Evangelizar" tvg-logo="https://yt3.googleusercontent.com/u2fY7cUohDjKxtjmPs-MUuiYV47CbsGFTpc5ksFJdmvEwOQ8ebcrve7jG4lmme0cjOYb5dYO7g=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Evangelizar
 https://live.lixe.net/hls/g3/TV%20EVANGELIZAR%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tvgazeta" tvg-name="TV Gazeta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/TV_Gazeta_2026.svg/500px-TV_Gazeta_2026.svg.png" group-title="Canais Abertos",TV Gazeta
@@ -201,16 +313,22 @@ https://live.lixe.net/hls/g3/Novo%20Tempo%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TV%20Pai%20Eterno%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tvratimbum" tvg-name="TV Ra Tim Bum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" group-title="Infantil",TV Ra Tim Bum
 https://live.lixe.net/hls/g7/Ra%20Tim%20Bum%20TV/index.m3u8
-#EXTINF:-1 tvg-id="tv-senado" tvg-name="TV Senado" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/TV_Senado_%28Brasil%29_logo.svg/960px-TV_Senado_%28Brasil%29_logo.svg.png" group-title="Canais Abertos",TV Senado
-http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="tv-seculo-21" tvg-name="TV Século 21" tvg-logo="https://yt3.googleusercontent.com/7pxacWyDWrc0dQ-TudEoMmazfk_Aj8Zto3i9a1m_LeVFkXx0EgVKkyUgcZdeml_Om0iifDeF=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Século 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-senado" tvg-name="TV Senado" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/TV_Senado_%28Brasil%29_logo.svg/960px-TV_Senado_%28Brasil%29_logo.svg.png" group-title="Canais Abertos",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="tv-series-webtv" tvg-name="TV Séries WebTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigjwEI4FqMD3wW0qP0HorCRRaJI0eSLMytuCSZdm6iqob6_T1ZFfIVLoW0jYYEUvbHLlAWkN1gwKzaE2RFo3EAowO0ZwFpCXAUro7HyqsWqOX41KGy9PDpGUKIGeJuowWZ1GTDr_WCxngvXA7dWOgRQ_NmGF29AdGEMaUAZ-QZRi6Kabh2w14QWY-V4Gg/s400/logo-tv-series.png" group-title="WebTV",TV Séries WebTV
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-tokyo" tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/TV_Tokyo_logo_20110629.svg/500px-TV_Tokyo_logo_20110629.svg.png" group-title="TV Japonesa",TV Tokyo
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="tve-rs" tvg-name="TVE RS" tvg-logo="https://www.tve.com.br/themes/padrao2019/images/logos/logo.png" group-title="Canais Abertos",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="universaltv" tvg-name="Universal TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Universal_TV_HD.svg/500px-Universal_TV_HD.svg.png" group-title="Filmes e Séries",Universal TV
+https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="usa" tvg-name="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/USA_Network_2020.svg/500px-USA_Network_2020.svg.png" group-title="Filmes e Séries",USA
+https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8
+#EXTINF:-1 tvg-id="warnertv" tvg-name="Warner TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/29/Warner_TV_Next_logo.png" group-title="Filmes e Séries",Warner TV
+https://live.lixe.net/hls/g3/Warner%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="woohoo" tvg-name="WooHoo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Woohoo_logo.svg/500px-Woohoo_logo.svg.png" group-title="Esporte",WooHoo
 https://live.lixe.net/hls/g2/Woohoo%20TV/index.m3u8
 #EXTINF:-1 tvg-id="xsports" tvg-name="XSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a4/Logo-xsports-ago-2025.png" group-title="Canais Abertos",XSports

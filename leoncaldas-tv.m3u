@@ -113,7 +113,7 @@ https://live.lixe.net/hls/g3/Food%20Network%20HD%20TV/index.m3u8
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 #EXTINF:-1 tvg-id="france-24-es" tvg-name="France 24 (Espanhol)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/500px-France_24_logo_%282013%29.svg.png" group-title="Notícias",France 24 (Espanhol)
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="fuji-tv" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Fuji_TV_logotype.svg/500px-Fuji_TV_logotype.svg.png" group-title="TV Japonesa",Fuji TV
+#EXTINF:-1 tvg-id="fuji-tv" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e9/Fuji_TV_logo.svg/500px-Fuji_TV_logo.svg.png" group-title="TV Japonesa",Fuji TV
 https://fujitv4.mov3.co/hls/fujitv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="futura" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/500px-Canal_Futura_2022.svg.png" group-title="Canais Abertos",Futura
 https://live.lixe.net/hls/g3/Futura%20TV/index.m3u8

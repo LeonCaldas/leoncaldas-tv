@@ -152,8 +152,6 @@ https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 https://fujitv4.mov3.co/hls/fujitv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="futura" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/500px-Canal_Futura_2022.svg.png" group-title="Canais Abertos",Futura
 https://live.lixe.net/hls/g3/Futura%20TV/index.m3u8
-#EXTINF:-1 tvg-id="globo" tvg-name="Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="globo-am" tvg-name="Globo AM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo AM
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/globo-am.m3u8
 #EXTINF:-1 tvg-id="globo-ce" tvg-name="Globo CE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo CE
@@ -172,6 +170,8 @@ http://79.127.238.228:14093
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/globo-pb.m3u8
 #EXTINF:-1 tvg-id="globo-pe" tvg-name="Globo PE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo PE
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/globo-pe.m3u8
+#EXTINF:-1 tvg-id="globo" tvg-name="Globo RJ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo RJ
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="globo-rs" tvg-name="Globo RS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo RS
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/globo-rs.m3u8
 #EXTINF:-1 tvg-id="globo-sp" tvg-name="Globo SP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo SP

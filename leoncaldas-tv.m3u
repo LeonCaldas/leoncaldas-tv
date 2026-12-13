@@ -158,7 +158,7 @@ https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="foodnetwork" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Food-Network-Logo.svg/500px-Food-Network-Logo.svg.png" group-title="Entretenimento",Food Network
 https://live.lixe.net/hls/g3/Food%20Network%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="fox-kids-webtv" tvg-name="Fox Kids WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/FOX_Kids_logo.svg/500px-FOX_Kids_logo.svg.png" group-title="WebTV",Fox Kids WebTV
+#EXTINF:-1 tvg-id="fox-kids-webtv" tvg-name="Fox Kids WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/Fox_Kids_Network_1996.png" group-title="WebTV",Fox Kids WebTV
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 #EXTINF:-1 tvg-id="france-24-es" tvg-name="France 24 (Espanhol)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/500px-France_24_logo_%282013%29.svg.png" group-title="Notícias",France 24 (Espanhol)
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8

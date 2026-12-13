@@ -13,6 +13,8 @@ https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazend
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazenda-5.m3u8
 #EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News (EUA)" tvg-logo="https://yt3.googleusercontent.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",ABC News (EUA)
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="adrenalina-pura-tv" tvg-name="Adrenalina Pura TV" tvg-logo="https://images.pluto.tv/channels/61b790b985706b00072cb797/colorLogoPNG.png" group-title="Filmes e Séries;KE TV",Adrenalina Pura TV
+https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 #EXTINF:-1 tvg-id="adult-swim" tvg-name="Adult Swim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Adult_Swim_logo_%28v2%29.svg/500px-Adult_Swim_logo_%28v2%29.svg.png" group-title="Filmes e Séries",Adult Swim
 https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8
 #EXTINF:-1 tvg-id="ae" tvg-name="AE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/500px-A%26E_Network_logo.svg.png" group-title="Entretenimento",AE
@@ -54,6 +56,8 @@ https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/benfica-tv.m3u8
 #EXTINF:-1 tvg-id="bis" tvg-name="BIS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_of_Bis.svg/500px-Logo_of_Bis.svg.png" group-title="Entretenimento",BIS
 https://live.lixe.net/hls/g3/BIS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="bmc-news" tvg-name="BM&C News" tvg-logo="https://i.imgur.com/pOUY2Uz.png" group-title="Notícias;KE TV",BM&C News
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="canal-11" tvg-name="Canal 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Logo_Canal_11_FPF.svg/500px-Logo_Canal_11_FPF.svg.png" group-title="Internacional",Canal 11
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/canal-11.m3u8
 #EXTINF:-1 tvg-id="canal-brasil" tvg-name="Canal Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Logotipo_do_Canal_Brasil_%282020%29.svg/250px-Logotipo_do_Canal_Brasil_%282020%29.svg.png" group-title="Filmes e Séries",Canal Brasil
@@ -82,6 +86,8 @@ https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-o
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/chaves-24h.m3u8
 #EXTINF:-1 tvg-id="cinemax" tvg-name="Cinemax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Cinemax_logo_logo.png" group-title="Filmes e Séries",Cinemax
 https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="classique-tv" tvg-name="Classique TV Séries" tvg-logo="https://i.imgur.com/rHxcraT.png" group-title="Filmes e Séries;KE TV",Classique TV Séries
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="clubbing-tv" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="Clipes",Clubbing TV
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="cnn-brasil" tvg-name="CNN Brasil" tvg-logo="https://yt3.googleusercontent.com/5YL-zwHIAMhDZkRYCxzcPJBI4UwN5cuthbsYdtaqvWelN1xer6VtAurbBtf6XVG7wrevPs_0=s176-c-k-c0x00ffffff-no-rj" group-title="Notícias",CNN Brasil
@@ -92,6 +98,8 @@ https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/a
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/cnn-portugal.m3u8
 #EXTINF:-1 tvg-id="combate" tvg-name="Combate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Combate_logo.svg/500px-Combate_logo.svg.png" group-title="Esporte",Combate
 https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="comedy-central" tvg-name="Comedy Central" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="Entretenimento;KE TV",Comedy Central
+https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="curta" tvg-name="Curta!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/CurtaRelevante.png" group-title="Entretenimento",Curta!
 https://live.lixe.net/hls/g3/Curta%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="discoverychannel" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-_Logo_2019.svg/500px-Discovery_Channel_-_Logo_2019.svg.png" group-title="Documentários",Discovery Channel
@@ -112,6 +120,8 @@ https://live.lixe.net/hls/g3/DISCOVERY%20TURBO%20HD%2B%20TV/index.m3u8
 https://live.lixe.net/hls/g3/DISCOVERY%20WORLD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="dreamworks" tvg-name="DreamWorks" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/DreamWorks_Pictures.svg/500px-DreamWorks_Pictures.svg.png" group-title="Infantil",DreamWorks
 https://cdn-5.nxplay.com.br/DREAMWORKS/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="drive-channel" tvg-name="Drive Channel" tvg-logo="https://drivechannel.com.br/fotos/logo.png" group-title="Esporte;KE TV",Drive Channel
+https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
 #EXTINF:-1 tvg-id="dumdum" tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/DumDum_logo.svg/500px-DumDum_logo.svg.png" group-title="Infantil",DumDum
 http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="https://yt3.googleusercontent.com/NSOdTQTWlqMy8O_j32dx-ftfTCHMOt04Hm7KZ4pfAK6-eQzQSZMWvvss90kG8KQfJ7iNP3phyA=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",DW News
@@ -140,14 +150,20 @@ https://eitvplay.appmembers.com.br/event23/index.m3u8
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
 #EXTINF:-1 tvg-id="fashiontv" tvg-name="Fashion TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Fashion_TV_logo_2017.svg/500px-Fashion_TV_logo_2017.svg.png" group-title="Entretenimento",Fashion TV
 https://live.lixe.net/hls/g3/Fashion%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-id="filmelier-tv" tvg-name="Filmelier TV" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="Filmes e Séries;KE TV",Filmelier TV
+https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
 #EXTINF:-1 tvg-id="fishtv" tvg-name="Fish TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Fish_TV_logo_2022.svg/500px-Fish_TV_logo_2022.svg.png" group-title="Esporte",Fish TV
 https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-id="fonte-tv" tvg-name="Fonte TV" tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="Religioso;KE TV",Fonte TV
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="foodnetwork" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Food-Network-Logo.svg/500px-Food-Network-Logo.svg.png" group-title="Entretenimento",Food Network
 https://live.lixe.net/hls/g3/Food%20Network%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="fox-kids-webtv" tvg-name="Fox Kids WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/FOX_Kids_logo.svg/500px-FOX_Kids_logo.svg.png" group-title="WebTV",Fox Kids WebTV
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 #EXTINF:-1 tvg-id="france-24-es" tvg-name="France 24 (Espanhol)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/500px-France_24_logo_%282013%29.svg.png" group-title="Notícias",France 24 (Espanhol)
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="fuel-tv-brasil" tvg-name="Fuel TV Brasil" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/fueltv/lg/200X200_CHANNEL_LOGO.png" group-title="Esporte;KE TV",Fuel TV Brasil
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbr-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="fuji-tv" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e9/Fuji_TV_logo.svg/500px-Fuji_TV_logo.svg.png" group-title="TV Japonesa",Fuji TV
 https://fujitv4.mov3.co/hls/fujitv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="futura" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/500px-Canal_Futura_2022.svg.png" group-title="Canais Abertos",Futura
@@ -186,6 +202,8 @@ https://live.lixe.net/hls/g1/GLOOBINHO%20TV/index.m3u8
 https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="gospel-cartoon" tvg-name="Gospel Cartoon" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgU-_tGEOW7dAurVSb5p4Ix9MmhyKAmlmmNMpg1JVDVhkoPvcgKdbsLstFeCyqRIqG5nwxudieiC4wbf_vb6Q_Cawl-me6kWjjAAqko01PteuB7iKPWV5c7NuM7QSZjUdUM6XzPaqWH9290rsiQ6vevpKBFeZA3Fr9GnlfqXlkErIEQWJk1i_3z3RgfbvQ/s400/logo-gospel.png" group-title="WebTV",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="gospel-movie" tvg-name="Gospel Movie" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="Religioso;KE TV",Gospel Movie
+https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-id="hbo" tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO
 https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hbo2" tvg-name="HBO 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="HBO",HBO 2
@@ -222,6 +240,8 @@ http://170.83.16.50/LIFETIME/index.m3u8
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="mais-tv-brasil" tvg-name="Mais TV Brasil" tvg-logo="https://maistvbrasil.com.br/logo.png" group-title="Clipes",Mais TV Brasil
 https://v2.cloudecast.com/maistv/index.m3u8
+#EXTINF:-1 tvg-id="masterchef-brasil" tvg-name="MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG.png" group-title="Entretenimento;KE TV",MasterChef Brasil
+https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
 #EXTINF:-1 tvg-id="mbs-news" tvg-name="MBS Notícias" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" group-title="TV Japonesa",MBS Notícias
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="megapix" tvg-name="Megapix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/Megapix.png" group-title="Filmes e Séries",Megapix
@@ -230,6 +250,8 @@ https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="movies-webtv" tvg-name="Movies WebTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkm6DVYvhfS3wx3gnxbWaZuI2e4H1HMy9DixbMBJD_g5ASoKgpEcCZkm-k5VL_Nyp8E6OSs3R7pzCu4Wc5G5U-YE7NeVZvXFC9aTpA-d2SSgJVxkPqp0P49FOfTYCAfzAtNWCZQCmh6GK-0wXaOa_as6wySuE8hdXH6SskPz4Fv93z5EEANujJ7UOxEpY/s400/logo-movies.png" group-title="WebTV",Movies WebTV
 https://stmv2.srvif.com/movies1/movies1/playlist.m3u8
+#EXTINF:-1 tvg-id="mr-bean" tvg-name="Mr Bean" tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/colorLogoPNG.png" group-title="Infantil;KE TV",Mr Bean
+https://jmp2.uk/plu-69fca7dd2387729708faa32c.m3u8
 #EXTINF:-1 tvg-id="mtv-biggest-pop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="Clipes",MTV Biggest Pop
 https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 #EXTINF:-1 tvg-id="mtv-classic" tvg-name="MTV Classic" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="Clipes",MTV Classic
@@ -248,6 +270,8 @@ https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_ch
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="nhk" tvg-name="NHK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/NHK_logo_2020.svg/500px-NHK_logo_2020.svg.png" group-title="TV Japonesa",NHK
 https://nhk4.mov3.co/hls/nhk.m3u8|Referer=https://mov3.co/
+#EXTINF:-1 tvg-id="nicktoons-brasil" tvg-name="NickToons Brasil" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG.png" group-title="Infantil;KE TV",NickToons Brasil
+https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
 #EXTINF:-1 tvg-id="ntv-japao" tvg-name="Nippon TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/500px-Nippon_TV_logo_2014.svg.png" group-title="TV Japonesa",Nippon TV
 https://ntv5.mov3.co/hls/ntv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="now-70s" tvg-name="Now 70s" tvg-logo="https://i.imgur.com/qiCCX5X.png" group-title="Clipes",Now 70s
@@ -258,6 +282,10 @@ https://amg01076-lightning-amg01076c2-tcl-us-2470.playouts.now.amagi.tv/playlist
 https://cdn-5.nxplay.com.br/NSPORTS/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="ntoons-webtv" tvg-name="NToons WebTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7oAFehE7NHbJHCKKGVVJq-o3Uh7YcurI9Ow&s" group-title="WebTV",NToons WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-id="on-fm" tvg-name="ON FM Portugal" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" group-title="Internacional;KE TV",ON FM Portugal
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="os-smurfs" tvg-name="Os Smurfs" tvg-logo="https://images.pluto.tv/channels/68b88ae1943f6fb1fb2ad749/colorLogoPNG.png" group-title="Infantil;KE TV",Os Smurfs
+https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
 #EXTINF:-1 tvg-id="paramountplus" tvg-name="Paramount+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+
 https://live.lixe.net/hls/g3/Paramount%2B%201%20TV/index.m3u8
 #EXTINF:-1 tvg-id="paramountplus2" tvg-name="Paramount+ 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+ 2
@@ -268,6 +296,12 @@ https://live.lixe.net/hls/g0/Paramount%2B%203%20TV/index.m3u8
 https://live.lixe.net/hls/g0/Paramount%2B%204%20TV/index.m3u8
 #EXTINF:-1 tvg-id="playtv" tvg-name="PlayTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png" group-title="Canais Abertos",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-anime" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG.png" group-title="Infantil;KE TV",Pluto TV Anime
+https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-retro" tvg-name="Pluto TV Retrô" tvg-logo="https://images.pluto.tv/channels/5f1212ad1728050007a523b8/colorLogoPNG.png" group-title="Filmes e Séries;KE TV",Pluto TV Retrô
+https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
+#EXTINF:-1 tvg-id="terror-trash" tvg-name="Pluto TV Terror Trash" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" group-title="Filmes e Séries;KE TV",Pluto TV Terror Trash
+https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 #EXTINF:-1 tvg-id="pokemon-tv" tvg-name="Pokémon TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Pokemon_logo.png" group-title="Infantil",Pokémon TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -301,6 +335,8 @@ https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%203%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%204%20TV/index.m3u8
 #EXTINF:-1 tvg-id="qello-concerts" tvg-name="Qello Concerts" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Clipes",Qello Concerts
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="racer-brasil" tvg-name="Racer Brasil" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Esporte;KE TV",Racer Brasil
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/7N_Sports/MAVTV_Brasil_BR/MAVTV_Brasil.m3u8
 #EXTINF:-1 tvg-id="rba-tv" tvg-name="RBA TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Band_RBA_Logo.png/500px-Band_RBA_Logo.png" group-title="Canais Abertos",RBA TV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="record" tvg-name="Record" tvg-logo="https://yt3.googleusercontent.com/9GrjdnZYbKM6F4uWXI8aM6D-7o9AsqCMnR0x-k8auFI_44JXGA6uYpHzpDRhbweKiTEFwYcsTQ=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Record
@@ -315,6 +351,8 @@ https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/record-rj.m3u8
 #EXTINF:-1 tvg-id="record-sp" tvg-name="Record SP" tvg-logo="https://yt3.googleusercontent.com/9GrjdnZYbKM6F4uWXI8aM6D-7o9AsqCMnR0x-k8auFI_44JXGA6uYpHzpDRhbweKiTEFwYcsTQ=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Record SP
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/record-sp.m3u8
+#EXTINF:-1 tvg-id="red-bull-tv" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Esporte;KE TV",Red Bull TV
+https://linear-1026.frequency.stream/dist/lg-br/1026/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/25/Rede_Brasil_De_Televis%C3%A3o_2023.png" group-title="Canais Abertos",Rede Brasil
 https://live.lixe.net/hls/g2/Rede%20Brasil%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="rede-familia" tvg-name="Rede Família" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/RFTV_logo_2023.png?width=500" group-title="Canais Abertos",Rede Família
@@ -323,8 +361,12 @@ http://186.219.52.187/rede_familia/index.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-minas" tvg-name="Rede Minas" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_da_Rede_Minas.svg?width=500" group-title="Canais Abertos",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-mundo" tvg-name="Rede Mundo" tvg-logo="https://www.redemundotv.com.br/uploads/2026/20261121163203-b753ec-LOGOHORIZONTALSITE2.png" group-title="Canais Abertos;KE TV",Rede Mundo
+https://cdn.br10.sbs/memfs/db7562c5-6ba7-47a3-9c0c-ca6cf779ac62.m3u8
 #EXTINF:-1 tvg-id="rede-ngt" tvg-name="Rede NGT" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Logo_da_Rede_NGT_-_2021.png/500px-Logo_da_Rede_NGT_-_2021.png" group-title="Canais Abertos",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
+#EXTINF:-1 tvg-id="rede-plenitude" tvg-name="Rede Plenitude" tvg-logo="https://www.plenitudedotronodedeus.com.br/wp-content/uploads/2019/03/logo-transparente.png" group-title="Religioso;KE TV",Rede Plenitude
+https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-super" tvg-name="Rede Super" tvg-logo="https://yt3.googleusercontent.com/AruTEMr7Zkr5ucDTYI5IhhKMKcK3mXymoWy-QV8sC3SWnsDeTFhZ2pb4h08g-TxkLJRe9fHt=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Rede Super
 https://live.lixe.net/hls/g5/Rede%20Super%20TV/index.m3u8
 #EXTINF:-1 tvg-id="rede-vida" tvg-name="Rede Vida" tvg-logo="https://yt3.googleusercontent.com/Lj9O8OlU8uqjU0-5LDVZS85KKhwGEQk1IjvN5u_YXRAwKOd3FA2or8OzyR4lhVZqPNIZDV1DfdI=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Rede Vida
@@ -335,6 +377,8 @@ https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="rtve-24h" tvg-name="RTVE 24h (Espanha)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kbUogYAMt4zNR7yq8JAh5DfwnDLaFhXqPOVzjXwWjJBm4=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",RTVE 24h (Espanha)
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-id="runtime" tvg-name="Runtime" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/colorLogoPNG.png" group-title="Filmes e Séries;KE TV",Runtime
+https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8
 #EXTINF:-1 tvg-id="saborearte" tvg-name="Sabor e Arte" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Logotipo_do_Sabor_%26_Arte.svg/500px-Logotipo_do_Sabor_%26_Arte.svg.png" group-title="Entretenimento",Sabor e Arte
 https://live.lixe.net/hls/g3/Sabor%20%26%20Arte%20TV/index.m3u8
 #EXTINF:-1 tvg-id="sbt" tvg-name="SBT Nacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/SBT-Logotipo-2021.png" group-title="Canais Abertos",SBT Nacional
@@ -345,10 +389,20 @@ https://sbtnews.maissbt.com/index.m3u8
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/sbt-rj.m3u8
 #EXTINF:-1 tvg-id="sbt-sp" tvg-name="SBT SP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/SBT-Logotipo-2021.png" group-title="Canais Abertos",SBT SP
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/sbt-sp.m3u8
+#EXTINF:-1 tvg-id="sft-combat" tvg-name="SFT Combat" tvg-logo="https://lge-static.ottera.tv/prod/hrm/linear_channel/anamorphic-logo/400x200/fc8sy-v4ix9wydbfbegukocveydophhpdmhxe8e_vka_copy.png" group-title="Esporte;KE TV",SFT Combat
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17008&avod=1&coppa=0
+#EXTINF:-1 tvg-id="sgc-tv" tvg-name="SGC TV Rondônia" tvg-logo="https://sgc.com.br/2022/assets/images/sgc.png" group-title="Canais Abertos;KE TV",SGC TV Rondônia
+https://5b33b873179a2.streamlock.net:1443/canal17/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="sic-alta-definicao" tvg-name="SIC Alta Definição" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICAltaDefinicao.pt.png" group-title="Internacional;KE TV",SIC Alta Definição
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
+#EXTINF:-1 tvg-id="sic-replay" tvg-name="SIC Replay" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICReplay.pt.png" group-title="Internacional;KE TV",SIC Replay
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
 #EXTINF:-1 tvg-id="sonychannel" tvg-name="Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Sony_Channel_Logo_2019.svg/500px-Sony_Channel_Logo_2019.svg.png" group-title="Filmes e Séries",Sony Channel
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="sonymovies" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Filmes e Séries",Sony Movies
 http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="sony-one-shark-tank-brasil" tvg-name="Sony One Shark Tank Brasil" tvg-logo="https://images.pluto.tv/channels/6647c0b91050b60008390de4/colorLogoPNG.png" group-title="Entretenimento;KE TV",Sony One Shark Tank Brasil
+https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8
 #EXTINF:-1 tvg-id="space" tvg-name="Space" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/500px-SpaceLogo.svg.png" group-title="Filmes e Séries",Space
 https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="sport-tv-1" tvg-name="Sport TV 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sport_TV1_%282023%29.svg/500px-Sport_TV1_%282023%29.svg.png" group-title="Internacional",Sport TV 1
@@ -381,6 +435,8 @@ https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/5eed
 https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/4c0200427a87bd327084ba80038ae627/error.txt
 #EXTINF:-1 tvg-id="studiouniversal" tvg-name="Studio Universal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/500px-Logo_Studio_Universal.svg.png" group-title="Filmes e Séries",Studio Universal
 https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tastemade-brasil" tvg-name="Tastemade Brasil" tvg-logo="https://images.pluto.tv/channels/5fd1419a3b4f4b000773ba85/colorLogoPNG.png" group-title="Entretenimento;KE TV",Tastemade Brasil
+https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
 #EXTINF:-1 tvg-id="tbs-japao" tvg-name="TBS Japão" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/500px-TBS_2020.svg.png" group-title="TV Japonesa",TBS Japão
 https://tbs5.mov3.co/hls/tbs.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="telecine-action" tvg-name="Telecine Action" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Telecine_Action_Logo_2021_%2840689%29.png" group-title="Telecine",Telecine Action
@@ -397,6 +453,8 @@ https://live.lixe.net/hls/g4/Telecine%20Premium%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g8/Telecine%20Touch%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="terraviva" tvg-name="Terraviva" tvg-logo="https://yt3.googleusercontent.com/9UoWE7YXPJULhR8hpreQvxGe2AoAtuq2FhnqAxWo1M4C1oeZjihVSXcrN848_PXxJvV19tTK0h0=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",Terraviva
 https://live.lixe.net/hls/g8/Terra%20Viva%20TV/index.m3u8
+#EXTINF:-1 tvg-id="thats-80s" tvg-name="That's 80s" tvg-logo="https://images.pluto.tv/channels/69ef54f3c700cf0140272def/colorLogoPNG.png" group-title="Clipes;KE TV",That's 80s
+https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8
 #EXTINF:-1 tvg-id="times-brasil" tvg-name="Times Brasil (CNBC)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" group-title="Notícias",Times Brasil (CNBC)
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-id="tlc" tvg-name="TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/500px-TLC_Logo.svg.png" group-title="Entretenimento",TLC
@@ -433,18 +491,30 @@ https://tvasahi.mov3.co/hls/tvasahi.m3u8|Referer=https://mov3.co/
 https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-brasil" tvg-name="TV Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/TV_Brasil_logo_2023.svg/500px-TV_Brasil_logo_2023.svg.png" group-title="Canais Abertos",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="cancao-nova" tvg-name="TV Canção Nova" tvg-logo="https://yt3.googleusercontent.com/57iHbMmPb0hkCV6EZgkQcrVteNhzLlzgfjwYzs4DQaSkqBKlTsROL5bwEWXUNaKCFMHHlG5P=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Canção Nova
-https://live.lixe.net/hls/g3/Cancao%20Nova%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tv-brasil-angola" tvg-name="TV Brasil Angola" tvg-logo="https://play-lh.googleusercontent.com/v4XLGUJyswR62q8d5Cf6EqNiLQeGhYTsK8n54_fSXUTcPmzeyhwq2aOYOmLhwOcKwoY50GfC5TVVSlJKjPYR=w512-h512" group-title="Religioso;KE TV",TV Brasil Angola
+https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-camara" tvg-name="TV Câmara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Marca_TV_C%C3%A2mara_-_2018.png" group-title="Canais Abertos",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="cancao-nova" tvg-name="TV Canção Nova" tvg-logo="https://yt3.googleusercontent.com/57iHbMmPb0hkCV6EZgkQcrVteNhzLlzgfjwYzs4DQaSkqBKlTsROL5bwEWXUNaKCFMHHlG5P=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Canção Nova
+https://live.lixe.net/hls/g3/Cancao%20Nova%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tv-cidade-verde-cuiaba" tvg-name="TV Cidade Verde Cuiabá" tvg-logo="https://www.cidadeverdenews.com.br/logo.png" group-title="Canais Abertos;KE TV",TV Cidade Verde Cuiabá
+https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
+#EXTINF:-1 tvg-id="tv-clube-rn" tvg-name="TV Clube RN" tvg-logo="https://clubenewsrn.com.br/wp-content/themes/clube-news/assets/img/tvclube-name.webp" group-title="Canais Abertos;KE TV",TV Clube RN
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-cultura" tvg-name="TV Cultura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/TV_Cultura_logo.png" group-title="Canais Abertos",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="tv-evangelizar" tvg-name="TV Evangelizar" tvg-logo="https://yt3.googleusercontent.com/u2fY7cUohDjKxtjmPs-MUuiYV47CbsGFTpc5ksFJdmvEwOQ8ebcrve7jG4lmme0cjOYb5dYO7g=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Evangelizar
 https://live.lixe.net/hls/g3/TV%20EVANGELIZAR%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tv-feliz" tvg-name="TV Feliz" tvg-logo="https://www.tvfeliz.com.br/wp-content/uploads/sites/61/2025/02/cropped-Logo04.png" group-title="Religioso;KE TV",TV Feliz
+https://video01.logicahost.com.br/tvfeliz/tvfeliz/playlist.m3u8
 #EXTINF:-1 tvg-id="tvgazeta" tvg-name="TV Gazeta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/TV_Gazeta_2026.svg/500px-TV_Gazeta_2026.svg.png" group-title="Canais Abertos",TV Gazeta
 https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tv-justica" tvg-name="TV Justiça" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/TV_Justi%C3%A7a_logo_(2024-2026).png?width=500" group-title="Canais Abertos",TV Justiça
 http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 tvg-id="tv-mana-brasil" tvg-name="TV Maná Brasil" tvg-logo="https://i.imgur.com/AFb712e.png" group-title="Religioso;KE TV",TV Maná Brasil
+https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-mana-mocambique" tvg-name="TV Maná Moçambique" tvg-logo="https://i.imgur.com/R5YrV5s.png" group-title="Religioso;KE TV",TV Maná Moçambique
+https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-meio-norte" tvg-name="TV Meio Norte" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/TV_Meio_Norte_2025_logo.jpg/500px-TV_Meio_Norte_2025_logo.jpg" group-title="Canais Abertos",TV Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="tv-mundial" tvg-name="TV Mundial" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nhZbF6KyS20xqBOxCQssP4k_DsHpTo75iLAxJBEBVoA29uk0fv5cejdx87SOdmd9rZAw=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Mundial
@@ -455,10 +525,10 @@ https://live.lixe.net/hls/g3/Novo%20Tempo%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TV%20Pai%20Eterno%20TV/index.m3u8
 #EXTINF:-1 tvg-id="tvratimbum" tvg-name="TV Ra Tim Bum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" group-title="Infantil",TV Ra Tim Bum
 https://live.lixe.net/hls/g7/Ra%20Tim%20Bum%20TV/index.m3u8
-#EXTINF:-1 tvg-id="tv-senado" tvg-name="TV Senado" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/TV_Senado_%28Brasil%29_logo.svg/960px-TV_Senado_%28Brasil%29_logo.svg.png" group-title="Canais Abertos",TV Senado
-http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="tv-seculo-21" tvg-name="TV Século 21" tvg-logo="https://yt3.googleusercontent.com/7pxacWyDWrc0dQ-TudEoMmazfk_Aj8Zto3i9a1m_LeVFkXx0EgVKkyUgcZdeml_Om0iifDeF=s176-c-k-c0x00ffffff-no-rj" group-title="Canais Abertos",TV Século 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-senado" tvg-name="TV Senado" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/TV_Senado_%28Brasil%29_logo.svg/960px-TV_Senado_%28Brasil%29_logo.svg.png" group-title="Canais Abertos",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="tv-series-webtv" tvg-name="TV Séries WebTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigjwEI4FqMD3wW0qP0HorCRRaJI0eSLMytuCSZdm6iqob6_T1ZFfIVLoW0jYYEUvbHLlAWkN1gwKzaE2RFo3EAowO0ZwFpCXAUro7HyqsWqOX41KGy9PDpGUKIGeJuowWZ1GTDr_WCxngvXA7dWOgRQ_NmGF29AdGEMaUAZ-QZRi6Kabh2w14QWY-V4Gg/s400/logo-tv-series.png" group-title="WebTV",TV Séries WebTV
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-tokyo" tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/TV_Tokyo_logo_20110629.svg/500px-TV_Tokyo_logo_20110629.svg.png" group-title="TV Japonesa",TV Tokyo
@@ -467,12 +537,18 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8|Referer=https://mov3.co/
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="tvi" tvg-name="TVI" tvg-logo="https://tvi.iol.pt/icons/favicon-196x196.png" group-title="Internacional",TVI
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/tvi.m3u8
+#EXTINF:-1 tvg-id="tvi-ficcao" tvg-name="TVI Ficção" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="Internacional;KE TV",TVI Ficção
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI_Ficcao.m3u8
 #EXTINF:-1 tvg-id="tvi-internacional" tvg-name="TVI Internacional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/TVI_Internacional_%282017%29.png/500px-TVI_Internacional_%282017%29.png" group-title="Internacional",TVI Internacional
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/tvi-internacional.m3u8
+#EXTINF:-1 tvg-id="tvi-reality" tvg-name="TVI Reality" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVIReality.pt.png" group-title="Internacional;KE TV",TVI Reality
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI_Reality.m3u8
 #EXTINF:-1 tvg-id="universaltv" tvg-name="Universal TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Universal_TV_HD.svg/500px-Universal_TV_HD.svg.png" group-title="Filmes e Séries",Universal TV
 https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="usa" tvg-name="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/USA_Network_2020.svg/500px-USA_Network_2020.svg.png" group-title="Filmes e Séries",USA
 https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8
+#EXTINF:-1 tvg-id="v-mais-tvi" tvg-name="V+ TVI" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/VPlusTVI.pt.png" group-title="Internacional;KE TV",V+ TVI
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/Vmais_TVI.m3u8
 #EXTINF:-1 tvg-id="veja-mais-tv" tvg-name="VEJA+ TV" tvg-logo="https://yt3.googleusercontent.com/hs38K6IWkIOYBCJSktKWG6evViV0yoh-iGL0O4ufKtlt08g5FsE2fabMhRQIqNM5GoPeWWrgMQ=s900-c-k-c0x00ffffff-no-rj" group-title="Notícias",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="vevo-latino" tvg-name="Vevo Latino" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="Clipes",Vevo Latino

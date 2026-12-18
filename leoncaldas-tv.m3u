@@ -3,16 +3,6 @@
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="a-bola" tvg-name="A Bola TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b2/A_Bola_TV_logo.png" group-title="Internacional",A Bola TV
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-bola.m3u8
-#EXTINF:-1 tvg-id="a-fazenda-1" tvg-name="A Fazenda 18 — Câmera 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="Reality Show",A Fazenda 18 — Câmera 1
-https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazenda-1.m3u8
-#EXTINF:-1 tvg-id="a-fazenda-2" tvg-name="A Fazenda 18 — Câmera 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="Reality Show",A Fazenda 18 — Câmera 2
-https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazenda-2.m3u8
-#EXTINF:-1 tvg-id="a-fazenda-3" tvg-name="A Fazenda 18 — Câmera 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="Reality Show",A Fazenda 18 — Câmera 3
-https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazenda-3.m3u8
-#EXTINF:-1 tvg-id="a-fazenda-4" tvg-name="A Fazenda 18 — Câmera 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="Reality Show",A Fazenda 18 — Câmera 4
-https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazenda-4.m3u8
-#EXTINF:-1 tvg-id="a-fazenda-5" tvg-name="A Fazenda 18 — Câmera 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="Reality Show",A Fazenda 18 — Câmera 5
-https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-fazenda-5.m3u8
 #EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News (EUA)" tvg-logo="https://yt3.googleusercontent.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",ABC News (EUA)
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 #EXTINF:-1 tvg-id="adesso-tv" tvg-name="Adesso TV" tvg-logo="https://i.imgur.com/KgetM8j.png" group-title="Infantil;KE TV",Adesso TV
@@ -175,6 +165,8 @@ https://live.lixe.net/hls/g3/DISCOVERY%20TURBO%20HD%2B%20TV/index.m3u8
 https://live.lixe.net/hls/g3/DISCOVERY%20WORLD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="dreamworks" tvg-name="DreamWorks" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJbw260K-DZlFQVFXQR0tBTbiOuAGPkbxot8PpmGK2UxzwwbplmhrOx_01i6dZax9iL4jQYKUtkDlCBeI4JN39I3jAESWxUCylBQ73JYvepwmogF27fKgLXXBnwnPBVW0uy39qNznipLdOC9ruoLjAnsGfydLrw78OgbNRpz6o84XB1u8uyuJbCKIt8AI/s1600/dreamworks.png" group-title="Infantil",DreamWorks
 https://cdn-5.nxplay.com.br/DREAMWORKS/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="dog-tv" tvg-name="Dog TV" tvg-logo="https://pixcdn.cfd/stella/img/MkBG8r/logo.png" group-title="Entretenimento",Dog TV
+https://live.lixe.net/hls/g3/DOG%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="drive-channel" tvg-name="Drive Channel" tvg-logo="https://drivechannel.com.br/fotos/logo.png" group-title="Esporte;KE TV",Drive Channel
 https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
 #EXTINF:-1 tvg-id="dumdum" tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/DumDum_logo.svg/500px-DumDum_logo.svg.png" group-title="Infantil",DumDum

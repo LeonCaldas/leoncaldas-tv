@@ -8,26 +8,6 @@
     <display-name lang="pt">A Bola TV</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/en/b/b2/A_Bola_TV_logo.png" />
   </channel>
-  <channel id="a-fazenda-1">
-    <display-name lang="pt">A Fazenda 18 — Câmera 1</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" />
-  </channel>
-  <channel id="a-fazenda-2">
-    <display-name lang="pt">A Fazenda 18 — Câmera 2</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" />
-  </channel>
-  <channel id="a-fazenda-3">
-    <display-name lang="pt">A Fazenda 18 — Câmera 3</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" />
-  </channel>
-  <channel id="a-fazenda-4">
-    <display-name lang="pt">A Fazenda 18 — Câmera 4</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" />
-  </channel>
-  <channel id="a-fazenda-5">
-    <display-name lang="pt">A Fazenda 18 — Câmera 5</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" />
-  </channel>
   <channel id="abc-news">
     <display-name lang="pt">ABC News (EUA)</display-name>
     <icon src="https://yt3.googleusercontent.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s176-c-k-c0x00ffffff-no-rj" />
@@ -303,6 +283,10 @@
   <channel id="dreamworks">
     <display-name lang="pt">DreamWorks</display-name>
     <icon src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJbw260K-DZlFQVFXQR0tBTbiOuAGPkbxot8PpmGK2UxzwwbplmhrOx_01i6dZax9iL4jQYKUtkDlCBeI4JN39I3jAESWxUCylBQ73JYvepwmogF27fKgLXXBnwnPBVW0uy39qNznipLdOC9ruoLjAnsGfydLrw78OgbNRpz6o84XB1u8uyuJbCKIt8AI/s1600/dreamworks.png" />
+  </channel>
+  <channel id="dog-tv">
+    <display-name lang="pt">Dog TV</display-name>
+    <icon src="https://pixcdn.cfd/stella/img/MkBG8r/logo.png" />
   </channel>
   <channel id="drive-channel">
     <display-name lang="pt">Drive Channel</display-name>
@@ -1492,10 +1476,6 @@
     <display-name lang="pt">YTS Yamagata TV</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/YTS2024.svg/500px-YTS2024.svg.png" />
   </channel>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="a-bola">
-    <title lang="pt">Jogos Do Mediterrâneo</title>
-    <desc lang="pt">Mediterranean Games - Sea Unites Us All é um projeto de mídia produzido pela ICARUS Sports para destacar os Jogos do Mediterrâneo de 2022 em Oran, Argélia. A ICARUS Sports atua como parceira de mídia para este e muitos outros eventos com foco no Mediterrâneo. Esta temporada tem 6 episódios de 26 minutos cada. Mediterranean Games - Sea Unites Us All é um projeto de mídia produzido pela ICARUS Sports para destacar os Jogos do Mediterrâneo de 2022 em Oran, Argélia. A ICARUS Sports atua como parceira de mídia para este e muitos outros eventos com foco no Mediterrâneo. Esta temporada tem 6 episódios de 26 minutos cada.</desc>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="a-bola">
     <title lang="pt">A Bola Da Noite</title>
     <desc lang="pt">Espaço informativo da noite. Espaço informativo da noite.</desc>
@@ -2163,14 +2143,6 @@
   <programme start="20261219010729 +0000" stop="20261219032936 +0000" channel="adrenalina-pura-tv">
     <title lang="pt">Rota de Fuga</title>
     <desc lang="pt">Com Stallone e Schwarzenegger. Um especialista precisa fugir da prisão mais segura.</desc>
-  </programme>
-  <programme start="20261218011000 +0000" stop="20261218012100 +0000" channel="adult-swim">
-    <title lang="pt">Smiling Friends</title>
-    <desc lang="pt">Uma pequena empresa dedicada a levar felicidade a todos os lugares recebe um pedido de ajuda de uma mãe que quer fazer o seu filho sorrir novamente. Mas essa tarefa será mais complicada do que parece.</desc>
-  </programme>
-  <programme start="20261218012100 +0000" stop="20261218013200 +0000" channel="adult-swim">
-    <title lang="pt">Robot Chicken</title>
-    <desc lang="pt">Animação stop-motion protagonizada por alguns bonequinhos com os quais é melhor não brincar com mais piadas por minuto do que uma mente pode digerir.</desc>
   </programme>
   <programme start="20261218013200 +0000" stop="20261218015700 +0000" channel="adult-swim">
     <title lang="pt">Rick &amp; Morty</title>
@@ -4402,9 +4374,6 @@
     <title lang="pt">SBT Notícias</title>
     <desc lang="pt">Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="arte1">
-    <title lang="pt">Um.Artista: Kboco</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="arte1">
     <title lang="pt">Material Bruto: Joel Yamaji</title>
   </programme>
@@ -5060,12 +5029,6 @@
   <programme start="20261221023500 +0000" stop="20261221033000 +0000" channel="axn">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261218002500 +0000" stop="20261218012000 +0000" channel="band">
-    <title lang="pt">Show da Fé</title>
-  </programme>
-  <programme start="20261218012000 +0000" stop="20261218013000 +0000" channel="band">
-    <title lang="pt">Band Notícias</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218030000 +0000" channel="band">
     <title lang="pt">Linha de Combate</title>
   </programme>
@@ -5524,14 +5487,6 @@
   </programme>
   <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="bandnews">
     <title lang="pt">BandNews DOCs</title>
-  </programme>
-  <programme start="20261218002500 +0000" stop="20261218012000 +0000" channel="band-rj">
-    <title lang="pt">Show da Fé</title>
-    <desc lang="pt">Acompanhe depoimentos, testemunhos e histórias surpreendentes de amor e de superação. Com uma ótica cristã, o programa leva o Evangelho de Jesus Cristo aos quatro cantos do mundo e difunde a reveladora Palavra de Deus.</desc>
-  </programme>
-  <programme start="20261218012000 +0000" stop="20261218013000 +0000" channel="band-rj">
-    <title lang="pt">Band Notícias</title>
-    <desc lang="pt">Acompanhe o programa que traz opinião e foco nos principais temas do dia.</desc>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218030000 +0000" channel="band-rj">
     <title lang="pt">Linha de Combate</title>
@@ -8333,10 +8288,6 @@
   <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="canal-do-boi">
     <title lang="pt">Grandes Criatórios</title>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="canalgov">
-    <title lang="pt">Caminhos da Reportagem</title>
-    <desc lang="pt">Jornalistas viajam pelo país e pelo mundo atrás de grandes histórias, trazendo ao telespectador uma visão diferente, instigante e complexa de cada um dos assuntos escolhidos.</desc>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="canalgov">
     <title lang="pt">Amazônia PANC</title>
     <desc lang="pt">Em Mazagão (AP), o episódio investiga o Cariru e o Camapu. A chef e professora Dona Lucinha mostra a diversidade de seu jardim e prepara um feijão com Cariru, revelando sabores dos quintais locais.</desc>
@@ -9161,9 +9112,6 @@
     <title lang="pt">Cine GOV</title>
     <desc lang="pt">Filmes variados.</desc>
   </programme>
-  <programme start="20261218010300 +0000" stop="20261218013200 +0000" channel="canaloff">
-    <title lang="pt">Brava Mente</title>
-  </programme>
   <programme start="20261218013200 +0000" stop="20261218020000 +0000" channel="canaloff">
     <title lang="pt">Brava Mente</title>
   </programme>
@@ -9613,15 +9561,6 @@
   </programme>
   <programme start="20261221025800 +0000" stop="20261221032600 +0000" channel="canaloff">
     <title lang="pt">Guató: Uma Remada No Tempo</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218011600 +0000" channel="cartoon-network">
-    <title lang="pt">Hora de Aventura: Missões Secundárias</title>
-  </programme>
-  <programme start="20261218011600 +0000" stop="20261218013000 +0000" channel="cartoon-network">
-    <title lang="pt">Hora de Aventura: Missões Secundárias</title>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218014100 +0000" channel="cartoon-network">
-    <title lang="pt">Apenas Um Show</title>
   </programme>
   <programme start="20261218014100 +0000" stop="20261218015400 +0000" channel="cartoon-network">
     <title lang="pt">Apenas Um Show</title>
@@ -10871,9 +10810,6 @@
   <programme start="20261219013800 +0000" stop="20261219032100 +0000" channel="cine-terror-br">
     <title lang="pt">O Mistério das Duas Irmãs</title>
     <desc lang="pt">Baseado no filme de terror coreano de 2003 de Kim Jee-Woon. História de duas irmãs voltando para casa com seu pai de uma instituição mental, cuja recuperação é dificultada por sua madrasta cruel.</desc>
-  </programme>
-  <programme start="20261218000400 +0000" stop="20261218013000 +0000" channel="cinemax">
-    <title lang="pt">Anaconda: A Maldição da Floresta</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218032900 +0000" channel="cinemax">
     <title lang="pt">Magnatas do Crime</title>
@@ -12481,12 +12417,6 @@
   <programme start="20261221020400 +0000" stop="20261221031200 +0000" channel="discoverychannel">
     <title lang="pt">Conspirações e Ficções</title>
   </programme>
-  <programme start="20261218002700 +0000" stop="20261218011500 +0000" channel="discoveryheh">
-    <title lang="pt">Dra. Sandra Lee: Casos Explosivos</title>
-  </programme>
-  <programme start="20261218011500 +0000" stop="20261218014100 +0000" channel="discoveryheh">
-    <title lang="pt">Paramédicos: Corrida Pela Vida</title>
-  </programme>
   <programme start="20261218014100 +0000" stop="20261218020300 +0000" channel="discoveryheh">
     <title lang="pt">Paramédicos: Corrida Pela Vida</title>
   </programme>
@@ -12738,9 +12668,6 @@
   </programme>
   <programme start="20261221020500 +0000" stop="20261221035600 +0000" channel="discoveryheh">
     <title lang="pt">Masterchef: Profissionais Brasil</title>
-  </programme>
-  <programme start="20261218005700 +0000" stop="20261218012000 +0000" channel="discoverykids">
-    <title lang="pt">Peppa Pig</title>
   </programme>
   <programme start="20261218012000 +0000" stop="20261218014300 +0000" channel="discoverykids">
     <title lang="pt">Peppa Pig</title>
@@ -13771,9 +13698,6 @@
   <programme start="20261221024900 +0000" stop="20261221030000 +0000" channel="discoverykids">
     <title lang="pt">Agente Binky Ao Resgate!</title>
   </programme>
-  <programme start="20261218003600 +0000" stop="20261218012400 +0000" channel="discoveryscience">
-    <title lang="pt">Destiladores</title>
-  </programme>
   <programme start="20261218012400 +0000" stop="20261218021200 +0000" channel="discoveryscience">
     <title lang="pt">Códigos e Conspirações</title>
   </programme>
@@ -14050,9 +13974,6 @@
   <programme start="20261221021200 +0000" stop="20261221030000 +0000" channel="discoveryscience">
     <title lang="pt">Os Durões da História</title>
   </programme>
-  <programme start="20261218003600 +0000" stop="20261218012400 +0000" channel="discoverytheater">
-    <title lang="pt">Rota Perigosa</title>
-  </programme>
   <programme start="20261218012400 +0000" stop="20261218021200 +0000" channel="discoverytheater">
     <title lang="pt">Destiladores: Mestre Destilador</title>
   </programme>
@@ -14322,9 +14243,6 @@
   </programme>
   <programme start="20261221021200 +0000" stop="20261221030000 +0000" channel="discoverytheater">
     <title lang="pt">Mistérios No Museu</title>
-  </programme>
-  <programme start="20261218004500 +0000" stop="20261218013000 +0000" channel="discoveryturbo">
-    <title lang="pt">Dupla do Barulho</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218021500 +0000" channel="discoveryturbo">
     <title lang="pt">Dupla do Barulho</title>
@@ -15105,10 +15023,6 @@
   </programme>
   <programme start="20261221023600 +0000" stop="20261221030000 +0000" channel="discoveryworld">
     <title lang="pt">Buying Hawaii</title>
-  </programme>
-  <programme start="20261218011000 +0000" stop="20261218013500 +0000" channel="dreamworks">
-    <title lang="pt">Saúdem Todos o Rei Julien : Objetivos do Esquadrão</title>
-    <desc lang="pt">As redes sociais invadem a selva. Mas as consequências são devastadoras para Julien e o reino.</desc>
   </programme>
   <programme start="20261218013500 +0000" stop="20261218020000 +0000" channel="dreamworks">
     <title lang="pt">Saúdem Todos o Rei Julien : Só Mais um Copinho</title>
@@ -16265,6 +16179,522 @@
   <programme start="20261223090000 +0000" stop="20261223092500 +0000" channel="dreamworks">
     <title lang="pt">VegeContos - Na Cidade : Competição em Família; Larry, o Substituto</title>
     <desc lang="pt">Laura compete com Júnior em pistas de esqui e descobre o verdadeiro significado de uma vitória; distraído por salsichões, Larry tenta manter uma promessa que fez a Bob.</desc>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="dog-tv">
+    <title lang="pt">Exposição</title>
+    <desc lang="pt">Através da mais avançada ciência veterinária, sons e imagens especiais trabalham a sensibilidade dos cães e os expõem aos estímulos do dia a dia.</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="dog-tv">
+    <title lang="pt">Estímulo</title>
+    <desc lang="pt">Movimentos de câmera e animações incentivam as brincadeiras dos cães que estão sozinhos em casa.</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="dog-tv">
+    <title lang="pt">Relaxamento</title>
+    <desc lang="pt">Conteúdo criado para relaxar seu cão, reduzir o nível de estresse e mantê-lo calmo com música, sons e imagens suaves.</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="dog-tv">
+    <title lang="pt">Night Time</title>
+    <desc lang="pt">Imagens, sons e música criam um ambiente noturno que traz tranquilidade ao seu cão.</desc>
   </programme>
   <programme start="20261218063000 +0000" stop="20261218070000 +0000" channel="dw-news">
     <title lang="pt">Best of DW Vodcasts</title>
@@ -17880,9 +18310,6 @@
   </programme>
   <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="espn-3">
     <title lang="pt">NBA Action</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="espn-4">
-    <title lang="pt">UEFA Women's Champions League Highlight Show</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="espn-4">
     <title lang="pt">Show da Rodada do Campeonato Italiano</title>
@@ -21501,10 +21928,6 @@
     <title lang="pt">Bobby Flay: Ameaça Tripla : Titãs x Kevin Tien</title>
     <desc lang="pt">O chef vietnamita Kevin Tien testa os limites dos titãs de Bobby Flay. Michael Voltaggio e Kevin competem para ver quem é o melhor de Washington, D.C. Chris Scott é o jurado de uma batalha épica de sabores asiáticos e cajun.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218011500 +0000" channel="france-24-es">
-    <title lang="pt">Esrpl Noticias</title>
-    <desc lang="pt">Notícias de última hora e notícias do mundo da France 24 em Negócios, Esportes, Cultura. Notícias em vídeo. Notícias dos EUA, Europa, Ásia-Pacífico, África, Oriente Médio, América.</desc>
-  </programme>
   <programme start="20261218011500 +0000" stop="20261218015400 +0000" channel="france-24-es">
     <title lang="pt">El Debate</title>
     <desc lang="pt">Um debate ao vivo sobre o tema do dia, com quatro convidados.</desc>
@@ -23285,14 +23708,6 @@
     <title lang="pt">Boleto de Vuelta</title>
     <desc lang="pt">Uma recapitulada nos países que marcaram as notícias, as cidades traumatizadas pela guerra, um desastre natural ou industrial. No ar todos os sábados.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218011500 +0000" channel="fuel-tv-brasil">
-    <title lang="pt">Custom 8</title>
-    <desc lang="pt">Adolf Silva recebe a última etapa da 2024 Backyard Battle com sessões épicas de MTB e BMX.</desc>
-  </programme>
-  <programme start="20261218011500 +0000" stop="20261218013000 +0000" channel="fuel-tv-brasil">
-    <title lang="pt">Custom 8</title>
-    <desc lang="pt">Adolf Silva recebe a última etapa da 2024 Backyard Battle com sessões épicas de MTB e BMX.</desc>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218014500 +0000" channel="fuel-tv-brasil">
     <title lang="pt">Custom 8</title>
     <desc lang="pt">Adolf Silva recebe a última etapa da 2024 Backyard Battle com sessões épicas de MTB e BMX.</desc>
@@ -24512,9 +24927,6 @@
     <title lang="pt">Mostrar todos os ecrãs</title>
     <desc lang="pt">きょうのめざましテレビで注目しているとっておきのニュース＆スポーツ＆エンタメが全部わかります！▽更新されたばかりの最新お天気情報をチェック▽占い</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="futura">
-    <title lang="pt">Brasil Da Paz</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="futura">
     <title lang="pt">Incluidos: Trabalhando Sem Preconceitos</title>
   </programme>
@@ -25061,10 +25473,6 @@
   <programme start="20261221010000 +0000" stop="20261221033000 +0000" channel="futura">
     <title lang="pt">20.000 Espécies De Abelhas</title>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-am">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
-  </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-am">
     <title lang="pt">Chef de Alto Nível</title>
     <desc lang="pt">Os três finalistas disputam o título e 700 mil reais em uma maratona de três pratos na cozinha do topo. Com o tema "O filme da sua vida na gastronomia", cada um traduz suas origens, sua trajetória e sua identidade culinária em uma decisão individual.</desc>
@@ -25533,10 +25941,6 @@
     <title lang="pt">Bom Dia AMZ</title>
     <desc lang="pt">O "Bom Dia Amazônia" traz as primeiras notícias da manhã na região e no estado, e as repercussões sobre os fatos mais importantes do dia anterior.</desc>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-ce">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
-  </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-ce">
     <title lang="pt">Chef de Alto Nível</title>
     <desc lang="pt">Os três finalistas disputam o título e 700 mil reais em uma maratona de três pratos na cozinha do topo. Com o tema "O filme da sua vida na gastronomia", cada um traduz suas origens, sua trajetória e sua identidade culinária em uma decisão individual.</desc>
@@ -25995,10 +26399,6 @@
   <programme start="20261223090000 +0000" stop="20261223113000 +0000" channel="globo-ce">
     <title lang="pt">Bom Dia CE</title>
     <desc lang="pt">Confira as últimas notícias do estado do Ceará, com informações sobre trânsito, tempo e clima.</desc>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-df">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
   </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-df">
     <title lang="pt">Chef de Alto Nível</title>
@@ -26464,10 +26864,6 @@
     <title lang="pt">Bom Dia DF</title>
     <desc lang="pt">Telejornal direcionado prioritariamente para problemas enfrentados pela população. Uma cobertura mais detalhada dos acontecimentos locais, por meio de um jornalismo dinâmico, com prestação de serviços e entradas ao vivo de diversas partes do estado.</desc>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-es">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
-  </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-es">
     <title lang="pt">Chef de Alto Nível</title>
     <desc lang="pt">Os três finalistas disputam o título e 700 mil reais em uma maratona de três pratos na cozinha do topo. Com o tema "O filme da sua vida na gastronomia", cada um traduz suas origens, sua trajetória e sua identidade culinária em uma decisão individual.</desc>
@@ -26919,10 +27315,6 @@
   <programme start="20261223090000 +0000" stop="20261223113000 +0000" channel="globo-es">
     <title lang="pt">Bom Dia ES</title>
     <desc lang="pt">As notícias da manhã do Espírito Santo.</desc>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-go">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
   </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-go">
     <title lang="pt">Chef de Alto Nível</title>
@@ -27379,10 +27771,6 @@
   <programme start="20261223090000 +0000" stop="20261223113000 +0000" channel="globo-go">
     <title lang="pt">Bom Dia GO</title>
     <desc lang="pt">Telejornal dinâmico que traz as notícias mais importantes para começar o dia.</desc>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-mg">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
   </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-mg">
     <title lang="pt">Chef de Alto Nível</title>
@@ -27936,10 +28324,6 @@
   <programme start="20261220233000 +0000" stop="20261221033000 +0000" channel="globo-news">
     <title lang="pt">Jornal Das Dez</title>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218013500 +0000" channel="globo-pb">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
-  </programme>
   <programme start="20261218013500 +0000" stop="20261218023000 +0000" channel="globo-pb">
     <title lang="pt">Chef de Alto Nível</title>
     <desc lang="pt">Os três finalistas disputam o título e 700 mil reais em uma maratona de três pratos na cozinha do topo. Com o tema "O filme da sua vida na gastronomia", cada um traduz suas origens, sua trajetória e sua identidade culinária em uma decisão individual.</desc>
@@ -28392,10 +28776,6 @@
     <title lang="pt">Bom Dia PB</title>
     <desc lang="pt">Telejornal dinâmico que traz as notícias mais importantes da região para começar o dia.</desc>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-pe">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
-  </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-pe">
     <title lang="pt">Chef de Alto Nível</title>
     <desc lang="pt">Os três finalistas disputam o título e 700 mil reais em uma maratona de três pratos na cozinha do topo. Com o tema "O filme da sua vida na gastronomia", cada um traduz suas origens, sua trajetória e sua identidade culinária em uma decisão individual.</desc>
@@ -28844,9 +29224,6 @@
     <title lang="pt">Bom Dia PE</title>
     <desc lang="pt">Telejornal que apresenta uma cobertura detalhada dos acontecimentos da região nordeste, por meio de um jornalismo dinâmico, com prestação de serviços, entrevistas e entradas ao vivo.</desc>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo">
-    <title lang="pt">Quem Ama Cuida</title>
-  </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo">
     <title lang="pt">Chef de Alto Nível</title>
   </programme>
@@ -29044,10 +29421,6 @@
   </programme>
   <programme start="20261221023500 +0000" stop="20261221042500 +0000" channel="globo">
     <title lang="pt">Domingo Maior: Tempo</title>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218014000 +0000" channel="globo-rs">
-    <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Ulisses perde dinheiro no jogo. Camilo estranha quando Mirtes diz ao sobrinho que Nancy consentiu que ele viajasse com a tia. Laurentino lê todo o bilhete de Mirtes, dizendo que foi embora com Camilo. Lyris se oferece para ajudar Ulisses.</desc>
   </programme>
   <programme start="20261218014000 +0000" stop="20261218023500 +0000" channel="globo-rs">
     <title lang="pt">Chef de Alto Nível</title>
@@ -29769,9 +30142,6 @@
     <title lang="pt">Jogos Patrióticos</title>
     <desc lang="pt">Jack Ryan, um ex-agente da CIA, frustra uma tentativa de assassinato, ficando sujeito à fúria de um maníaco. Após neutralizar os vilões e decidir celebrar a ocasião, tudo parece estar de volta ao normal, mas não é assim que as coisas acontecem.</desc>
   </programme>
-  <programme start="20261218005600 +0000" stop="20261218014000 +0000" channel="globoplaynovelas">
-    <title lang="pt">Maria Mercedes</title>
-  </programme>
   <programme start="20261218014000 +0000" stop="20261218023600 +0000" channel="globoplaynovelas">
     <title lang="pt">A Força Do Querer</title>
   </programme>
@@ -30038,9 +30408,6 @@
   </programme>
   <programme start="20261221023100 +0000" stop="20261221032700 +0000" channel="globoplaynovelas">
     <title lang="pt">A Força Do Querer</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218014100 +0000" channel="gloob">
-    <title lang="pt">Programação do Canal</title>
   </programme>
   <programme start="20261218014100 +0000" stop="20261218020400 +0000" channel="gloob">
     <title lang="pt">A Árvore Familiar Dos Croods</title>
@@ -31748,10 +32115,6 @@
   <programme start="20261220090400 +0000" stop="20261221000000 +0000" channel="hbo-xtreme">
     <title lang="pt">Furiosa: Uma Saga Mad Max</title>
   </programme>
-  <programme start="20261218003100 +0000" stop="20261218011400 +0000" channel="hgtv">
-    <title lang="pt">A Batalha dos Decoradores</title>
-    <desc lang="pt">Durante o último desafio antes da grande final, os designers transformam yurts em suítes dos sonhos.</desc>
-  </programme>
   <programme start="20261218011400 +0000" stop="20261218015700 +0000" channel="hgtv">
     <title lang="pt">Davina &amp; Kristin: Casas com Potencial</title>
   </programme>
@@ -32832,10 +33195,6 @@
   <programme start="20261219015129 +0000" stop="20261219024629 +0000" channel="jornada-nas-estrelas-a-nova-geracao">
     <title lang="pt">Jornada nas Estrelas: A Nova Geração</title>
     <desc lang="pt">A Enterprise continua sua jornada pela galáxia com o nascimento de um novo membro. Picard mais uma vez lidera a tripulação enquanto civilizações desconhecidas notam a nave e desejam saber mais sobre a tripulação e suas operações.</desc>
-  </programme>
-  <programme start="20261217231500 +0000" stop="20261218013500 +0000" channel="jp-news">
-    <title lang="pt">Jornal Jovem Pan</title>
-    <desc lang="pt">Resumo do dia e antecipação das notícias da manhã seguinte, com análises e um panorama amplo dos fatos.</desc>
   </programme>
   <programme start="20261218013500 +0000" stop="20261218025000 +0000" channel="jp-news">
     <title lang="pt">Isso Não É Um Talk Show</title>
@@ -34368,9 +34727,6 @@
   <programme start="20261219015912 +0000" stop="20261219024812 +0000" channel="mtv-shore">
     <title lang="pt">Floribama Shore</title>
     <desc lang="pt">A Candace pensa sobre o seu futuro com o Gator. Kortni recebe notícias chocantes sobre o Logan. Nilsa banca o cupido para Aimee. Depois da Kortni quebrar o "Código das garotas" de novo, Nilsa resolver se impor na situação e proteger o seu prêmio, Gus.</desc>
-  </programme>
-  <programme start="20261218004200 +0000" stop="20261218013000 +0000" channel="multishow">
-    <title lang="pt">Vai Que Cola</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="multishow">
     <title lang="pt">Lady Night - Com Tatá Werneck</title>
@@ -37075,10 +37431,6 @@
   <programme start="20261219013700 +0000" stop="20261219020700 +0000" channel="nicktoons-brasil">
     <title lang="pt">Nickelodeon Toons</title>
     <desc lang="pt">Agora você pode ter tardes repletas de risadas junto com a família com os seus desenhos favoritos da Nick! Você não precisa mais esperar uma semana para ver o próximo episódio. 24 horas por dia, 7 dias por semana de pura diversão no Nickelodeon Pluto TV.</desc>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218012500 +0000" channel="ntv-japao">
-    <title lang="pt">DayDay....MC é Shinichi Takeda e Ryota Yamazato! Informações e entretenimento e conversaçã</title>
-    <desc lang="pt">ＭＣは武田＆山里！爽快・情報エンタメトークショー▽身近な話題や共感ネタを深ぼり▽視聴者とリアルタイムでつながる即興アンケート！▽最新の天気</desc>
   </programme>
   <programme start="20261218012500 +0000" stop="20261218015500 +0000" channel="ntv-japao">
     <title lang="pt">Nittele Poshre Mitsuboshi Mall Gold [legendado]</title>
@@ -40983,9 +41335,6 @@
     <title lang="pt">Noite Desportiva</title>
     <desc lang="pt">Exibição e repetição de eventos, resumos e jogos comentados das modalidades do FC Porto.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="premiere">
-    <title lang="pt">VT - Remo x Corinthians</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="premiere">
     <title lang="pt">Giro da Rodada</title>
   </programme>
@@ -41612,9 +41961,6 @@
     <title lang="pt">Canal Livre</title>
     <desc lang="pt">Entrevistas com personalidades nacionais e internacionais, chefes de estado, lideranças da política e expoentes das áreas econômica, empresarial, cultural, esportiva e científica.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="record">
-    <title lang="pt">Reis - A Esperança</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218031500 +0000" channel="record">
     <title lang="pt">A Fazenda - Grande Final</title>
   </programme>
@@ -41978,10 +42324,6 @@
   <programme start="20261221041500 +0000" stop="20261221051500 +0000" channel="record-go">
     <title lang="pt">Programação IURD</title>
     <desc lang="pt">Atração é transmitida pela Igreja Universal do Reino de Deus.</desc>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="record-mg">
-    <title lang="pt">Reis</title>
-    <desc lang="pt">A história da nação de Israel, do momento em que o último juiz, o profeta Samuel, é usado por Deus para guiar o Seu povo, até a lamentável queda de Jerusalém, causada pelos exércitos da Babilônia.</desc>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218031500 +0000" channel="record-mg">
     <title lang="pt">A Fazenda</title>
@@ -42379,9 +42721,6 @@
     <title lang="pt">IURD - Belo Horizonte</title>
     <desc lang="pt">Destaques da programação da Igreja Universal do Reino de Deus.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="record-news">
-    <title lang="pt">News das 10</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="record-news">
     <title lang="pt">O Brasil que dá Gosto</title>
   </programme>
@@ -42633,10 +42972,6 @@
   </programme>
   <programme start="20261221020000 +0000" stop="20261221043000 +0000" channel="record-news">
     <title lang="pt">Domingo Espetacular</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="record-rj">
-    <title lang="pt">Reis</title>
-    <desc lang="pt">A história da nação de Israel, do momento em que o último juiz, o profeta Samuel, é usado por Deus para guiar o Seu povo, até a lamentável queda de Jerusalém, causada pelos exércitos da Babilônia.</desc>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218031500 +0000" channel="record-rj">
     <title lang="pt">A Fazenda</title>
@@ -43002,9 +43337,6 @@
     <title lang="pt">Programação IURD</title>
     <desc lang="pt">Atração é transmitida pela Igreja Universal do Reino de Deus.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="record-sp">
-    <title lang="pt">Reis - A Esperança</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218031500 +0000" channel="record-sp">
     <title lang="pt">A Fazenda - Grande Final</title>
   </programme>
@@ -43172,14 +43504,6 @@
   </programme>
   <programme start="20261221013000 +0000" stop="20261221030000 +0000" channel="record-sp">
     <title lang="pt">Esporte Record</title>
-  </programme>
-  <programme start="20261218002500 +0000" stop="20261218011500 +0000" channel="rede-brasil">
-    <title lang="pt">O Rei dos Ladrões</title>
-    <desc lang="pt">Alexander Mundy, um ladrão condenado à prisão, aceita uma oferta do governo dos Estados Unidos para realizar várias tarefas e assim ser liberado das acusações.</desc>
-  </programme>
-  <programme start="20261218011500 +0000" stop="20261218013500 +0000" channel="rede-brasil">
-    <title lang="pt">Os Três Patetas</title>
-    <desc lang="pt">Enquanto estrelam em filmes, Larry, Moe, Curly e às vezes Shemp, nos divertem com comédia de pastelão e se envolvem em muitas situações de violência, mas de contexto cômico.</desc>
   </programme>
   <programme start="20261218013500 +0000" stop="20261218020000 +0000" channel="rede-brasil">
     <title lang="pt">Findi Quiz</title>
@@ -45097,9 +45421,6 @@
     <title lang="pt">Desfrutando a Vida Diária</title>
     <desc lang="pt">Veja a verdade encontrada na palavra de Deus sendo disseminada.</desc>
   </programme>
-  <programme start="20261217233000 +0000" stop="20261218013000 +0000" channel="rede-vida">
-    <title lang="pt">Viva a Vida</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="rede-vida">
     <title lang="pt">Kerigma</title>
   </programme>
@@ -46065,10 +46386,6 @@
   <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="runtime">
     <title lang="pt">Runtime</title>
     <desc lang="pt">Runtime é o canal para você assistir grandes filmes e séries protagonizados por renomados atores de Hollywood. Comédia, ação, suspense, drama ou romance, não importa o gênero, Runtime faz sempre boa companhia. Na Pluto TV.</desc>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="saborearte">
-    <title lang="pt">Cada Um No Seu Churrasco</title>
-    <desc lang="pt">Em   um   clima   descontraído,   Alê   Flit   vai invadir   os   churrascos   de   anônimos   ou famosos, conhecer as melhores receitas e costumes de quem vive o ritual do churrasco.</desc>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="saborearte">
     <title lang="pt">Bons Drinks</title>
@@ -47375,9 +47692,6 @@
   </programme>
   <programme start="20261220220000 +0000" stop="20261221030000 +0000" channel="sbt-sp">
     <title lang="pt">Programa Silvio Santos com Patrícia Abravanel</title>
-  </programme>
-  <programme start="20261218004300 +0000" stop="20261218012700 +0000" channel="sic-alta-definicao">
-    <title lang="pt">Julio Magalhães Alta Definição</title>
   </programme>
   <programme start="20261218012700 +0000" stop="20261218015900 +0000" channel="sic-alta-definicao">
     <title lang="pt">Alta Definição Miguel Veloso</title>
@@ -49169,9 +49483,6 @@
     <title lang="pt">Futsal: Liga Placard - Resumo SCF Zêzere by Zêzerovo x SL Benfica / Rio Ave FC x Sporting </title>
     <desc lang="pt">Transmissão de programa - Liga Placard.</desc>
   </programme>
-  <programme start="20261218005200 +0000" stop="20261218012000 +0000" channel="sport-tv-3">
-    <title lang="pt">The Sports Rundown 2026</title>
-  </programme>
   <programme start="20261218012000 +0000" stop="20261218051300 +0000" channel="sport-tv-3">
     <title lang="pt">Sem Emissão</title>
     <desc lang="pt">Fora de Horas: Sem Transmissão.</desc>
@@ -50330,9 +50641,6 @@
   <programme start="20261219011100 +0000" stop="20261219020600 +0000" channel="star-trek">
     <title lang="pt">Jornada nas Estrelas: A Nova Geração</title>
     <desc lang="pt">Um viajante do século XXVI mostra um suspeito interesse pelos artefatos históricos da Enterprise.</desc>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218013000 +0000" channel="studiouniversal">
-    <title lang="pt">The Most Colorful Time of the Year</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218030500 +0000" channel="studiouniversal">
     <title lang="pt">Natal Entre Amigas</title>
@@ -52589,9 +52897,6 @@
   <programme start="20261221010000 +0000" stop="20261221032200 +0000" channel="tnt">
     <title lang="pt">Sniper Americano</title>
   </programme>
-  <programme start="20261218004000 +0000" stop="20261218013000 +0000" channel="tntseries">
-    <title lang="pt">The Mentalist</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218022000 +0000" channel="tntseries">
     <title lang="pt">The Mentalist</title>
   </programme>
@@ -53176,45 +53481,6 @@
   <programme start="20261219013200 +0000" stop="20261219020100 +0000" channel="tokusato">
     <title lang="pt">O Fantástico Jaspion</title>
     <desc lang="pt">ApÃ³s a metamorfose Satan Goss exerce seu grande poder alterando a superfÃ­cie da Terra e transformando-a numa floresta de monstros gigantes.</desc>
-  </programme>
-  <programme start="20261218010800 +0000" stop="20261218011400 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218011400 +0000" stop="20261218011500 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218011500 +0000" stop="20261218011600 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218011600 +0000" stop="20261218012000 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012000 +0000" stop="20261218012100 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012100 +0000" stop="20261218012200 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012200 +0000" stop="20261218012300 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012300 +0000" stop="20261218012400 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012400 +0000" stop="20261218012500 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012500 +0000" stop="20261218012600 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012600 +0000" stop="20261218012800 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218012800 +0000" stop="20261218013200 +0000" channel="tooncast">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-  </programme>
-  <programme start="20261218013200 +0000" stop="20261218013900 +0000" channel="tooncast">
-    <title lang="pt">Esquadrão do Tempo</title>
   </programme>
   <programme start="20261218013900 +0000" stop="20261218015000 +0000" channel="tooncast">
     <title lang="pt">Esquadrão do Tempo</title>
@@ -55124,9 +55390,6 @@
     <title lang="pt">Magazine</title>
     <desc lang="pt">Novidades sobre culinária, moda, saúde, música e muito mais.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="tv-aparecida">
-    <title lang="pt">Ruralidades</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="tv-aparecida">
     <title lang="pt">Jornada Bíblica</title>
   </programme>
@@ -55631,10 +55894,6 @@
   <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="tv-arapuan">
     <title lang="pt">Igual a Tudo na Vida</title>
     <desc lang="pt">Jerry Falks é um aspirante a escritor que vive em Nova York e deseja mudar o rumo de sua carreira. Ele se apaixona, à primeira vista, por Amanda, e os dois vivem uma relação cheia de altos e baixos. Um dia, ele conhece o roteirista David, que passa a lhe dar conselhos sobre como administrar sua vida amorosa.</desc>
-  </programme>
-  <programme start="20261218011000 +0000" stop="20261218014000 +0000" channel="tv-asahi">
-    <title lang="pt">Andar por aí.</title>
-    <desc lang="pt">三代目散歩人・高田純次が「足立 鹿浜」を散策▽地域で有名！古来より伝わる「虫切り」▽全国区の名店も…食欲そそる“肉の街”▽売り切れ必至！人気精肉店の「だんご」</desc>
   </programme>
   <programme start="20261218014000 +0000" stop="20261218040000 +0000" channel="tv-asahi">
     <title lang="pt">Yoko Oshita larga! embaralhar</title>
@@ -56612,9 +56871,6 @@ by.Te...</desc>
   <programme start="20261221053000 +0000" stop="20261221063000 +0000" channel="tv-boas-novas">
     <title lang="pt">Voz Assembleia de Deus - Amazonas</title>
     <desc lang="pt">Acompanhe a Assembleia de Deus no Amazonas.</desc>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="tv-brasil">
-    <title lang="pt">Meu Pedaço do Brasil</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="tv-brasil">
     <title lang="pt">Recordar é TV</title>
@@ -57837,9 +58093,6 @@ by.Te...</desc>
     <title lang="pt">Se Liga Brasil</title>
     <desc lang="pt">Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais.</desc>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="tv-cultura">
-    <title lang="pt">Metrópolis</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="tv-cultura">
     <title lang="pt">Linhas Cruzadas</title>
   </programme>
@@ -58672,9 +58925,6 @@ by.Te...</desc>
   </programme>
   <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="tvgazeta">
     <title lang="pt">Gazeta Shopping</title>
-  </programme>
-  <programme start="20261218010500 +0000" stop="20261218013200 +0000" channel="tv-justica">
-    <title lang="pt">Justiça &amp; Trabalho</title>
   </programme>
   <programme start="20261218013200 +0000" stop="20261218020000 +0000" channel="tv-justica">
     <title lang="pt">JR Atricon</title>
@@ -61641,10 +61891,6 @@ by.Te...</desc>
     <title lang="pt">Recordar É TV</title>
     <desc lang="pt">Veja as relíquias da memória televisiva guardada em acervo. Shows, programas de auditório, grandes entrevistas, matérias jornalísticas e muitas outras atrações que marcaram época.</desc>
   </programme>
-  <programme start="20261218002000 +0000" stop="20261218013500 +0000" channel="tvi">
-    <title lang="pt">Big Brother - Big Brother All stars - Extra</title>
-    <desc lang="pt">Há 26 anos, Portugal parou para assistir à estreia do primeiro reality show do país. Desde então, muitos foram os concorrentes que fizeram história e conquistaram um lugar único na memória do público.Agora, os protagonistas estão de volta.</desc>
-  </programme>
   <programme start="20261218013500 +0000" stop="20261218022000 +0000" channel="tvi">
     <title lang="pt">Santa Bárbara</title>
     <desc lang="pt">A beleza desta serra enquadra a vila de Santa Bárbara. É aqui que se desenrola a história de Gabriela, uma jovem a quem tiram tudo e que regressa para tudo reconquistar.</desc>
@@ -61841,10 +62087,6 @@ by.Te...</desc>
     <title lang="pt">Big Brother All stars - Gala</title>
     <desc lang="pt">Há 26 anos, Portugal parou para assistir à estreia do primeiro reality show do país. Desde então, muitos foram os concorrentes que fizeram história e conquistaram um lugar único na memória do público.Agora, os protagonistas estão de volta.</desc>
   </programme>
-  <programme start="20261218010500 +0000" stop="20261218013500 +0000" channel="tvi-internacional">
-    <title lang="pt">Batanetes</title>
-    <desc lang="pt">"Os Batanetes" acompanha o quotidiano de uma família portuguesa, marcado por situações caricatas, conflitos domésticos e muito humor. Entre mal-entendidos, exageros e personalidades bem definidas, cada episódio retrata de forma leve e divertida as dinâmicas familiares e sociais do dia a dia.</desc>
-  </programme>
   <programme start="20261218013500 +0000" stop="20261218021500 +0000" channel="tvi-internacional">
     <title lang="pt">Cacau</title>
   </programme>
@@ -62027,10 +62269,6 @@ by.Te...</desc>
     <title lang="pt">Querido, mudei a casa!</title>
     <desc lang="pt">Todos os projetos são criados pelos decoradores residentes e todas as obras são executadas em 48 horas. No final de cada episódio, a renovação é revelada aos candidatos. O programa dedica-se a mudar a vida das pessoas, através da decoração e renovação de interiores.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218013000 +0000" channel="tvi-reality">
-    <title lang="pt">TV Shop</title>
-    <desc lang="pt">Espaço televendas.</desc>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="tvi-reality">
     <title lang="pt">Big Brother All stars - Direto</title>
     <desc lang="pt">Há 26 anos, Portugal parou para assistir à estreia do primeiro reality show do país. Desde então, muitos foram os concorrentes que fizeram história e conquistaram um lugar único na memória do público.Agora, os protagonistas estão de volta.</desc>
@@ -62170,9 +62408,6 @@ by.Te...</desc>
   <programme start="20261220213000 +0000" stop="20261221011500 +0000" channel="tvi-reality">
     <title lang="pt">TV Shop</title>
     <desc lang="pt">Espaço televendas.</desc>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218012000 +0000" channel="universaltv">
-    <title lang="pt">Fbi</title>
   </programme>
   <programme start="20261218012000 +0000" stop="20261218021000 +0000" channel="universaltv">
     <title lang="pt">Fbi</title>
@@ -62872,9 +63107,6 @@ by.Te...</desc>
     <title lang="pt">Apéro !</title>
     <desc lang="pt">Quelques clips en guise d'amuse-bouche pour accompagner votre apéro.</desc>
   </programme>
-  <programme start="20261218010600 +0000" stop="20261218013000 +0000" channel="warnertv">
-    <title lang="pt">The Big Bang Theory</title>
-  </programme>
   <programme start="20261218013000 +0000" stop="20261218042800 +0000" channel="warnertv">
     <title lang="pt">Duna: Parte Dois</title>
   </programme>
@@ -63201,9 +63433,6 @@ by.Te...</desc>
   </programme>
   <programme start="20261221013000 +0000" stop="20261221035200 +0000" channel="warnertv">
     <title lang="pt">Jason Bourne</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="woohoo">
-    <title lang="pt">Esse Jogo Não Tem Pause</title>
   </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="woohoo">
     <title lang="pt">Wootech</title>

@@ -266,6 +266,8 @@ https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="gospel-movie" tvg-name="Gospel Movie" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="Religioso;KE TV",Gospel Movie
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+#EXTINF:-1 tvg-id="gstv-japao" tvg-name="GSTV Japão" tvg-logo="https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/logos/gstv-japao.png" group-title="TV Japonesa",GSTV Japão
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
 #EXTINF:-1 tvg-id="hbo" tvg-name="HBO" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNto_bjVmC7IjrFQIpf3AStZDUWli4V2zq3UVEBsrOwQCz8VUads24m_12PURGF7aBwGmba_oWBJnDTrtcn9Vr8sEbINobu5ASoTrfcyQTYqyhVrxK77wrN0XHMFV1BvvHKp7iPTaz_fYdKJWSf-OQukvApxy2i8JFtKOM8fs5wPQAOPbevE41le2muLY/s1600/hbo.png" group-title="HBO",HBO
 https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hbo2" tvg-name="HBO 2" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNto_bjVmC7IjrFQIpf3AStZDUWli4V2zq3UVEBsrOwQCz8VUads24m_12PURGF7aBwGmba_oWBJnDTrtcn9Vr8sEbINobu5ASoTrfcyQTYqyhVrxK77wrN0XHMFV1BvvHKp7iPTaz_fYdKJWSf-OQukvApxy2i8JFtKOM8fs5wPQAOPbevE41le2muLY/s1600/hbo.png" group-title="HBO",HBO 2
@@ -399,6 +401,8 @@ https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_i
 https://nhk4.mov3.co/hls/nhk.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="nhk-general-tv-jojg-dtv" tvg-name="NHK General TV JOJG-DTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="TV Japonesa",NHK General TV JOJG-DTV
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+#EXTINF:-1 tvg-id="nhk-world-japan" tvg-name="NHK World-Japan" tvg-logo="https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/logos/nhk-world-japan.png" group-title="TV Japonesa",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="nick-jr-club-united-states-br" tvg-name="Nick Jr. Club (United States) BR" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png" group-title="Infantil",Nick Jr. Club (United States) BR
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -593,6 +597,8 @@ https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%203%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%204%20TV/index.m3u8
 #EXTINF:-1 tvg-id="qello-concerts" tvg-name="Qello Concerts" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Clipes",Qello Concerts
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="qvc-japao" tvg-name="QVC Japão" tvg-logo="https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/logos/qvc-japao.png" group-title="TV Japonesa",QVC Japão
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1 tvg-id="racer-brasil" tvg-name="Racer Brasil" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Esporte;KE TV",Racer Brasil
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/7N_Sports/MAVTV_Brasil_BR/MAVTV_Brasil.m3u8
 #EXTINF:-1 tvg-id="rba-tv" tvg-name="RBA TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Band_RBA_Logo.png/500px-Band_RBA_Logo.png" group-title="Canais Abertos",RBA TV
@@ -670,6 +676,8 @@ https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/sbt-sp.m
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=17008&avod=1&coppa=0
 #EXTINF:-1 tvg-id="sgc-tv" tvg-name="SGC TV Rondônia" tvg-logo="https://sgc.com.br/2022/assets/images/sgc.png" group-title="Canais Abertos;KE TV",SGC TV Rondônia
 https://5b33b873179a2.streamlock.net:1443/canal17/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="shop-channel-japao" tvg-name="Shop Channel Japão" tvg-logo="https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/logos/shop-channel-japao.png" group-title="TV Japonesa",Shop Channel Japão
+https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-id="sic-alta-definicao" tvg-name="SIC Alta Definição" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICAltaDefinicao.pt.png" group-title="Internacional;KE TV",SIC Alta Definição
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
 #EXTINF:-1 tvg-id="sic-replay" tvg-name="SIC Replay" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICReplay.pt.png" group-title="Internacional;KE TV",SIC Replay

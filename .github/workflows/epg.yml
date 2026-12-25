@@ -1,0 +1,95 @@
+# EPG permanente da LeonCaldas TV: gera o guia do site (epg.json) e o guia
+# do Kodi (epg.xml) a cada 6 horas, sem depender de ninguém.
+# Horários UTC 00:17/06:17/12:17/18:17 = 21:17/03:17/09:17/15:17 no Rio.
+name: Atualizar EPG
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/epg_extract.py"
+      - "tools/epg_kodi_gen.py"
+      - ".github/workflows/epg.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar guia do site (epg.json, próximas 36h)
+        env:
+          EPG_HOURS: "36"
+          EPG_OUT_DIR: ${{ github.workspace }}
+          EPG_WRITE_B64: "0"
+          EPG_MIN_CHANNELS: "200"
+        run: python3 tools/epg_extract.py
+
+      - name: Gerar guia do Kodi (epg.xml, próximos 4 dias)
+        env:
+          EPG_PLAYLIST: ${{ github.workspace }}/leoncaldas-tv.m3u
+          EPG_KODI_OUT: ${{ github.workspace }}/epg.xml
+          EPG_KODI_DAYS: "4"
+          EPG_DESC_MAX: "100"
+          EPG_KODI_COMPACT: "1"
+          EPG_KODI_MIN_CHANNELS: "200"
+        run: python3 tools/epg_kodi_gen.py
+
+      - name: Conferir os guias gerados
+        run: |
+          python3 - <<'PY'
+          import json, time
+          import xml.etree.ElementTree as ET
+
+          with open("epg.json", encoding="utf-8") as f:
+              site = json.load(f)
+          channels = len(site["c"])
+          programmes = sum(len(v) for v in site["c"].values())
+          age = int(time.time()) - int(site["u"])
+          print(f"epg.json: {channels} canais, {programmes} programas, idade {age}s")
+          assert channels >= 200, "poucos canais no epg.json"
+          assert programmes >= 5000, "poucos programas no epg.json"
+          assert age < 3600, "epg.json velho"
+
+          root = ET.parse("epg.xml").getroot()
+          kodi_channels = len(root.findall("channel"))
+          kodi_programmes = len(root.findall("programme"))
+          print(f"epg.xml: {kodi_channels} canais, {kodi_programmes} programas")
+          assert kodi_channels >= 300, "poucos canais no epg.xml"
+          assert kodi_programmes >= 8000, "poucos programas no epg.xml"
+          PY
+
+      - name: Publicar os guias (commit no mesmo endereço)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.json epg.xml tools/jp_title_cache.json
+          if git diff --cached --quiet; then
+            echo "Sem mudanças no guia."
+            exit 0
+          fi
+          git commit -m "EPG automático $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M') (site + Kodi)"
+          for i in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push recusado (tentativa $i); atualizando e tentando de novo."
+            git pull --rebase origin main
+          done
+          echo "Não consegui publicar o guia."
+          exit 1

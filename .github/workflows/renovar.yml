@@ -1,0 +1,98 @@
+# Renovação permanente dos sinais da LeonCaldas TV: Multicanais (44 canais)
+# + token TVI/CNN Portugal, a cada 3 horas, sem depender de ninguém.
+# Horários UTC :41 a cada 3h = :41 no Rio (22:41/01:41/04:41/...), mesmo
+# ritmo da renovação antiga. O token TVI vale 24h; renovar junto é folga.
+name: Renovar sinais
+
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/renovar/**"
+      - ".github/workflows/renovar.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: renovar
+  cancel-in-progress: false
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Exit 2 = alguns canais degradados/congelados na fonte (normal:
+      # Max/Disney+/Prime Video 2/UFC); os wrappers são escritos mesmo
+      # assim e voltam sozinhos quando a fonte volta. Exit 1 = falha
+      # geral: publica o que deu certo e marca o job como falho no fim.
+      - name: Renovar Multicanais (44 canais) e token TVI/CNN Portugal
+        id: renovar
+        run: |
+          set +e
+          python3 tools/renovar/renovar_multicanais.py
+          multi=$?
+          python3 tools/renovar/renovar_tvi.py
+          tvi=$?
+          echo "multicanais=$multi tvi=$tvi"
+          echo "multi=$multi" >> "$GITHUB_OUTPUT"
+          echo "tvi=$tvi" >> "$GITHUB_OUTPUT"
+          if [ "$multi" = "1" ] || [ "$tvi" != "0" ]; then
+            echo "::warning::Renovação com falha (multicanais=$multi tvi=$tvi); publicando o que deu certo."
+          fi
+          exit 0
+
+      - name: Conferir os wrappers
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          streams = sorted(Path("streams").glob("*.m3u8"))
+          print(f"streams/: {len(streams)} wrappers")
+          assert len(streams) >= 47, "wrappers faltando em streams/"
+          for p in streams:
+              texto = p.read_text(encoding="utf-8")
+              assert texto.startswith("#EXTM3U"), f"{p} sem #EXTM3U"
+              assert any(l.startswith("http") for l in texto.splitlines()), \
+                  f"{p} sem URL de sinal"
+          for slug in ("cnn-portugal", "tvi", "tvi-internacional"):
+              texto = Path(f"streams/{slug}.m3u8").read_text(encoding="utf-8")
+              assert "wmsAuthSign=" in texto, f"{slug} sem token"
+          print("Wrappers íntegros, token TVI presente nos 3.")
+          PY
+
+      - name: Publicar os sinais renovados (commit no mesmo endereço)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add streams tools/renovar/multicanais-estado.json
+          if git diff --cached --quiet; then
+            echo "Sem mudanças nos sinais."
+            exit 0
+          fi
+          git commit -m "Renovar sinais automático $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M') (Multicanais + TVI)"
+          for i in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push recusado (tentativa $i); atualizando e tentando de novo."
+            git pull --rebase origin main
+          done
+          echo "Não consegui publicar os sinais."
+          exit 1
+
+      - name: Falhar se a renovação teve falha geral
+        if: steps.renovar.outputs.multi == '1' || steps.renovar.outputs.tvi != '0'
+        run: |
+          echo "Renovação terminou com falha geral (multicanais=${{ steps.renovar.outputs.multi }} tvi=${{ steps.renovar.outputs.tvi }})."
+          exit 1

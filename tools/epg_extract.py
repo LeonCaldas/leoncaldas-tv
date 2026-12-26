@@ -323,6 +323,44 @@ MAP = {
     "the-pet-collective-brazil": ("pluto", "5f515ebac01c0f00080e8439"),  # 2026-12-18 Pluto BR, id no sinal
     "tokusato": ("pluto", "5ff609de50ab210008025c1b"),  # 2026-12-18 Pluto BR, id no sinal
     "turma-da-monica": ("pluto", "5f997e44949bc70007a6941e"),  # 2026-12-18 Pluto BR, id no sinal
+    # Pesquisa sábado 2026-12-26 (Léo aprovou todos; Naruto Brazil = mesmo
+    # canal Pluto do naruto-24h, não duplicado). Sem fonte de guia:
+    # cultura-fast, adb-tv, tv-petropolis, tv-mais-marica,
+    # tv-cidade-cabo-verde, tv-marajoara, geekdot, tv-universal,
+    # tvm-internacional, tv-life-america, babyfirst, tvnbn, canal-sete.
+    # kuriakos-cine: canal existe no pt1 mas sem programas em 2026-12-26.
+    "cindie-tv": ("dearbr", "CINDIETV.br"),
+    "kuriakos-cine": ("pt1", "Kuriakos.Cine.pt"),
+    "canal-fdr": ("dearbr", "CanalFDR.br"),
+    "tve-bahia": ("dearbr", "TVEBahia.br"),
+    "cine-sucessos": ("pluto", "5f120e94a5714d00074576a1"),
+    "cine-drama": ("pluto", "5f1210d14ae1f80007bafb1d"),
+    "cine-classicos": ("pluto", "5fa1612a669ba0000702017b"),
+    "cine-comedia": ("pluto", "5f12101f0b12f00007844c7c"),
+    "filmes-suspense": ("pluto", "5f171d3442a0500007362f22"),
+    "filmes-acao": ("pluto", "5f120f41b7d403000783a6d6"),
+    "filmes-aventura": ("pluto", "66c79a4262e5510008ff68a5"),
+    "filmes-de-luta": ("pluto", "6806d62369aec5b19cd628c0"),
+    "series-novelescas": ("pluto", "691627e4a29a6123e400b3e0"),
+    "series-comedia": ("pluto", "655e5bc94261ca000810cb17"),
+    "series-acao": ("pluto", "6474ab1da51cb80008bfb5f4"),
+    "aliens": ("pluto", "6806d65e84f24b70109485fa"),
+    "policial": ("pluto", "678fdf9e3de7c8cf948e8824"),
+    "junior": ("pluto", "5f12141b146d760007934ea7"),
+    "kids": ("pluto", "5f1214a637c6fd00079c652f"),
+    "desenhos-classicos": ("pluto", "655e5c4d2c46f3000877a54b"),
+    "ficcao-cientifica": ("pluto", "5fa15ad6367e170007cdd098"),
+    "kfood": ("pluto", "633ee9ba83c08f00076b60a6"),
+    "turbo": ("pluto", "6014761dfb91870008ea6463"),
+    "icarly": ("pluto", "620ff46e0a576e0007dc2f89"),
+    "kenan-e-kel": ("pluto", "5ffcc5130fd98c0007f2e216"),
+    "arnold": ("pluto", "61f1d27a189ed10007b7393e"),
+    "jornada-nas-estrelas-deep-space-nine": ("pluto", "69162af591700f4c4c135c95"),
+    "jornada-nas-estrelas-voyager": ("pluto", "69162b1ef189e235142b17ab"),
+    "detetives-medicos": ("pluto", "638df93ae2f2a3000737c168"),
+    "o-encantador-de-caes": ("pluto", "61099df8cee03b00074b2ecf"),
+    "mtv-catfish-br": ("pluto", "626c2a3502d84a0007cec817"),
+    "nickelodeon-teen": ("pluto", "60f5fabf0721880007cd50e3"),
     "hbo-mundi": ("br1", "São.Paulo/SP..HBO.MUNDI.HD.br"),
     # Portuguese sports (epgshare PT1; times are Lisboa wall clock in UTC)
     "a-bola": ("pt1", "A.Bola.TV.HD.pt"),

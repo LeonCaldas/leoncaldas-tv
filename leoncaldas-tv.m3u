@@ -240,6 +240,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbr-samsungbr/pla
 https://fujitv4.mov3.co/hls/fujitv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-id="futura" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/500px-Canal_Futura_2022.svg.png" group-title="Canais Abertos",Futura
 https://live.lixe.net/hls/g3/Futura%20TV/index.m3u8
+#EXTINF:-1 tvg-id="ge-tv" tvg-name="GE TV" tvg-logo="https://yt3.googleusercontent.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",GE TV
+https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="globo-am" tvg-name="Globo AM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo AM
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/globo-am.m3u8
 #EXTINF:-1 tvg-id="globo-ce" tvg-name="Globo CE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TV_Globo_2021.svg/500px-TV_Globo_2021.svg.png" group-title="Canais Abertos",Globo CE

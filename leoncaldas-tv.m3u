@@ -7,6 +7,8 @@ https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="adesso-tv" tvg-name="Adesso TV" tvg-logo="https://i.imgur.com/KgetM8j.png" group-title="Infantil;KE TV",Adesso TV
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+#EXTINF:-1 tvg-id="adn-tv-plus" tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Internacional;Animes",ADN TV+
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="adrenalina-pura-tv" tvg-name="Adrenalina Pura TV" tvg-logo="https://images.pluto.tv/channels/61b790b985706b00072cb797/colorLogoPNG.png" group-title="Filmes e Séries;KE TV",Adrenalina Pura TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -132,6 +134,8 @@ https://canalgov-stream.ebc.com.br/index.m3u8
 https://live.lixe.net/hls/g3/OFF%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="canal-sete" tvg-name="Canal Sete" tvg-logo="https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/logos/canal-sete.png" group-title="Canais Abertos",Canal Sete
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
+#EXTINF:-1 tvg-id="cartoon-cartoons" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="Infantil",Cartoon Cartoons
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/500px-Cartoon_Network_2010_logo.svg.png" group-title="Infantil",Cartoon Network
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v2a2/mono.ts.m3u8
 #EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/500px-Cartoonito_-_Logo_2021.svg.png" group-title="Infantil",Cartoonito
@@ -501,6 +505,8 @@ https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
 https://v2.cloudecast.com/maistv/index.m3u8
 #EXTINF:-1 tvg-id="mana-igreja-online" tvg-name="Mana Igreja Online" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Religioso",Mana Igreja Online
 https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="mangas" tvg-name="Mangas" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="Internacional;Animes",Mangas
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="maisum" tvg-name="Mania TV" tvg-logo="https://maisumtv.com/assets/mania.png" group-title="Entretenimento;KE TV",Mania TV
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="masterchef-brasil" tvg-name="MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG.png" group-title="Entretenimento;KE TV",MasterChef Brasil
@@ -512,6 +518,8 @@ https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="megapix" tvg-name="Megapix" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2askFDh0HRLkBje49zj22m-yiEcAF37dHiZLSW5Nhl6a8fow-sVDVIJUoPT974sH0wBQC9qPIxYzONREkMrwu37i8SpupI61BnXqJhNzJNG3lJV1-Jl2AQ5X21YOuw8poUQzVMJe_jxS2mMIMNliW3I6NX3kVQW4aLTk4C8Gy6bujXPwwIQLsktc_hJs/s1600/megapix.png" group-title="Filmes e Séries",Megapix
 https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="metv-toons" tvg-name="MeTV Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" group-title="Infantil",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:-1 tvg-id="modoviagem" tvg-name="Modo Viagem" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8Z23IfT8BH_Fh5mjQETF5M_JYptzo6arX46zbaembTzrnZHpSlG_XfHcG-b_R2G77mfaCkPh6Z1q8nWdabn5twvU4qEofU6psCatKeXsyLvtxtY0eZbtgTIZIflfh9MJ4yvk33v03mhMie81FoOM_ST8OnfggPFmiDgWrxdVZT0pK1EnemmoRGzPnSAg/s1600/modoviagem.png" group-title="Documentários",Modo Viagem
 https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="moranguinho" tvg-name="Moranguinho" tvg-logo="https://images.pluto.tv/channels/63eba189c111bc0008ff59c5/colorLogoPNG.png" group-title="Infantil",Moranguinho
@@ -661,6 +669,8 @@ https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
+#EXTINF:-1 tvg-id="otaku-sign-tv" tvg-name="Otaku Sign TV" tvg-logo="https://televisao.tv/images/otaku-sign-tv.jpg" group-title="WebTV;Animes",Otaku Sign TV
+https://stmv1.srvif.com/anime/anime/playlist.m3u8
 #EXTINF:-1 tvg-id="paramountplus" tvg-name="Paramount+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+
 https://live.lixe.net/hls/g3/Paramount%2B%201%20TV/index.m3u8
 #EXTINF:-1 tvg-id="paramountplus2" tvg-name="Paramount+ 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+ 2

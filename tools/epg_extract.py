@@ -257,6 +257,10 @@ MAP = {
     # insight-tv: sem fonte de guia nos catálogos conferidos 2026-12-27
     "anime-x-hidive": ("ba", "AnimexHIDIVE.us@SD"),  # Animes site 2026-12-27
     "aniplus-asia": ("ba", "AniplusAsia.sg@SD"),
+    "adn-tv-plus": ("ba", "ADNTVPlus.fr@SD"),  # WebTV anime 2026-12-27
+    "mangas": ("ba", "Mangas.fr@SD"),
+    "metv-toons": ("ba", "MeTVToons.us@SD"),  # Infantil família 2026-12-27
+    # otaku-sign-tv / cartoon-cartoons: webTV sem fonte de guia 2026-12-27
     "retrocrush": ("ba", "RetroCrush.us@SD"),  # substitui animes site 2026-12-27
     # animax-asia: sem fonte de guia conferida 2026-12-27
     "death-note": ("pluto", "625464a945b6a200079257d1"),  # Animes 2026-12-27

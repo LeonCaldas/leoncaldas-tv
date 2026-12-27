@@ -33,8 +33,14 @@ https://live.lixe.net/hls/g3/AMC%20HD%20TV/index.m3u8
 https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
 #EXTINF:-1 tvg-id="animalplanet" tvg-name="Animal Planet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Animal_Planet_logo.svg/500px-Animal_Planet_logo.svg.png" group-title="Documentários",Animal Planet
 https://live.lixe.net/hls/g3/Animal%20Planet%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="animax-asia" tvg-name="Animax Asia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png" group-title="Internacional;Animes",Animax Asia
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="animax-free" tvg-name="Animax FREE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Animax.svg/250px-Animax.svg.png" group-title="TV Japonesa;Animes",Animax FREE
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master_3.m3u8
+#EXTINF:-1 tvg-id="anime-x-hidive" tvg-name="Anime x HIDIVE" tvg-logo="https://i.imgur.com/v0BlxCa.png" group-title="Internacional;Animes",Anime x HIDIVE
+https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="aniplus-asia" tvg-name="Aniplus Asia" tvg-logo="https://i.imgur.com/Im3MePy.png" group-title="Internacional;Animes",Aniplus Asia
+https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="araruna-tv" tvg-name="Araruna TV" tvg-logo="https://i.imgur.com/jl39ula.png" group-title="Canais Abertos;KE TV",Araruna TV
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="aratu-on" tvg-name="Aratu On" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/60/Logotipo_da_TV_Aratu.png" group-title="Canais Abertos",Aratu On
@@ -48,6 +54,10 @@ https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 https://live.lixe.net/hls/g3/Arte%201%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="artv" tvg-name="ARTV" tvg-logo="https://i.imgur.com/y00t9hr.png" group-title="Cultura",ARTV
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
+#EXTINF:-1 tvg-id="as-tartarugas-ninja" tvg-name="As Tartarugas Ninja" tvg-logo="https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG.png" group-title="Infantil",As Tartarugas Ninja
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-63dd5c904e83e700088fb68a.m3u8
 #EXTINF:-1 tvg-id="avatar-aang" tvg-name="Avatar: A Lenda de Aang" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png" group-title="Infantil;Animes",Avatar: A Lenda de Aang
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -177,6 +187,10 @@ https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="cnn-portugal" tvg-name="CNN Portugal" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/CNN_Portugal.svg/500px-CNN_Portugal.svg.png" group-title="Internacional",CNN Portugal
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/cnn-portugal.m3u8
+#EXTINF:-1 tvg-id="cocorico" tvg-name="Cocoricó" tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/colorLogoPNG.png" group-title="Infantil",Cocoricó
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
 #EXTINF:-1 tvg-id="combate" tvg-name="Combate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Combate_logo.svg/500px-Combate_logo.svg.png" group-title="Esporte",Combate
 https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="comedy-central" tvg-name="Comedy Central" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="Entretenimento;KE TV",Comedy Central
@@ -237,6 +251,10 @@ https://live.lixe.net/hls/g3/DISCOVERY%20TURBO%20HD%2B%20TV/index.m3u8
 https://live.lixe.net/hls/g3/DISCOVERY%20WORLD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="dog-tv" tvg-name="Dog TV" tvg-logo="https://pixcdn.cfd/stella/img/MkBG8r/logo.png" group-title="Entretenimento",Dog TV
 https://live.lixe.net/hls/g3/DOG%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="dora-a-aventureira" tvg-name="Dora, A Aventureira" tvg-logo="https://images.pluto.tv/channels/656e28dd57fe4a0008819c3d/colorLogoPNG.png" group-title="Infantil",Dora, A Aventureira
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-656e28dd57fe4a0008819c3d.m3u8
 #EXTINF:-1 tvg-id="dreamworks" tvg-name="DreamWorks" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJbw260K-DZlFQVFXQR0tBTbiOuAGPkbxot8PpmGK2UxzwwbplmhrOx_01i6dZax9iL4jQYKUtkDlCBeI4JN39I3jAESWxUCylBQ73JYvepwmogF27fKgLXXBnwnPBVW0uy39qNznipLdOC9ruoLjAnsGfydLrw78OgbNRpz6o84XB1u8uyuJbCKIt8AI/s1600/dreamworks.png" group-title="Infantil",DreamWorks
 https://cdn-5.nxplay.com.br/DREAMWORKS/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="drive-channel" tvg-name="Drive Channel" tvg-logo="https://drivechannel.com.br/fotos/logo.png" group-title="Esporte;KE TV",Drive Channel
@@ -385,6 +403,10 @@ https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="hbo-xtreme" tvg-name="HBO Xtreme" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNto_bjVmC7IjrFQIpf3AStZDUWli4V2zq3UVEBsrOwQCz8VUads24m_12PURGF7aBwGmba_oWBJnDTrtcn9Vr8sEbINobu5ASoTrfcyQTYqyhVrxK77wrN0XHMFV1BvvHKp7iPTaz_fYdKJWSf-OQukvApxy2i8JFtKOM8fs5wPQAOPbevE41le2muLY/s1600/hbo.png" group-title="HBO",HBO Xtreme
 https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="hey-arnold" tvg-name="Hey Arnold!" tvg-logo="https://images.pluto.tv/channels/66b4e477d512590008ca6849/colorLogoPNG.png" group-title="Infantil",Hey Arnold!
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-66b4e477d512590008ca6849.m3u8
 #EXTINF:-1 tvg-id="hgtv" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/500px-HGTV_US_Logo_2015.svg.png" group-title="Entretenimento",HGTV
 https://live.lixe.net/hls/g3/HGTV%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="history" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/History_Channel_logo_%28old%29.svg/500px-History_Channel_logo_%28old%29.svg.png" group-title="Documentários",History
@@ -486,6 +508,10 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rak
 https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="modoviagem" tvg-name="Modo Viagem" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8Z23IfT8BH_Fh5mjQETF5M_JYptzo6arX46zbaembTzrnZHpSlG_XfHcG-b_R2G77mfaCkPh6Z1q8nWdabn5twvU4qEofU6psCatKeXsyLvtxtY0eZbtgTIZIflfh9MJ4yvk33v03mhMie81FoOM_ST8OnfggPFmiDgWrxdVZT0pK1EnemmoRGzPnSAg/s1600/modoviagem.png" group-title="Documentários",Modo Viagem
 https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="moranguinho" tvg-name="Moranguinho" tvg-logo="https://images.pluto.tv/channels/63eba189c111bc0008ff59c5/colorLogoPNG.png" group-title="Infantil",Moranguinho
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-63eba189c111bc0008ff59c5.m3u8
 #EXTINF:-1 tvg-id="movies-webtv" tvg-name="Movies WebTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkm6DVYvhfS3wx3gnxbWaZuI2e4H1HMy9DixbMBJD_g5ASoKgpEcCZkm-k5VL_Nyp8E6OSs3R7pzCu4Wc5G5U-YE7NeVZvXFC9aTpA-d2SSgJVxkPqp0P49FOfTYCAfzAtNWCZQCmh6GK-0wXaOa_as6wySuE8hdXH6SskPz4Fv93z5EEANujJ7UOxEpY/s400/logo-movies.png" group-title="WebTV",Movies WebTV
 https://stmv2.srvif.com/movies1/movies1/playlist.m3u8
 #EXTINF:-1 tvg-id="mr-bean" tvg-name="Mr Bean" tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/colorLogoPNG.png" group-title="Infantil;KE TV",Mr Bean
@@ -635,6 +661,10 @@ https://live.lixe.net/hls/g0/Paramount%2B%202%20TV/index.m3u8
 https://live.lixe.net/hls/g0/Paramount%2B%203%20TV/index.m3u8
 #EXTINF:-1 tvg-id="paramountplus4" tvg-name="Paramount+ 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+ 4
 https://live.lixe.net/hls/g0/Paramount%2B%204%20TV/index.m3u8
+#EXTINF:-1 tvg-id="paw-patrol-patrulha-canina" tvg-name="PAW Patrol Patrulha Canina" tvg-logo="https://images.pluto.tv/channels/6495c7ad115d060008bf6df0/colorLogoPNG.png" group-title="Infantil",PAW Patrol Patrulha Canina
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-6495c7ad115d060008bf6df0.m3u8
 #EXTINF:-1 tvg-id="people-are-awesome" tvg-name="People Are Awesome" tvg-logo="https://i.imgur.com/MsIx7Ax.png" group-title="Entretenimento",People Are Awesome
 https://jukin-peopleareawesome-2-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="petlovers-tv" tvg-name="Petlovers TV" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" group-title="Entretenimento;KE TV",Petlovers TV

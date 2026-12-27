@@ -1122,8 +1122,8 @@ https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv
 https://live.lixe.net/hls/g2/Woohoo%20TV/index.m3u8
 #EXTINF:-1 tvg-id="xite-hits" tvg-name="XITE Hits" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b79c1102-0a7d-4310-a0df-6cbe6fb660e2/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png" group-title="Clipes",XITE Hits
 https://amg01243-xite-amg01243c10-tcl-us-6490.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="xsports" tvg-name="XSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Logotipo_da_Xsports.svg/500px-Logotipo_da_Xsports.svg.png" group-title="Canais Abertos",XSports
-https://live.lixe.net/hls/g2/VIVO%209%20TV/index.m3u8
+#EXTINF:-1 tvg-id="xsports" tvg-name="XSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Logotipo_da_Xsports.svg/500px-Logotipo_da_Xsports.svg.png" group-title="Esporte;Canais Abertos",XSports
+https://live.lixe.net/hls/g1/VIVO%209%20TV/index.m3u8
 #EXTINF:-1 tvg-id="yts-yamagata-tv" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/YTS2024.svg/500px-YTS2024.svg.png" group-title="TV Japonesa;Animes",YTS Yamagata TV
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
 #EXTINF:-1 tvg-id="yu-gi-oh" tvg-name="Yu-Gi-Oh!" tvg-logo="https://images.pluto.tv/channels/63988a50be012600070f5db3/colorLogoPNG.png" group-title="Infantil;Animes",Yu-Gi-Oh!

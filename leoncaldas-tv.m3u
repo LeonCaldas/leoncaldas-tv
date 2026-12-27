@@ -1122,7 +1122,7 @@ https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv
 #EXTINF:-1 tvg-id="woohoo" tvg-name="WooHoo" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8En3Am130QbVImNRd_ejCxsLjbB91KjPwD2x0iOSbgMjmnXvAFCSKwer2PVlIiYi0AdurE6hQxASplMzwUzZpoMAlzKkkhmx6Y77yr7ivCTB7Qq0Oo1bDPhaRq90dEVcCZ1nRGE-5dXK8jUKgxUDDk5CSmU8vExNdbLpgythbUqIGrPdIcql6qw_gbF4/s1600/woohoo.png" group-title="Esporte",WooHoo
 https://live.lixe.net/hls/g2/Woohoo%20TV/index.m3u8
 #EXTINF:-1 tvg-id="xite-hits" tvg-name="XITE Hits" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b79c1102-0a7d-4310-a0df-6cbe6fb660e2/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png" group-title="Clipes",XITE Hits
-https://amg01243-xite-amg01243c10-tcl-us-6490.playouts.now.amagi.tv/playlist.m3u8
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/xiteAAAAA-xite-hitsuk-lg/playlist.m3u8
 #EXTINF:-1 tvg-id="xsports" tvg-name="XSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Logotipo_da_Xsports.svg/500px-Logotipo_da_Xsports.svg.png" group-title="Esporte;Canais Abertos",XSports
 https://live.lixe.net/hls/g1/VIVO%209%20TV/index.m3u8
 #EXTINF:-1 tvg-id="yts-yamagata-tv" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/YTS2024.svg/500px-YTS2024.svg.png" group-title="TV Japonesa;Animes",YTS Yamagata TV

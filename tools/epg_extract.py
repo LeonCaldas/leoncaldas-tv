@@ -255,10 +255,20 @@ MAP = {
     "dark-matter-tv": ("ba", "DarkMatterTV.us@SD"),  # FAST 2026-12-27
     "just-for-laughs-gags": ("ba", "JustforLaughsGags.us@SD"),  # FAST Samsung BR 2026-12-27
     # insight-tv: sem fonte de guia nos catálogos conferidos 2026-12-27
+    "anime-x-hidive": ("ba", "AnimexHIDIVE.us@SD"),  # Animes site 2026-12-27
+    "aniplus-asia": ("ba", "AniplusAsia.sg@SD"),
+    "retrocrush": ("ba", "RetroCrush.us@SD"),  # substitui animes site 2026-12-27
+    # animax-asia: sem fonte de guia conferida 2026-12-27
     "death-note": ("pluto", "625464a945b6a200079257d1"),  # Animes 2026-12-27
     "inuyasha": ("pluto", "66b26681d2d50d00083abe8b"),
     "baby-shark-tv": ("pluto", "63da6bcd60bc8f0008a5d364"),  # Infantil 2026-12-27
     "os-padrinhos-magicos": ("pluto", "63221e41af69b500076f84e7"),
+    "as-tartarugas-ninja": ("pluto", "63dd5c904e83e700088fb68a"),  # Infantil família 2026-12-27
+    "cocorico": ("pluto", "62d969fd8451a30007f0fd94"),
+    "dora-a-aventureira": ("pluto", "656e28dd57fe4a0008819c3d"),
+    "hey-arnold": ("pluto", "66b4e477d512590008ca6849"),
+    "moranguinho": ("pluto", "63eba189c111bc0008ff59c5"),
+    "paw-patrol-patrulha-canina": ("pluto", "6495c7ad115d060008bf6df0"),
     "beyblade": ("pluto", "633dc392e0282400071b0d39"),  # Animes 2026-12-25
     "boruto": ("pluto", "656f389c3944b60008e5bdab"),
     "hunter-x-hunter": ("pluto", "65d9167818036500080e8780"),
@@ -304,6 +314,7 @@ MAP = {
     "naturetime-br": ("pluto", "681ba2ad93d3d19bcab47433"),  # 2026-12-18 Pluto BR, id no sinal
     "ncis": ("pluto", "63eb9fdda995710008991c54"),  # 2026-12-18 Pluto BR, id no sinal
     "nick-jr-club-united-states-br": ("pluto", "6824ce95f09106f4b18f4114"),  # 2026-12-18 Pluto BR, id no sinal
+    "nickelodeon": ("br2", "Nickelodeon.br"),  # 2026-12-27 infantil familia site+Kodi
     "nickelodeon-classico": ("pluto", "6824ce10c5d53e1351ceb8d1"),  # 2026-12-18 Pluto BR, id no sinal
     "o-reino-infantil": ("pluto", "5f5c216df68f920007888315"),  # 2026-12-18 Pluto BR, id no sinal
     "oggy-e-as-baratas-tontas": ("pluto", "63221bafdc6e110007b50270"),  # 2026-12-18 Pluto BR, id no sinal

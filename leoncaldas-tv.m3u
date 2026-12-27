@@ -302,7 +302,7 @@ https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-id="fishtv" tvg-name="Fish TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Fish_TV_logo_2022.svg/500px-Fish_TV_logo_2022.svg.png" group-title="Esporte",Fish TV
-https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8
+http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="fonte-tv" tvg-name="Fonte TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOgtEArIPi3Io-cg-YWdQGPuOnRjpdqK6eIRyig6uHaaOT8FPy7ky5158aEjspjn7tgVNmyLK9JycCRRCI6pcfJOHpxSlvEws7loCHqZNSWeJU3Qi2J5H_ogF4uHdytVdiVYlhyphenhyphenEpD304zlzJzeh491gQ_f9Pdm4QROdCKLV6jH_4F3Px9PeyEtN7OEyU/s1600/fonte-tv.png" group-title="Religioso;KE TV",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="foodnetwork" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Food-Network-Logo.svg/500px-Food-Network-Logo.svg.png" group-title="Entretenimento",Food Network

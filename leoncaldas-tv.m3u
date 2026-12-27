@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="maisum" tvg-name="+MaisUm" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="Entretenimento;KE TV",+MaisUm
-https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="a-bola" tvg-name="A Bola TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b2/A_Bola_TV_logo.png" group-title="Internacional",A Bola TV
 https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/a-bola.m3u8
 #EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News (EUA)" tvg-logo="https://yt3.googleusercontent.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s176-c-k-c0x00ffffff-no-rj" group-title="Internacional",ABC News (EUA)
@@ -457,6 +455,8 @@ https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
 https://v2.cloudecast.com/maistv/index.m3u8
 #EXTINF:-1 tvg-id="mana-igreja-online" tvg-name="Mana Igreja Online" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Religioso",Mana Igreja Online
 https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="maisum" tvg-name="Mania TV" tvg-logo="https://maisumtv.com/assets/mania.png" group-title="Entretenimento;KE TV",Mania TV
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="masterchef-brasil" tvg-name="MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG.png" group-title="Entretenimento;KE TV",MasterChef Brasil
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls

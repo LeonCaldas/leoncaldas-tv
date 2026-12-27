@@ -573,7 +573,7 @@ https://amg01076-lightning-amg01076c1-tcl-us-2471.playouts.now.amagi.tv/playlist
 #EXTINF:-1 tvg-id="now-80s" tvg-name="Now 80s" tvg-logo="https://i.imgur.com/YyPnMeB.png" group-title="Clipes",Now 80s
 https://amg01076-lightning-amg01076c2-tcl-us-2470.playouts.now.amagi.tv/playlist/amg01076-lightning-now80s-tclus/playlist.m3u8
 #EXTINF:-1 tvg-id="nsports" tvg-name="NSports" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NSport%2B.svg/500px-NSport%2B.svg.png" group-title="Esporte",NSports
-https://cdn-5.nxplay.com.br/NSPORTS/tracks-v1a1/mono.ts.m3u8
+https://cdn-5.nxplay.com.br/NSPORTS/playlist.m3u8
 #EXTINF:-1 tvg-id="ntoons-webtv" tvg-name="NToons WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/N-Toons.svg/500px-N-Toons.svg.png" group-title="WebTV",NToons WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="o-encantador-de-caes" tvg-name="O Encantador de Cães" tvg-logo="https://i.imgur.com/sQn6vvh.png" group-title="Documentários",O Encantador de Cães

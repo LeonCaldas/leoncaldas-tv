@@ -250,7 +250,7 @@ MAP = {
     # (RecordPlus cameras), chaves-24h, premiere-1 (only Clubes + 2-7 in
     # every source), prime-video-1/2, disney-plus-1, max-1/2/3 (streaming
     # event channels; MAX.pt is a PT movie channel, not Max BR) and
-    # ufc-fight-pass (Pluto "UFC" is a different channel, generic titles).
+    "ufc": ("pluto", "69a20556814d27f4ae630a92"),  # Canal UFC Pluto TV BR (substitui UFC Fight Pass 2026-12-27)
     "beyblade": ("pluto", "633dc392e0282400071b0d39"),  # Animes 2026-12-25
     "boruto": ("pluto", "656f389c3944b60008e5bdab"),
     "hunter-x-hunter": ("pluto", "65d9167818036500080e8780"),

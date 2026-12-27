@@ -111,7 +111,7 @@ http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-id="canal-fdr" tvg-name="Canal FDR" tvg-logo="https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/logos/canal-fdr.png" group-title="Cultura",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="canal-goat" tvg-name="Canal GOAT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/LOGO_COMPLETO_PRETO.png/500px-LOGO_COMPLETO_PRETO.png" group-title="Esporte",Canal GOAT
-https://live.lixe.net/hls/g3/Canal%20GOAT%20TV/index.m3u8
+https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
 #EXTINF:-1 tvg-id="canalgov" tvg-name="Canal Gov" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/Canal_Gov_Logo.png" group-title="Canais Abertos",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="canaloff" tvg-name="Canal OFF" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAsniNmS3nujtsh3-9LcZrtdOHgG1LUVPhRupxXCe6OcbIfh3IhXIoXdAQcUk1FYspkfJ0d_p0Prx8EoW2Tq4_-0aIdSwNPfsSWmTKQk_YOHM0q4lyyyOFI0TVerpW4P_t2ebOXqP3lcUstcGowAlxeYTFBjl73kh2uyxLJyIRv_50XvsTd_aBYxy3EaY/s1600/canaloff.png" group-title="Esporte",Canal OFF
@@ -573,7 +573,7 @@ https://amg01076-lightning-amg01076c1-tcl-us-2471.playouts.now.amagi.tv/playlist
 #EXTINF:-1 tvg-id="now-80s" tvg-name="Now 80s" tvg-logo="https://i.imgur.com/YyPnMeB.png" group-title="Clipes",Now 80s
 https://amg01076-lightning-amg01076c2-tcl-us-2470.playouts.now.amagi.tv/playlist/amg01076-lightning-now80s-tclus/playlist.m3u8
 #EXTINF:-1 tvg-id="nsports" tvg-name="NSports" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NSport%2B.svg/500px-NSport%2B.svg.png" group-title="Esporte",NSports
-https://cdn-5.nxplay.com.br/NSPORTS/playlist.m3u8
+https://cdn-5.nxplay.com.br/NSPORTS/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="ntoons-webtv" tvg-name="NToons WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/N-Toons.svg/500px-N-Toons.svg.png" group-title="WebTV",NToons WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="o-encantador-de-caes" tvg-name="O Encantador de Cães" tvg-logo="https://i.imgur.com/sQn6vvh.png" group-title="Documentários",O Encantador de Cães

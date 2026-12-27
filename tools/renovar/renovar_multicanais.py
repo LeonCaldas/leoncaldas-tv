@@ -17,7 +17,7 @@ Mecanismo (descoberto e testado em 2026-12-13, sem navegador):
   3. Esse src é uma MEDIA playlist HLS (não master): Content-Type
      application/vnd.apple.mpegurl apesar do nome error.txt, CORS *,
      4-5 segmentos. Segmentos .ts em /assets/<hash>.ts no mesmo host,
-     ou .png#key=<hash> em lb02.*.lat (Max/UFC etc.) — que na verdade são
+     ou .png#key=<hash> em lb02.*.lat (Max etc.) — que na verdade são
      MPEG-TS disfarçado (sync 0x47, h264+aac), Content-Type image/png,
      CORS *. hls.js (site) lê os dois formatos; o ffmpeg/Kodi rejeita o
      .png#key (allowed_segment_extensions), então canal .png pode não
@@ -50,7 +50,7 @@ Comportamento:
     (migração aprovada por Léo em 2026-12-26, igual ao EPG permanente).
 
 Uso:
-  python3 renovar_multicanais.py              # todos os 44
+  python3 renovar_multicanais.py              # todos os 43
   python3 renovar_multicanais.py --only espn3,max1
   python3 renovar_multicanais.py --workers 4 --tentativas 5
 Saída: tabela por canal + resumo. Exit 0 = todos OK; 2 = algum
@@ -123,10 +123,9 @@ CANAIS = {
     "max1": "max-1",
     "max2": "max-2",
     "max3": "max-3",
-    "ufcfightpass": "ufc-fight-pass",
 }
-assert len(CANAIS) == 44, len(CANAIS)
-assert len(set(CANAIS.values())) == 44
+assert len(CANAIS) == 43, len(CANAIS)
+assert len(set(CANAIS.values())) == 43
 
 SRC_RE = re.compile(r'const src = "([^"]+)"')
 IFRAME_RE = re.compile(r'<iframe[^>]+src="https://e\.ebtv2\.lat/([^"]+)"')

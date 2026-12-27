@@ -55,6 +55,10 @@ https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u
 https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
 #EXTINF:-1 tvg-id="axn" tvg-name="AXN" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjV0gpHFFu1RmoghRZiySRDMnXhVGimyWPyuhKxq3oegRawn-hS8i_5w8ZQ3FLkYzEOBnrBQ1hwprF_SNdMLeZxfYGnnWgQjzzAm_rgKBFW5K4a2zu3uLtuGecIHUSHQEXjTOTQaVDFWALGVOxFQCNNFpHIBaL6mcJIrGFRFrThElTHUX9V_cS98X53Vlg/s1600/axn.png" group-title="Filmes e Séries",AXN
 http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="Baby Shark TV" tvg-logo="https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png" group-title="Infantil",Baby Shark TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
 #EXTINF:-1 tvg-id="babyfirst" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Infantil",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="Canais Abertos",Band
@@ -193,6 +197,12 @@ https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-id="curta" tvg-name="Curta!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/CurtaRelevante.png" group-title="Entretenimento",Curta!
 https://live.lixe.net/hls/g3/Curta%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="dark-matter-tv" tvg-name="Dark Matter TV" tvg-logo="https://i.imgur.com/9K8T3ND.png" group-title="Filmes e Séries",Dark Matter TV
+https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="death-note" tvg-name="Death Note" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/colorLogoPNG.png" group-title="Animes;Infantil",Death Note
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8
 #EXTINF:-1 tvg-id="demais-tv" tvg-name="Demais TV" tvg-logo="https://i.imgur.com/Md3xibE.png" group-title="Entretenimento;KE TV",Demais TV
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-id="desenhos-classicos" tvg-name="Desenhos Clássicos" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="Infantil",Desenhos Clássicos
@@ -201,7 +211,7 @@ https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
 #EXTINF:-1 tvg-id="desimpedidos" tvg-name="Desimpedidos" tvg-logo="https://yt3.googleusercontent.com/XL-Cyyvy-Qio3xasV0I1WCy3Qqps9nv0J0c16iXwmCmctXRUACDz3ZqCEgf_sOTUICkNXd9M=s176-c-k-c0x00ffffff-no-rj" group-title="Esporte",Desimpedidos
-https://697bdb92.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfRGVzaW1wZWRpZG9zX0hMUw/master.m3u8
+https://desimpedidos.evrideo.tv/ogc/desi/desi.m3u8
 #EXTINF:-1 tvg-id="despertar-tv" tvg-name="Despertar TV" tvg-logo="https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png" group-title="Religioso;KE TV",Despertar TV
 https://br.conectmy.com.br/DespertarTV/index.m3u8
 #EXTINF:-1 tvg-id="detetives-medicos" tvg-name="Detetives Médicos" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="Documentários",Detetives Médicos
@@ -302,7 +312,7 @@ https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-id="fishtv" tvg-name="Fish TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Fish_TV_logo_2022.svg/500px-Fish_TV_logo_2022.svg.png" group-title="Esporte",Fish TV
-http://170.83.16.50/FISH_TV/index.m3u8
+https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8
 #EXTINF:-1 tvg-id="fonte-tv" tvg-name="Fonte TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOgtEArIPi3Io-cg-YWdQGPuOnRjpdqK6eIRyig6uHaaOT8FPy7ky5158aEjspjn7tgVNmyLK9JycCRRCI6pcfJOHpxSlvEws7loCHqZNSWeJU3Qi2J5H_ogF4uHdytVdiVYlhyphenhyphenEpD304zlzJzeh491gQ_f9Pdm4QROdCKLV6jH_4F3Px9PeyEtN7OEyU/s1600/fonte-tv.png" group-title="Religioso;KE TV",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="foodnetwork" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Food-Network-Logo.svg/500px-Food-Network-Logo.svg.png" group-title="Entretenimento",Food Network
@@ -391,6 +401,12 @@ https://jmp2.uk/plu-65d9167818036500080e8780.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
+#EXTINF:-1 tvg-id="insight-tv" tvg-name="Insight TV" tvg-logo="https://i.imgur.com/7xmaoL0.png" group-title="Documentários",Insight TV
+https://insighttv-samsung-uk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="inuyasha" tvg-name="Inuyasha" tvg-logo="https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/colorLogoPNG.png" group-title="Animes;Infantil",Inuyasha
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8
 #EXTINF:-1 tvg-id="jetsons-webtv" tvg-name="Jetsons WebTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Jetsons_%28television_series_logo%29.svg/500px-The_Jetsons_%28television_series_logo%29.svg.png" group-title="WebTV",Jetsons WebTV
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 #EXTINF:-1 tvg-id="jornada-nas-estrelas-a-nova-geracao" tvg-name="Jornada nas Estrelas: A Nova Geracao" tvg-logo="https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png" group-title="Filmes e Séries",Jornada nas Estrelas: A Nova Geracao
@@ -415,6 +431,8 @@ https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+#EXTINF:-1 tvg-id="just-for-laughs-gags" tvg-name="Just For Laughs Gags" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Just_For_Laughs_Gags.png/250px-Just_For_Laughs_Gags.png" group-title="Entretenimento",Just For Laughs Gags
+https://distributionsjustepourrire-justforlaughsgags-1-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="kenan-e-kel" tvg-name="Kenan & Kel" tvg-logo="https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png" group-title="Filmes e Séries",Kenan & Kel
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -480,7 +498,7 @@ https://jmp2.uk/plu-69fca7dd2387729708faa32c.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
-#EXTINF:-1 tvg-id="mtv-catfish-br" tvg-name="MTV Catfish BR" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png" group-title="Reality Show",MTV Catfish BR
+#EXTINF:-1 tvg-id="mtv-catfish-br" tvg-name="MTV Catfish BR" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png" group-title="Entretenimento",MTV Catfish BR
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
@@ -500,7 +518,7 @@ https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-#EXTINF:-1 tvg-id="mtv-reality" tvg-name="MTV Reality" tvg-logo="https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png" group-title="Reality Show",MTV Reality
+#EXTINF:-1 tvg-id="mtv-reality" tvg-name="MTV Reality" tvg-logo="https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png" group-title="Entretenimento",MTV Reality
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
@@ -510,7 +528,7 @@ https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
-#EXTINF:-1 tvg-id="mtv-shore" tvg-name="MTV Shore" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="Reality Show",MTV Shore
+#EXTINF:-1 tvg-id="mtv-shore" tvg-name="MTV Shore" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="Entretenimento",MTV Shore
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
@@ -522,10 +540,7 @@ https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 #EXTINF:-1 tvg-id="mytime-movie-network-brazil" tvg-name="MyTime Movie Network (Brazil)" tvg-logo="https://i.imgur.com/aiGQtzI.png" group-title="Filmes e Séries",MyTime Movie Network (Brazil)
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="naruto-24h" tvg-name="Naruto Clássico 24h" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Naruto_logo.svg/500px-Naruto_logo.svg.png" group-title="Infantil;Animes",Naruto Clássico 24h
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.max_bandwidth=1600000
-https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
+https://raw.githubusercontent.com/LeonCaldas/leoncaldas-tv/main/streams/naruto-24h.m3u8
 #EXTINF:-1 tvg-id="naruto-shippuden" tvg-name="Naruto Shippuden" tvg-logo="https://images.pluto.tv/channels/64c92f965580090008084968/colorLogoPNG.png" group-title="Infantil;Animes",Naruto Shippuden
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -603,6 +618,10 @@ https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.max_bandwidth=1600000
 https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
+#EXTINF:-1 tvg-id="os-padrinhos-magicos" tvg-name="Os Padrinhos Mágicos" tvg-logo="https://images.pluto.tv/channels/63221e41af69b500076f84e7/colorLogoPNG.png" group-title="Infantil",Os Padrinhos Mágicos
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8
 #EXTINF:-1 tvg-id="os-smurfs" tvg-name="Os Smurfs" tvg-logo="https://images.pluto.tv/channels/68b88ae1943f6fb1fb2ad749/colorLogoPNG.png" group-title="Infantil;KE TV",Os Smurfs
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -616,7 +635,7 @@ https://live.lixe.net/hls/g0/Paramount%2B%202%20TV/index.m3u8
 https://live.lixe.net/hls/g0/Paramount%2B%203%20TV/index.m3u8
 #EXTINF:-1 tvg-id="paramountplus4" tvg-name="Paramount+ 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png" group-title="Filmes e Séries",Paramount+ 4
 https://live.lixe.net/hls/g0/Paramount%2B%204%20TV/index.m3u8
-#EXTINF:-1 tvg-id="people-are-awesome" tvg-name="People Are Awesome" tvg-logo="https://i.imgur.com/MsIx7Ax.png" group-title="Reality Show;Entretenimento",People Are Awesome
+#EXTINF:-1 tvg-id="people-are-awesome" tvg-name="People Are Awesome" tvg-logo="https://i.imgur.com/MsIx7Ax.png" group-title="Entretenimento",People Are Awesome
 https://jukin-peopleareawesome-2-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="petlovers-tv" tvg-name="Petlovers TV" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" group-title="Entretenimento;KE TV",Petlovers TV
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8

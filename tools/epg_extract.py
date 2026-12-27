@@ -251,7 +251,14 @@ MAP = {
     # every source), prime-video-1/2, disney-plus-1, max-1/2/3 (streaming
     # event channels; MAX.pt is a PT movie channel, not Max BR) and
     "ufc": ("pluto", "69a20556814d27f4ae630a92"),  # Canal UFC Pluto TV BR (substitui UFC Fight Pass 2026-12-27)
-    "people-are-awesome": ("ba", "PeopleAreAwesome.us@SD"),  # FAST Jukin/Samsung BR 2026-12-27; grade Broadcast Atlas
+    "people-are-awesome": ("ba", "PeopleAreAwesome.us@SD"),  # FAST Jukin/Samsung BR 2026-12-27
+    "dark-matter-tv": ("ba", "DarkMatterTV.us@SD"),  # FAST 2026-12-27
+    "just-for-laughs-gags": ("ba", "JustforLaughsGags.us@SD"),  # FAST Samsung BR 2026-12-27
+    # insight-tv: sem fonte de guia nos catálogos conferidos 2026-12-27
+    "death-note": ("pluto", "625464a945b6a200079257d1"),  # Animes 2026-12-27
+    "inuyasha": ("pluto", "66b26681d2d50d00083abe8b"),
+    "baby-shark-tv": ("pluto", "63da6bcd60bc8f0008a5d364"),  # Infantil 2026-12-27
+    "os-padrinhos-magicos": ("pluto", "63221e41af69b500076f84e7"),
     "beyblade": ("pluto", "633dc392e0282400071b0d39"),  # Animes 2026-12-25
     "boruto": ("pluto", "656f389c3944b60008e5bdab"),
     "hunter-x-hunter": ("pluto", "65d9167818036500080e8780"),

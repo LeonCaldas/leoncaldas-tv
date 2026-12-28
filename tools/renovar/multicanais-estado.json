@@ -11,7 +11,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:25+00:00"
+  "quando": "2026-12-28T19:29:35+00:00"
  },
  "premiere": {
   "fonte": "premiere",
@@ -25,7 +25,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:25+00:00"
+  "quando": "2026-12-28T19:29:35+00:00"
  },
  "24h-chaves": {
   "fonte": "24h-chaves",
@@ -39,7 +39,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:25+00:00"
+  "quando": "2026-12-28T19:29:35+00:00"
  },
  "24h-naruto": {
   "fonte": "24h-naruto",
@@ -53,7 +53,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:25+00:00"
+  "quando": "2026-12-28T19:29:35+00:00"
  },
  "24h-odeiachris": {
   "fonte": "24h-odeiachris",
@@ -67,7 +67,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:25+00:00"
+  "quando": "2026-12-28T19:29:35+00:00"
  },
  "hbomundi": {
   "fonte": "hbomundi",
@@ -81,7 +81,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:25+00:00"
+  "quando": "2026-12-28T19:29:35+00:00"
  },
  "primevideo": {
   "fonte": "primevideo",
@@ -95,7 +95,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:59+00:00"
+  "quando": "2026-12-28T19:30:08+00:00"
  },
  "pt-abola": {
   "fonte": "pt-abola",
@@ -109,7 +109,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:59+00:00"
+  "quando": "2026-12-28T19:30:08+00:00"
  },
  "primevideo2": {
   "fonte": "primevideo2",
@@ -123,7 +123,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:59+00:00"
+  "quando": "2026-12-28T19:30:08+00:00"
  },
  "pt-benficatv": {
   "fonte": "pt-benficatv",
@@ -137,7 +137,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:59+00:00"
+  "quando": "2026-12-28T19:30:08+00:00"
  },
  "pt-canal11": {
   "fonte": "pt-canal11",
@@ -151,7 +151,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:59+00:00"
+  "quando": "2026-12-28T19:30:10+00:00"
  },
  "pt-eleven1": {
   "fonte": "pt-eleven1",
@@ -165,7 +165,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:30:59+00:00"
+  "quando": "2026-12-28T19:30:10+00:00"
  },
  "pt-eleven2": {
   "fonte": "pt-eleven2",
@@ -179,7 +179,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:31:33+00:00"
+  "quando": "2026-12-28T19:30:42+00:00"
  },
  "pt-eleven3": {
   "fonte": "pt-eleven3",
@@ -193,7 +193,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:31:33+00:00"
+  "quando": "2026-12-28T19:30:42+00:00"
  },
  "pt-sportv1": {
   "fonte": "pt-sportv1",
@@ -207,7 +207,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:31:33+00:00"
+  "quando": "2026-12-28T19:30:42+00:00"
  },
  "pt-sportv5": {
   "fonte": "pt-sportv5",
@@ -221,7 +221,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:07+00:00"
+  "quando": "2026-12-28T19:31:15+00:00"
  },
  "pt-sportv2": {
   "fonte": "pt-sportv2",
@@ -235,7 +235,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:31:33+00:00"
+  "quando": "2026-12-28T19:30:42+00:00"
  },
  "pt-sportv3": {
   "fonte": "pt-sportv3",
@@ -249,7 +249,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:31:33+00:00"
+  "quando": "2026-12-28T19:30:45+00:00"
  },
  "pt-sportv4": {
   "fonte": "pt-sportv4",
@@ -263,7 +263,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:31:33+00:00"
+  "quando": "2026-12-28T19:30:45+00:00"
  },
  "pt-sportv6": {
   "fonte": "pt-sportv6",
@@ -277,7 +277,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:07+00:00"
+  "quando": "2026-12-28T19:31:15+00:00"
  },
  "pt-sportv7": {
   "fonte": "pt-sportv7",
@@ -291,7 +291,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:07+00:00"
+  "quando": "2026-12-28T19:31:15+00:00"
  },
  "globodf": {
   "fonte": "globodf",
@@ -305,7 +305,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:07+00:00"
+  "quando": "2026-12-28T19:31:17+00:00"
  },
  "globoes": {
   "fonte": "globoes",
@@ -319,7 +319,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:41+00:00"
+  "quando": "2026-12-28T19:31:47+00:00"
  },
  "globoam": {
   "fonte": "globoam",
@@ -333,7 +333,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:07+00:00"
+  "quando": "2026-12-28T19:31:15+00:00"
  },
  "globoce": {
   "fonte": "globoce",
@@ -347,7 +347,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:07+00:00"
+  "quando": "2026-12-28T19:31:18+00:00"
  },
  "globomg": {
   "fonte": "globomg",
@@ -361,7 +361,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:41+00:00"
+  "quando": "2026-12-28T19:31:47+00:00"
  },
  "globogo": {
   "fonte": "globogo",
@@ -375,7 +375,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:41+00:00"
+  "quando": "2026-12-28T19:31:47+00:00"
  },
  "globopb": {
   "fonte": "globopb",
@@ -389,7 +389,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:41+00:00"
+  "quando": "2026-12-28T19:31:48+00:00"
  },
  "globors": {
   "fonte": "globors",
@@ -403,7 +403,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:41+00:00"
+  "quando": "2026-12-28T19:31:50+00:00"
  },
  "globosp": {
   "fonte": "globosp",
@@ -417,7 +417,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:14+00:00"
+  "quando": "2026-12-28T19:32:20+00:00"
  },
  "recordgo": {
   "fonte": "recordgo",
@@ -431,7 +431,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:14+00:00"
+  "quando": "2026-12-28T19:32:20+00:00"
  },
  "globope": {
   "fonte": "globope",
@@ -445,7 +445,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:32:41+00:00"
+  "quando": "2026-12-28T19:31:50+00:00"
  },
  "recordrj": {
   "fonte": "recordrj",
@@ -459,7 +459,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:14+00:00"
+  "quando": "2026-12-28T19:32:20+00:00"
  },
  "recordmg": {
   "fonte": "recordmg",
@@ -473,7 +473,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:14+00:00"
+  "quando": "2026-12-28T19:32:20+00:00"
  },
  "sbtrj": {
   "fonte": "sbtrj",
@@ -487,7 +487,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:14+00:00"
+  "quando": "2026-12-28T19:32:23+00:00"
  },
  "recordsp": {
   "fonte": "recordsp",
@@ -501,7 +501,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:14+00:00"
+  "quando": "2026-12-28T19:32:22+00:00"
  },
  "sbtsp": {
   "fonte": "sbtsp",
@@ -515,7 +515,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:48+00:00"
+  "quando": "2026-12-28T19:32:53+00:00"
  },
  "bandrj": {
   "fonte": "bandrj",
@@ -529,7 +529,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:48+00:00"
+  "quando": "2026-12-28T19:32:53+00:00"
  },
  "max1": {
   "fonte": "max1",
@@ -543,7 +543,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:48+00:00"
+  "quando": "2026-12-28T19:32:54+00:00"
  },
  "bandsp": {
   "fonte": "bandsp",
@@ -557,7 +557,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:48+00:00"
+  "quando": "2026-12-28T19:32:53+00:00"
  },
  "max2": {
   "fonte": "max2",
@@ -571,7 +571,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:49+00:00"
+  "quando": "2026-12-28T19:32:55+00:00"
  },
  "ufcfightpass": {
   "fonte": "ufcfightpass",
@@ -601,7 +601,7 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:33:48+00:00"
+  "quando": "2026-12-28T19:32:53+00:00"
  },
  "max3": {
   "fonte": "max3",
@@ -615,6 +615,6 @@
    "t3: ValueError: const src não encontrado no player",
    "t4: ValueError: const src não encontrado no player"
   ],
-  "quando": "2026-12-28T16:34:21+00:00"
+  "quando": "2026-12-28T19:33:25+00:00"
  }
 }

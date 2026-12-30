@@ -3,657 +3,575 @@
   "fonte": "espn3",
   "nosso": "espn-3",
   "slug_ebtv": "espn3",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/dc2077c311085ad9baf3188343a05d0b/error.txt",
-  "bandwidth": 2192444,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.png",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:30+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:20:34+00:00"
  },
  "premiere": {
   "fonte": "premiere",
   "nosso": "premiere-1",
   "slug_ebtv": "premiere",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/b769105be6fd8b1582eab13bf72c9492/error.txt",
-  "bandwidth": 4377141,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:30+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:20:34+00:00"
  },
  "24h-chaves": {
   "fonte": "24h-chaves",
   "nosso": "chaves-24h",
   "slug_ebtv": "24h_chaves",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/2c4c750209cc65983e759ecc72a93b1a/error.txt",
-  "bandwidth": 2186133,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:30+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:20:34+00:00"
  },
  "24h-naruto": {
   "fonte": "24h-naruto",
   "nosso": "naruto-24h",
   "slug_ebtv": "24h_naruto",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/27e7992975610fecc136062b1c4de2e7/error.txt",
-  "bandwidth": 2730530,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:30+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:20:34+00:00"
  },
  "24h-odeiachris": {
   "fonte": "24h-odeiachris",
   "nosso": "todo-mundo-odeia-o-cris-24h",
   "slug_ebtv": "24h_odeiachris",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/ff8912f989661c1bcc5108f6fe067bc4/error.txt",
-  "bandwidth": 1438091,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.3,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:30+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:20:34+00:00"
  },
  "hbomundi": {
   "fonte": "hbomundi",
   "nosso": "hbo-mundi",
   "slug_ebtv": "hbomundi",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/146b198509565b01d8af636b899a7038/error.txt",
-  "bandwidth": 2469451,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:30+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:20:34+00:00"
  },
  "primevideo": {
   "fonte": "primevideo",
   "nosso": "prime-video-1",
   "slug_ebtv": "primevideo",
-  "status": "DEGRADADO",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/b9e0a262c5ddb19e481ae902686a9d24/error.txt",
-  "bandwidth": 2359136,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts CONGELADO há 12.3h",
-  "segmento_idade_min": 741.0,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:31+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:06+00:00"
  },
  "pt-abola": {
   "fonte": "pt-abola",
   "nosso": "a-bola",
   "slug_ebtv": "pt_abola",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/aa89613f94e97f4cd87d7afcf3a02896/error.txt",
-  "bandwidth": 3156394,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:32+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:06+00:00"
  },
  "primevideo2": {
   "fonte": "primevideo2",
   "nosso": "prime-video-2",
   "slug_ebtv": "primevideo2",
-  "status": "DEGRADADO",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/de321a26b9cfed8c14fbaada5a777bde/error.txt",
-  "bandwidth": 2500000,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "segmento HTTP 404",
-  "segmento_idade_min": null,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:32+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:06+00:00"
  },
  "pt-benficatv": {
   "fonte": "pt-benficatv",
   "nosso": "benfica-tv",
   "slug_ebtv": "pt_benficatv",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/3221c7a9c2f5c391ce56846981e09d40/error.txt",
-  "bandwidth": 1640362,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.txt",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:31+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:06+00:00"
  },
  "pt-canal11": {
   "fonte": "pt-canal11",
   "nosso": "canal-11",
   "slug_ebtv": "pt_canal11",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/948d1d48cbdbabdae84dfc22ea170fe9/error.txt",
-  "bandwidth": 2241962,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:32+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:06+00:00"
  },
  "pt-eleven1": {
   "fonte": "pt-eleven1",
   "nosso": "eleven-1",
   "slug_ebtv": "pt_eleven1",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/9a05f53d575cc9acdee24126ae8383ce/error.txt",
-  "bandwidth": 1640362,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:32+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:06+00:00"
  },
  "pt-eleven2": {
   "fonte": "pt-eleven2",
   "nosso": "eleven-2",
   "slug_ebtv": "pt_eleven2",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/b5b40627f34cd1c2acc0863d3677bace/error.txt",
-  "bandwidth": 1648384,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.0,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:33+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:38+00:00"
  },
  "pt-eleven3": {
   "fonte": "pt-eleven3",
   "nosso": "eleven-3",
   "slug_ebtv": "pt_eleven3",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/2a2de41343a0f429196c58a699afb091/error.txt",
-  "bandwidth": 1672448,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.4,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:32+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:38+00:00"
  },
  "pt-sportv1": {
   "fonte": "pt-sportv1",
   "nosso": "sport-tv-1",
   "slug_ebtv": "pt_sportv1",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/26c83fe59171f59773133aa107e1b00a/error.txt",
-  "bandwidth": 1640362,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:35+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:38+00:00"
  },
  "pt-sportv5": {
   "fonte": "pt-sportv5",
   "nosso": "sport-tv-5",
   "slug_ebtv": "pt_sportv5",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/4d53602c1254ab147a0dd649b6e3b6b6/error.txt",
-  "bandwidth": 1640362,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:35+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:10+00:00"
  },
  "pt-sportv2": {
   "fonte": "pt-sportv2",
   "nosso": "sport-tv-2",
   "slug_ebtv": "pt_sportv2",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/1b016fb7d30757fd4a5d49c611458025/error.txt",
-  "bandwidth": 1676458,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:34+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:38+00:00"
  },
  "pt-sportv3": {
   "fonte": "pt-sportv3",
   "nosso": "sport-tv-3",
   "slug_ebtv": "pt_sportv3",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/81283edbfcc90e11065617a11a114b29/error.txt",
-  "bandwidth": 1692501,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:34+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:39+00:00"
  },
  "pt-sportv4": {
   "fonte": "pt-sportv4",
   "nosso": "sport-tv-4",
   "slug_ebtv": "pt_sportv4",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/396d731cc66fc9ec968b06e0479bae2a/error.txt",
-  "bandwidth": 1640362,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:34+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:21:39+00:00"
  },
  "pt-sportv6": {
   "fonte": "pt-sportv6",
   "nosso": "sport-tv-6",
   "slug_ebtv": "pt_sportv6",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/b67a2e21110999b247953edb33f6d50b/error.txt",
-  "bandwidth": 1648384,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:34+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:10+00:00"
  },
  "pt-sportv7": {
   "fonte": "pt-sportv7",
   "nosso": "sport-tv-7",
   "slug_ebtv": "pt_sportv7",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/ea8ef331d379e4240544495fb62428aa/error.txt",
-  "bandwidth": 1508010,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:35+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:10+00:00"
  },
  "globodf": {
   "fonte": "globodf",
   "nosso": "globo-df",
   "slug_ebtv": "globodf",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/5953d3ad721e5bf44b1966f1377f53a3/error.txt",
-  "bandwidth": 1765215,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:35+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:10+00:00"
  },
  "globoes": {
   "fonte": "globoes",
   "nosso": "globo-es",
   "slug_ebtv": "globoes",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/d6578365c200a8f45e5b3c89481a08fa/error.txt",
-  "bandwidth": 1687613,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:37+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:42+00:00"
  },
  "globoam": {
   "fonte": "globoam",
   "nosso": "globo-am",
   "slug_ebtv": "globoam",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/8b927c33db9b34ded09c4a0f1f597735/error.txt",
-  "bandwidth": 1606303,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:35+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:10+00:00"
  },
  "globoce": {
   "fonte": "globoce",
   "nosso": "globo-ce",
   "slug_ebtv": "globoce",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/423e8ab77d9a9ced4c0bd20253135d9b/error.txt",
-  "bandwidth": 1678231,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:36+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:10+00:00"
  },
  "globomg": {
   "fonte": "globomg",
   "nosso": "globo-mg",
   "slug_ebtv": "globomg",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/8f7801de6143a1d80a64d5086c0e2d71/error.txt",
-  "bandwidth": 3783082,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:36+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:42+00:00"
  },
  "globogo": {
   "fonte": "globogo",
   "nosso": "globo-go",
   "slug_ebtv": "globogo",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/2a0e720856550d32afa32f0293d92c4d/error.txt",
-  "bandwidth": 1689512,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:37+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:42+00:00"
  },
  "globopb": {
   "fonte": "globopb",
   "nosso": "globo-pb",
   "slug_ebtv": "globopb",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/bb3b45aad750f5bc9950a4b57514e0cb/error.txt",
-  "bandwidth": 1721811,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.0,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:37+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:42+00:00"
  },
  "globors": {
   "fonte": "globors",
   "nosso": "globo-rs",
   "slug_ebtv": "globors",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/a5e0eee3738ee501a367756d8b5f4992/error.txt",
-  "bandwidth": 1660053,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:37+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:42+00:00"
  },
  "globosp": {
   "fonte": "globosp",
   "nosso": "globo-sp",
   "slug_ebtv": "globosp",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/d6a6c677e38710790fb4bf59d0c3b505/error.txt",
-  "bandwidth": 4755648,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:37+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:14+00:00"
  },
  "recordgo": {
   "fonte": "recordgo",
   "nosso": "record-go",
   "slug_ebtv": "recordgo",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/65581b6e8dc2e11126e942012e172009/error.txt",
-  "bandwidth": 2233986,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.0,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:38+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:14+00:00"
  },
  "globope": {
   "fonte": "globope",
   "nosso": "globo-pe",
   "slug_ebtv": "globope",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/c0dc8e943360adfb6f03887cf6bb29c1/error.txt",
-  "bandwidth": 3828620,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.0,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:37+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:22:42+00:00"
  },
  "recordrj": {
   "fonte": "recordrj",
   "nosso": "record-rj",
   "slug_ebtv": "recordrj",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/b1582c3e36fcfaee7a02e87248c18a13/error.txt",
-  "bandwidth": 2212348,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:39+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:14+00:00"
  },
  "recordmg": {
   "fonte": "recordmg",
   "nosso": "record-mg",
   "slug_ebtv": "recordmg",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/0afc2576742a02d23a8b1caa2f5acdd5/error.txt",
-  "bandwidth": 1803177,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:38+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:14+00:00"
  },
  "sbtrj": {
   "fonte": "sbtrj",
   "nosso": "sbt-rj",
   "slug_ebtv": "sbtrj",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/5b7bf2eb1928405a2e380760466eb163/error.txt",
-  "bandwidth": 3221354,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.0,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:39+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:14+00:00"
  },
  "recordsp": {
   "fonte": "recordsp",
   "nosso": "record-sp",
   "slug_ebtv": "recordsp",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/cfcca232384472abedea2ab5aa98a0ed/error.txt",
-  "bandwidth": 2736232,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:38+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:14+00:00"
  },
  "sbtsp": {
   "fonte": "sbtsp",
   "nosso": "sbt-sp",
   "slug_ebtv": "sbtsp",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/c11e96e9a8c1cfb4a5a738957b6e924f/error.txt",
-  "bandwidth": 3524708,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:38+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:47+00:00"
  },
  "bandrj": {
   "fonte": "bandrj",
   "nosso": "band-rj",
   "slug_ebtv": "bandrj",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/526248cf076f699f320c8c72b4d0bb0a/error.txt",
-  "bandwidth": 3066296,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:40+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:47+00:00"
  },
  "max1": {
   "fonte": "max1",
   "nosso": "max-1",
   "slug_ebtv": "max1",
-  "status": "DEGRADADO",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/452fc258296b326e4f2cb56f3020d51a/error.txt",
-  "bandwidth": 3435386,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.png CONGELADO há 478.9h",
-  "segmento_idade_min": 28736.2,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:39+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:47+00:00"
  },
  "bandsp": {
   "fonte": "bandsp",
   "nosso": "band-sp",
   "slug_ebtv": "bandsp",
-  "status": "OK",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/525d5306cf55f6d26af53ff42cb226a6/error.txt",
-  "bandwidth": 2191693,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "TS/.ts",
-  "segmento_idade_min": 0.1,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:41+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:47+00:00"
  },
  "max2": {
   "fonte": "max2",
   "nosso": "max-2",
   "slug_ebtv": "max2",
-  "status": "DEGRADADO",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/2d99afe86ce421f005fc5172d577345c/error.txt",
-  "bandwidth": 2500000,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "segmento HTTP 404",
-  "segmento_idade_min": null,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:41+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:47+00:00"
  },
  "ufcfightpass": {
   "fonte": "ufcfightpass",
@@ -675,32 +593,28 @@
   "fonte": "disneyplus1",
   "nosso": "disney-plus-1",
   "slug_ebtv": "disneyplus1",
-  "status": "DEGRADADO",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/ae9a09f984b251327a8051418b6a4d5e/error.txt",
-  "bandwidth": 2500000,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "segmento HTTP 404",
-  "segmento_idade_min": null,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:41+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:23:47+00:00"
  },
  "max3": {
   "fonte": "max3",
   "nosso": "max-3",
   "slug_ebtv": "max3",
-  "status": "DEGRADADO",
-  "src": "https://103b1b3a0c89794e166505da0a4b4ea3.sv-nl-07-cloudfront-net.lat/stream/883d246417dcaf36a62e6e52828dc3a9/error.txt",
-  "bandwidth": 2500000,
-  "master": false,
-  "segmentos": 4,
-  "segmento": "segmento HTTP 404",
-  "segmento_idade_min": null,
-  "cors_playlist": "*",
-  "tentativas": 1,
-  "erros": [],
-  "quando": "2026-12-30T19:31:41+00:00"
+  "status": "FALHA",
+  "src": null,
+  "erros": [
+   "t1: ValueError: const src não encontrado no player",
+   "t2: ValueError: const src não encontrado no player",
+   "t3: ValueError: const src não encontrado no player",
+   "t4: ValueError: const src não encontrado no player"
+  ],
+  "quando": "2026-12-30T22:24:18+00:00"
  }
 }

@@ -3,575 +3,657 @@
   "fonte": "espn3",
   "nosso": "espn-3",
   "slug_ebtv": "espn3",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:30:16+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/b4abf1d08fd7d5cdeebf1debac994060/error.txt",
+  "bandwidth": 2552442,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.png",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:05+00:00"
  },
  "premiere": {
   "fonte": "premiere",
   "nosso": "premiere-1",
   "slug_ebtv": "premiere",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:30:16+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/8b741cbe2398c3273a5dddaf25e43ca4/error.txt",
+  "bandwidth": 4592464,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:06+00:00"
  },
  "24h-chaves": {
   "fonte": "24h-chaves",
   "nosso": "chaves-24h",
   "slug_ebtv": "24h_chaves",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:30:16+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/d6e1f34e8f6f6c5b6f7d95f1f226be09/error.txt",
+  "bandwidth": 2179748,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:06+00:00"
  },
  "24h-naruto": {
   "fonte": "24h-naruto",
   "nosso": "naruto-24h",
   "slug_ebtv": "24h_naruto",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:30:16+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/ac9b9461dc9af7517508d559f698e244/error.txt",
+  "bandwidth": 1207484,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:07+00:00"
  },
  "24h-odeiachris": {
   "fonte": "24h-odeiachris",
   "nosso": "todo-mundo-odeia-o-cris-24h",
   "slug_ebtv": "24h_odeiachris",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:30:16+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/9f25afdc1d675078f78c7dffc3b17273/error.txt",
+  "bandwidth": 1913946,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:06+00:00"
  },
  "hbomundi": {
   "fonte": "hbomundi",
   "nosso": "hbo-mundi",
   "slug_ebtv": "hbomundi",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:30:16+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/a29541388099f0ea7fe88527550b5f08/error.txt",
+  "bandwidth": 2306864,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:07+00:00"
  },
  "primevideo": {
   "fonte": "primevideo",
   "nosso": "prime-video-1",
   "slug_ebtv": "primevideo",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:32:07+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/0b7b9acc81e5ba47ee1d8e8182f48a06/error.txt",
+  "bandwidth": 2359136,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts CONGELADO há 36.2h",
+  "segmento_idade_min": 2174.6,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:07+00:00"
  },
  "pt-abola": {
   "fonte": "pt-abola",
   "nosso": "a-bola",
   "slug_ebtv": "pt_abola",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:32:07+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/8cad945b18585949fbdcf798dfad3923/error.txt",
+  "bandwidth": 3356753,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:09+00:00"
  },
  "primevideo2": {
   "fonte": "primevideo2",
   "nosso": "prime-video-2",
   "slug_ebtv": "primevideo2",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:32:07+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/626acc0275c7c18489020ec2ce4919bf/error.txt",
+  "bandwidth": 2500000,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "segmento HTTP 404",
+  "segmento_idade_min": null,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:09+00:00"
  },
  "pt-benficatv": {
   "fonte": "pt-benficatv",
   "nosso": "benfica-tv",
   "slug_ebtv": "pt_benficatv",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:32:07+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/5ab23786a840dc56abe355ffd20b587c/error.txt",
+  "bandwidth": 1407744,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.txt",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:08+00:00"
  },
  "pt-canal11": {
   "fonte": "pt-canal11",
   "nosso": "canal-11",
   "slug_ebtv": "pt_canal11",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:32:08+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/c90d37c5d8ced3a71e6a48437c67ba05/error.txt",
+  "bandwidth": 2229930,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:09+00:00"
  },
  "pt-eleven1": {
   "fonte": "pt-eleven1",
   "nosso": "eleven-1",
   "slug_ebtv": "pt_eleven1",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:32:07+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/46ce7d2d9f1956d35a317eb507c53960/error.txt",
+  "bandwidth": 1652394,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.0,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:09+00:00"
  },
  "pt-eleven2": {
   "fonte": "pt-eleven2",
   "nosso": "eleven-2",
   "slug_ebtv": "pt_eleven2",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:33:59+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/ac90251296ba3305cb32a2381f02c2d3/error.txt",
+  "bandwidth": 1636352,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:10+00:00"
  },
  "pt-eleven3": {
   "fonte": "pt-eleven3",
   "nosso": "eleven-3",
   "slug_ebtv": "pt_eleven3",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:33:59+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/7c96d3906ffb9d84e2a4b47568ec8f48/error.txt",
+  "bandwidth": 1632341,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:10+00:00"
  },
  "pt-sportv1": {
   "fonte": "pt-sportv1",
   "nosso": "sport-tv-1",
   "slug_ebtv": "pt_sportv1",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:33:59+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/74725196fad5928e0a0f9a6b11082b7a/error.txt",
+  "bandwidth": 1656405,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:10+00:00"
  },
  "pt-sportv5": {
   "fonte": "pt-sportv5",
   "nosso": "sport-tv-5",
   "slug_ebtv": "pt_sportv5",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:35:53+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/b7c6f64b13d4aaa7b8781921cfbb23fa/error.txt",
+  "bandwidth": 1624320,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:12+00:00"
  },
  "pt-sportv2": {
   "fonte": "pt-sportv2",
   "nosso": "sport-tv-2",
   "slug_ebtv": "pt_sportv2",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:33:59+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/cf59ee0866443fd734fd4912221ff71f/error.txt",
+  "bandwidth": 1644373,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:11+00:00"
  },
  "pt-sportv3": {
   "fonte": "pt-sportv3",
   "nosso": "sport-tv-3",
   "slug_ebtv": "pt_sportv3",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:33:59+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/ea24bd2f7d68922807016bb6ef381b10/error.txt",
+  "bandwidth": 1652394,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:12+00:00"
  },
  "pt-sportv4": {
   "fonte": "pt-sportv4",
   "nosso": "sport-tv-4",
   "slug_ebtv": "pt_sportv4",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:33:59+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/3fb7d6b879dbb80f264a70a9f118907f/error.txt",
+  "bandwidth": 1636352,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:12+00:00"
  },
  "pt-sportv6": {
   "fonte": "pt-sportv6",
   "nosso": "sport-tv-6",
   "slug_ebtv": "pt_sportv6",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:35:53+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/0a62e165d7bf99804bea639969301fff/error.txt",
+  "bandwidth": 1636352,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:13+00:00"
  },
  "pt-sportv7": {
   "fonte": "pt-sportv7",
   "nosso": "sport-tv-7",
   "slug_ebtv": "pt_sportv7",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:35:53+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/85e7606fac6d505c328d388d710b6463/error.txt",
+  "bandwidth": 1640362,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:13+00:00"
  },
  "globodf": {
   "fonte": "globodf",
   "nosso": "globo-df",
   "slug_ebtv": "globodf",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:35:53+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/148947a57a635d60e1a305ff7c90c193/error.txt",
+  "bandwidth": 3701197,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:14+00:00"
  },
  "globoes": {
   "fonte": "globoes",
   "nosso": "globo-es",
   "slug_ebtv": "globoes",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:37:44+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/20b2450d666c38a98c418d6ff8a008bf/error.txt",
+  "bandwidth": 1639372,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:15+00:00"
  },
  "globoam": {
   "fonte": "globoam",
   "nosso": "globo-am",
   "slug_ebtv": "globoam",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:35:53+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/9202a32ae6e454c64a0b1cd01ad7fb86/error.txt",
+  "bandwidth": 1622181,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.0,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:13+00:00"
  },
  "globoce": {
   "fonte": "globoce",
   "nosso": "globo-ce",
   "slug_ebtv": "globoce",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:35:53+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/cd1e969505783348e59bd365716d7b50/error.txt",
+  "bandwidth": 1685420,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:13+00:00"
  },
  "globomg": {
   "fonte": "globomg",
   "nosso": "globo-mg",
   "slug_ebtv": "globomg",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:37:44+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/abf941cb03298a855e99d8b5ec8533cb/error.txt",
+  "bandwidth": 2230030,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.3,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:15+00:00"
  },
  "globogo": {
   "fonte": "globogo",
   "nosso": "globo-go",
   "slug_ebtv": "globogo",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:37:44+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/5b39bfeda031ddf7472e01ec945b9018/error.txt",
+  "bandwidth": 1661920,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:15+00:00"
  },
  "globopb": {
   "fonte": "globopb",
   "nosso": "globo-pb",
   "slug_ebtv": "globopb",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:37:44+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/37e9f53939a67b42ff11cec2a7cc98f5/error.txt",
+  "bandwidth": 1606000,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.0,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:15+00:00"
  },
  "globors": {
   "fonte": "globors",
   "nosso": "globo-rs",
   "slug_ebtv": "globors",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:37:44+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/f40c464d434cf48d877e3a5775a5a4c9/error.txt",
+  "bandwidth": 1633585,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:17+00:00"
  },
  "globosp": {
   "fonte": "globosp",
   "nosso": "globo-sp",
   "slug_ebtv": "globosp",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:39:36+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/cca4caa068e70175b53ca3cf3a9a47da/error.txt",
+  "bandwidth": 3766260,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:17+00:00"
  },
  "recordgo": {
   "fonte": "recordgo",
   "nosso": "record-go",
   "slug_ebtv": "recordgo",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:39:36+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/70efef80bd23f2a53cd562f508f8f455/error.txt",
+  "bandwidth": 1518876,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:17+00:00"
  },
  "globope": {
   "fonte": "globope",
   "nosso": "globo-pe",
   "slug_ebtv": "globope",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:37:44+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/ea9d070da2664ba7774bfe584550957c/error.txt",
+  "bandwidth": 5891437,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:16+00:00"
  },
  "recordrj": {
   "fonte": "recordrj",
   "nosso": "record-rj",
   "slug_ebtv": "recordrj",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:39:36+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/91ebb782fe9f1fdb314470b8449b302f/error.txt",
+  "bandwidth": 1446148,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:17+00:00"
  },
  "recordmg": {
   "fonte": "recordmg",
   "nosso": "record-mg",
   "slug_ebtv": "recordmg",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:39:36+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/44726d9a69b28d6c7d7a242286b40d54/error.txt",
+  "bandwidth": 1518876,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.2,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:18+00:00"
  },
  "sbtrj": {
   "fonte": "sbtrj",
   "nosso": "sbt-rj",
   "slug_ebtv": "sbtrj",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:39:36+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/12f960460ba943df93a3348d71a681b3/error.txt",
+  "bandwidth": 3813038,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:19+00:00"
  },
  "recordsp": {
   "fonte": "recordsp",
   "nosso": "record-sp",
   "slug_ebtv": "recordsp",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:39:36+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/a82d9eca3a876522004bc7ab6ed1041d/error.txt",
+  "bandwidth": 2731765,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:18+00:00"
  },
  "sbtsp": {
   "fonte": "sbtsp",
   "nosso": "sbt-sp",
   "slug_ebtv": "sbtsp",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:41:27+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/b6bee50aa0b5007da2a2a38fe010b1fe/error.txt",
+  "bandwidth": 3813038,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:19+00:00"
  },
  "bandrj": {
   "fonte": "bandrj",
   "nosso": "band-rj",
   "slug_ebtv": "bandrj",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:41:27+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/70acef9c7269da831323f807d9364f39/error.txt",
+  "bandwidth": 2062177,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts CONGELADO há 22.6h",
+  "segmento_idade_min": 1356.8,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:20+00:00"
  },
  "max1": {
   "fonte": "max1",
   "nosso": "max-1",
   "slug_ebtv": "max1",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:41:27+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/4504486db97b487676781f14b0ae6b48/error.txt",
+  "bandwidth": 3435386,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.png CONGELADO há 502.8h",
+  "segmento_idade_min": 30169.8,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:19+00:00"
  },
  "bandsp": {
   "fonte": "bandsp",
   "nosso": "band-sp",
   "slug_ebtv": "bandsp",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:41:27+00:00"
+  "status": "OK",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/e4b9ab6bb9fb8dbc064f24aa98baaf56/error.txt",
+  "bandwidth": 2955112,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "TS/.ts",
+  "segmento_idade_min": 0.1,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:19+00:00"
  },
  "max2": {
   "fonte": "max2",
   "nosso": "max-2",
   "slug_ebtv": "max2",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:41:27+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/5abbfcc3d6670cbe5045a300da1bcdda/error.txt",
+  "bandwidth": 2500000,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "segmento HTTP 404",
+  "segmento_idade_min": null,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:22+00:00"
  },
  "ufcfightpass": {
   "fonte": "ufcfightpass",
@@ -593,28 +675,32 @@
   "fonte": "disneyplus1",
   "nosso": "disney-plus-1",
   "slug_ebtv": "disneyplus1",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:41:27+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/44d9a548afc44b46e1cbfa83114b0933/error.txt",
+  "bandwidth": 2500000,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "segmento HTTP 404",
+  "segmento_idade_min": null,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:21+00:00"
  },
  "max3": {
   "fonte": "max3",
   "nosso": "max-3",
   "slug_ebtv": "max3",
-  "status": "FALHA",
-  "src": null,
-  "erros": [
-   "t1: URLError: <urlopen error timed out>",
-   "t2: URLError: <urlopen error timed out>",
-   "t3: URLError: <urlopen error timed out>",
-   "t4: URLError: <urlopen error timed out>"
-  ],
-  "quando": "2026-12-31T16:43:18+00:00"
+  "status": "DEGRADADO",
+  "src": "https://e84e2bae996247ab7efbb63afb993fd5.sv-nl-07-cloudfront-net.lat/stream/928121f11441e4c2a14088cd2d6e0404/error.txt",
+  "bandwidth": 2500000,
+  "master": false,
+  "segmentos": 4,
+  "segmento": "segmento HTTP 404",
+  "segmento_idade_min": null,
+  "cors_playlist": "*",
+  "tentativas": 1,
+  "erros": [],
+  "quando": "2026-12-31T19:25:22+00:00"
  }
 }

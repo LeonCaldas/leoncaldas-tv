@@ -424,6 +424,34 @@ MAP = {
     "sbt-sp": ("br2", "SBT.br"),
     "band-rj": ("vivo", "Band.Rio.HD.br.vivo"),
     "band-sp": ("dearbr", "BandSaoPaulo.br"),
+    # --- 2027-01-02: canais aprovados por Léo (Kodi; Pluto BR, id no sinal) ---
+    "mtv-are-you-the-one": ("pluto", "5f6108d8cc331900075e98e4"),  # MTV Are You The One?
+    "mtv-com-o-ex": ("pluto", "61a528267e1b8b0007357920"),  # MTV Com o Ex
+    "mtv-dating": ("pluto", "6851bb3426beced4f2f67ee6"),  # MTV Dating
+    "mtv-drag": ("pluto", "645111f1d8436e00081bb2bd"),  # MTV Drag
+    "mtv-jovens-e-maes": ("pluto", "620fdc7d8a36fc000710e3ba"),  # MTV Jovens e Mães
+    "numbers": ("pluto", "67f960c5441853fe50e7afc1"),  # Numbers
+    "pluto-tv-cine-crime": ("pluto", "6479ff764f5ba5000878dfe2"),  # Pluto TV Cine Crime
+    "pluto-tv-cine-inspiracao": ("pluto", "5fa991b1f09e020007e78626"),  # Pluto TV Cine Inspiração
+    "pluto-tv-cine-romance": ("pluto", "5f171f988ab9780007fa95ea"),  # Pluto TV Cine Romance
+    "pluto-tv-kids-club": ("pluto", "66c8cae7fed35b0008580ec0"),  # Pluto TV Kids Club
+    "pluto-tv-negocio-fechado": ("pluto", "64ad7394798def00087b2bfe"),  # Pluto TV Negócio Fechado
+    "pluto-tv-paisagens-por-stingray": ("pluto", "604a8dedbca75b0007b1c753"),  # Pluto TV Paisagens por Stingray
+    "pluto-tv-series-criminais": ("pluto", "6474ab5cdc7a760008745008"),  # Pluto TV Séries Criminais
+    "pluto-tv-series-sci-fi": ("pluto", "63d2ba2f60bc8f0008981a0e"),  # Pluto TV Séries Sci-Fi
+    "pluto-tv-vida-real": ("pluto", "5f32d4d9ec194100070c7449"),  # Pluto TV Vida Real
+    "pronto-socorro-historias-de-emergencia": ("pluto", "61bb72a7bf8c520007a8fd27"),  # Pronto-socorro: Histórias de Emergência
+    "south-park-colecao-cartman": ("pluto", "65df71008b24c80008f04281"),  # South Park: Coleção Cartman
+    "south-park-colecao-kenny": ("pluto", "65df704366eec8000898e32f"),  # South Park: Coleção Kenny
+    "south-park-colecao-kyle": ("pluto", "65df713dec9fda0008b7a81d"),  # South Park: Coleção Kyle
+    "south-park-colecao-stan": ("pluto", "65df70b0f7f0af0008c3b316"),  # South Park: Coleção Stan
+    "tiktok-radio-brasil": ("pluto", "63dac32bda711800088a2ba3"),  # TikTok Radio Brasil
+    # Sem fonte de guia conhecida em 2027-01-02 (conferidos dearbr/limaclaro):
+    # canal-metropolitano-de-noticias, catve-fm, catve-master-tv, catve2, com-brasil,
+    # conecta-mais-tv, conexao-tv, elemental-channel, eutv, fala-litoral, j3news-tv,
+    # lamore-rock-show-webtv, rede-sbc, tele-6, tv-caravelas, tv-difusao, tv-mega-brejo,
+    # tv-passo-fundo, tv-show-fortaleza, tv-terceiro-anjo, tvcom-maceio, tvlatinasat,
+    # tv-grande-natal.
 }
 
 
